@@ -1,0 +1,18 @@
+# Bundle card: the human-written part of the bundle registry (tools/bundles.py).
+# Counts and dates are derived from the wiki, never written here.
+title = "Rotating detonation engines"
+summary = "Rotating (continuous spin) detonation engines as physical and numerical problems: detonation fundamentals and cellular structure, wave modes, multiplicity and bifurcation, injection, mixing and fill-region dynamics, losses and non-idealities, pressure gain and nozzle integration, and the reacting-flow solvers, chemistry and data-driven models used to simulate them."
+# Layer-1 archive of the bundle's PDFs (read-only), used by tools/worklist.sh
+corpus = "~/papers/mosaic/rotating-detonation-engine"
+keywords = [
+  "rotating detonation engine",
+  "continuous spin detonation",
+  "detonation cellular structure",
+  "Chapman-Jouguet",
+  "wave multiplicity",
+  "mode bifurcation",
+  "fill region",
+  "pressure gain combustion",
+  "reacting compressible flow",
+  "detailed chemistry",
+]
