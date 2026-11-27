@@ -5,7 +5,7 @@ description: "Thrust per unit mass flow rate and its ratio to standard gravity, 
 status: established
 aliases: [specific thrust, specific impulse, fuel-based specific impulse, mixture-based specific impulse, Isp, Fsp]
 tags: [propulsive-performance, definition, rotating-detonation]
-timestamp: 2026-11-26T00:00:00Z
+timestamp: 2026-11-27T00:00:00Z
 ---
 
 # Specific thrust and specific impulse
@@ -58,7 +58,11 @@ all four models. The rise is steep between $\psi$ = 0.445 and 0.547 and
 slower up to $\psi$ = 1, the same trend as earlier banded-injection
 simulations by Liu et al. (2020), whose absolute values are higher. At high
 $\psi$ the [cavity-based combustors](/definitions/cavity-based-combustor.md)
-outperform the annular one.
+outperform the annular one. He et al. place the crossovers at $\psi \approx 0.6$
+(C3 over C4) and $\psi \approx 0.75$ (C1 and C2 over C4), but no case was
+simulated between $\psi$ = 0.547 and 1: those crossovers are intersections of
+the lines joining the simulated points, and only the ordering at $\psi$ = 1 is
+a computed result.
 
 # Citations
 

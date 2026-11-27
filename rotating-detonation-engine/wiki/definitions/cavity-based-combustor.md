@@ -5,7 +5,7 @@ description: "Annular RDE chamber whose head-end region is deepened radially inw
 status: established
 aliases: [cavity RDE, cavity-based annular combustor, cavity combustor]
 tags: [rotating-detonation, combustor-geometry, cavity-combustor, mode-stability, simulation]
-timestamp: 2026-11-26T00:00:00Z
+timestamp: 2026-11-27T00:00:00Z
 ---
 
 # Cavity-based RDE combustor
@@ -36,8 +36,9 @@ is solid. Each model is run with four
 
 * **Mode stability rises with depth** (§3.3, Table 3). Every C1 and C2 case
   runs in a stable co-rotating mode. In C3 and C4 the discrete-injection
-  cases are counter-rotating (ψ = 44.5 %: eight and ten waves; the text does
-  not say which model has which) or unstable (C3 at 54.7 %, C4 at 49.8 and
+  cases are counter-rotating (ψ = 44.5 %: "ten and eight" waves, listed in
+  order of increasing cavity depth, read as ten in C4 and eight in C3; the
+  text does not state the assignment) or unstable (C3 at 54.7 %, C4 at 49.8 and
   54.7 %); only full-area injection is stable in all four. He et al. conclude
   that cavity chambers stabilise detonation more readily than the annular
   one and that the stable working range widens with depth, within the four

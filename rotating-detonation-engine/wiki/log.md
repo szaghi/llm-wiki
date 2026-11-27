@@ -1,5 +1,18 @@
 # Directory Update Log
 
+## 2026-11-27
+
+* **Corrections to [he-2022](/sources/he-2022.md)** (from a review of the
+  ingestion against the paper): the C3/C4 "ten and eight" wave
+  counts are given in the paper's order with their reading stated as such, on
+  the Source page and on [cavity-based combustor](/definitions/cavity-based-combustor.md);
+  Eq. 12's missing oxidiser coefficient and the Fig. 15 crossovers inside the
+  unsimulated $\psi$ gap are recorded as printed, and
+  [specific thrust and impulse](/definitions/specific-thrust-and-impulse.md)
+  says the crossovers are not computed results; ref. [59] is re-keyed
+  `shahsavari-2017` → `shahsavari-2018` (vol. 100 is the January 2018 issue,
+  Crossref) with its verified DOI.
+
 ## 2026-11-26
 
 * **Ingest [he-2022](/sources/he-2022.md)**: He, Liu & Wang (2022), *On the
