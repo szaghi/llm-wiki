@@ -15,15 +15,15 @@ A loudspeaker shakes a long cylinder in a water–glycerine mixture. Under strob
 
 # Setup
 
-* Long circular cylinder of radius $a$, oscillating normal to its axis in fluid at rest.
+* Long circular cylinder of radius $R$, oscillating normal to its axis in fluid at rest.
 
 # Conditions
 
 | Quantity | As printed | Value | Provenance |
 |---|---|---|---|
-| Amplitude | 0.17 of the radius | $0.17\,a$ | printed |
-| Reynolds number | 70 | $\mathrm{Re}=70$ (frequency and radius), read as $\omega a^2/\nu$ | printed, reading |
-| Stokes-layer thickness | — | $\sqrt{2\nu/\omega}=a\sqrt{2/70}=0.17\,a$ | derived |
+| Amplitude | 0.17 of the radius | $0.17\,R$ | printed |
+| Reynolds number | 70 | $\mathrm{Re}=70$ (frequency and radius), read as $\omega R^2/\nu$ | printed, reading |
+| Stokes-layer thickness | — | $\sqrt{2\nu/\omega}=R\sqrt{2/70}=0.17\,R$ | derived |
 
 # Visualization
 

@@ -25,7 +25,7 @@ The flow is subsonic behind the front part of the bow wave and over the surface 
 | Mach number | 1.53 | $\mathrm{Ma}=1.53$ | printed |
 | Sonic point | 45° | $45^\circ$ | printed |
 | Separation | about 90° | $\approx90^\circ$ | printed |
-| Reynolds number, sea-level air | — | $\approx4.5\times10^5$ (diameter; $a=340$ m/s, $\nu=1.5\times10^{-5}$ m²/s) | derived |
+| Reynolds number, sea-level air | — | $\approx4.4\times10^5$ (diameter; $a=340$ m/s, $\nu=1.5\times10^{-5}$ m²/s) | derived |
 
 # Visualization
 

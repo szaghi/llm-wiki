@@ -106,3 +106,21 @@ the normative record.
 
 * The picture of 1893 mentioned in the frontispiece legend is not in the scan.
 * The pictures on pages 1 and 5 and on the back cover carry no legend.
+
+## Closing, whole book
+
+* **Grades:** A 93, B 63, C 52, D 21 over 229 pages, the three of the front
+  matter included. The C list is the acquisition list of the cited works.
+* **Checks of the printed values that failed,** recorded and not corrected:
+  figures 30 (length of the Reynolds number), 92–93 (layer thickness), 136
+  (rotation), 206 (length of the Grashof number), 221 (Reynolds numbers), 227
+  (turning angle), 193 (wavelength count).
+* **Wording gate:** runs of seven words shared with the legends, at most two
+  per case, tolerated for technical phrases; six words and zero was the first
+  plan. The residual runs are listed in the night log.
+* **Not read on the scan:** legend numbers on which the two models and PP-OCR
+  agree (the pilot found none wrong in 112). Hand-check any case before
+  building on it.
+* **Grade A means inviscid or low-Reynolds specification.** It does not claim
+  that the free-stream disturbances, wall temperature or inlet profiles of a
+  transitional flow are known.

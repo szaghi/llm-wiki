@@ -25,7 +25,7 @@ The two layers meet at the top and start a steady laminar plume like that of fig
 | Length | 60 cm | $0.60$ m | printed |
 | Excess temperature | 9°C | $9$ K | printed |
 | Grashof number | 30,000 | $3\times10^4$ | printed |
-| Consistency | — | $g\beta\Delta T L^3/\nu^2=2.7\times10^5$ on the diameter, $3.3\times10^4$ on the radius (298 K air): the printed value goes with the **radius** | derived |
+| Consistency | — | $g\beta_T\Delta T\,L^3/\nu^2=2.7\times10^5$ on the diameter, $3.3\times10^4$ on the radius (298 K air): the printed value goes with the **radius** | derived |
 
 # Visualization
 

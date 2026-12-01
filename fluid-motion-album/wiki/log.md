@@ -2,6 +2,8 @@
 
 ## 2026-12-01
 
+* **Notation registry extended** ([notation](/notation.md)): section 1b (lengths), $U$, $\omega$, $\beta_T$, $\Delta T$, $\nu$, $\tau_w$, $u_\tau$, $p_0$, $\mathrm{Re}_\theta$, $\mathrm{Re}_{\delta^*}$, $\mathrm{Gr}$, $\mathrm{Pr}$, $\mathrm{We}$, $y^+$, $\vartheta$.
+* **Whole-bundle deep lint:** every figure 1–279 on exactly one page, plus three front-matter figures; printed numbers checked against the OCR text of their pages; corrections to the [spheres in free flight](/benchmarks/fig-266-sphere-mach-1p53.md) Reynolds number and to symbol clashes in figures 31 and 206.
 * **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), front matter**: front matter.
   * **Benchmarks (3):** the unnumbered figures, in the [benchmark index](/benchmarks/index.md).
 * **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), chapter 11**: supersonic flow.

@@ -39,7 +39,9 @@ case pages.
   sectioned by family.
 - **Provenance** of every value: `printed` (legend or label), `derived` (the
   formula is on the page), `measured` (read off the photograph, with its
-  uncertainty), `missing`. Nothing is filled in from memory. Conditions are
+  uncertainty), `missing`; combinations are `printed and derived`, and
+  `printed, reading` marks a value whose definition is the compiler's reading of
+  the legend. Nothing is filled in from memory. Conditions are
   given as printed and then in SI. Van Dyke's convention that the Reynolds
   number is based on diameter applies only where the legend is silent.
 - **Grade** (tag `grade-a` … `grade-d`): **A** fully specified by the legend;
@@ -48,8 +50,8 @@ case pages.
 
 ## Bundle specifics
 
-- Ingestion is one source in chapter chunks (D26, D34). The Source page
-  states its coverage in `# Coverage` until all chapters are in.
+- Ingestion was one source in chapter chunks (D26, D34); all chapters and the
+  front matter are in (2026-12-01). The Source page states its coverage.
 - Notation registry: [`wiki/notation.md`](wiki/notation.md).
 - Issues file: [`INGESTION-ISSUES.md`](INGESTION-ISSUES.md).
 - Lint: `python3 tools/lint_okf.py fluid-motion-album/wiki`; it must pass.
