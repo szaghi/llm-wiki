@@ -158,6 +158,27 @@ specified, B closable, C needs the cited work, D qualitative only.
 * [Large-scale structure in a mixing layer](/benchmarks/fig-176-mixing-layer-structure.md) — Nitrogen at 1000 cm/s over helium–argon of the same density at 380 cm/s, 4 and 8 atmospheres.
 * [Vortex pairing](/benchmarks/fig-178-vortex-pairing.md) — Nitrogen at 10 m/s over helium–argon at 3.5 m/s, 8 atmospheres, Reynolds number 850,000: pairing in sequence.
 
+## 7. Free-surface flow
+
+* [Water jet about to break up](/benchmarks/fig-179-water-jet-helical.md) — 6 mm water jet at 16 m/s in still air, far downstream: helical instability.
+* [Water jet, still air and coaxial air](/benchmarks/fig-180-water-jet-coaxial-air.md) — 6 mm jet at 25 m/s in still air: waves, spray; at 27 m/s in coaxial air of 2, 11 and 22 m/s: helical mode suppressed.
+* [Bubble in a Newtonian fluid](/benchmarks/fig-182-bubble-newtonian.md) — Air bubble of 40.6 cm³ in silicone oil in an 8.2 cm tube, Reynolds number below 0.1.
+* [Bubble in a viscoelastic fluid](/benchmarks/fig-183-bubble-non-newtonian.md) — Bubble of 13 cm³ in a 3.5 percent polyethylene oxide solution, 8.2 cm tube: pointed rear.
+* [Spherical-cap bubble, laminar wake](/benchmarks/fig-184-spherical-cap-laminar.md) — Bubble of 55 cm³ in mineral oil at Reynolds number 90: toroidal laminar vortex below.
+* [Spherical-cap bubbles with skirts](/benchmarks/fig-185-spherical-cap-skirts.md) — Bubbles of 50–100 cm³ in mineral oil above 40 cm/s and 200 centipoise: trailing gas skirts.
+* [Spherical-cap bubble, turbulent wake](/benchmarks/fig-186-spherical-cap-turbulent.md) — Bubble of 11 cm³ in water at Reynolds number 5100: fully turbulent wake.
+* [Bubble near a free surface](/benchmarks/fig-187-bubble-free-surface-collapse.md) — Spark bubble under an air surface in free fall, 11,000 frames per second: spike up, jet down.
+* [Bubble collapsing near a wall](/benchmarks/fig-188-bubble-wall-collapse.md) — Laser bubble of 1.1 mm radius, 4.5 mm from a wall, 75,000 frames per second; jet at the wall.
+* [Cavitation in a nozzle](/benchmarks/fig-190-nozzle-cavitation.md) — Water through a nozzle throat at 204 and 133 °C and at room temperature: incipient cavitation.
+* [Particle paths in water waves](/benchmarks/fig-191-water-wave-trajectories.md) — Waves of amplitude 4 percent and depth 22 percent of the wavelength with reflections from none to 100 percent.
+* [Breaking of a focused wave](/benchmarks/fig-192-focused-wave-breaking.md) — Wave group of 32 components in 60 cm of water: crest 13 cm, frames 1/12 s apart.
+* [Disintegration of a Stokes wave train](/benchmarks/fig-193-stokes-wave-instability.md) — Waves of 2.3 m in 7.6 m of water, regular near the wavemaker, distorted 60 m on.
+* [Spilling breakers from steep Stokes waves](/benchmarks/fig-194-spilling-breakers.md) — Waves of 0.75 m wavelength in a 1 m deep basin evolving into a three-dimensional breaking pattern.
+* [Capillary and capillary-gravity waves](/benchmarks/fig-196-capillary-waves.md) — Wind waves in a channel at 12 and 16 knots: capillary waves, and a train ahead of a gravity wave.
+* [Atomization of a conical sheet](/benchmarks/fig-198-conical-sheet-atomization.md) — Conical sheet of glycerine: waves grow until it breaks into drops.
+* [Bores on the River Severn](/benchmarks/fig-199-tidal-bores.md) — Turbulent bore over about 20 cm of water and undular bore in a river about 2 m deep.
+* [Wave pattern of a ship](/benchmarks/fig-201-ship-wave-pattern.md) — Kelvin wedge of 19½ degrees behind a ship, effective origin one ship length ahead of the bow.
+
 ## 10. Shock waves
 
 * [Normal shock in a supersonic nozzle at $\mathrm{Ma}=1.5$](/benchmarks/fig-225-normal-shock-in-nozzle.md) — A normal shock in a nozzle at Mach 1.5, with weak oblique waves from tape strips on the walls ending at it.

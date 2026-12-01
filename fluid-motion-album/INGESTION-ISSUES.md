@@ -71,3 +71,10 @@ the normative record.
 * **Figure 166:** the Schmidt number of the dye is not printed.
 * Wall-layer pictures without numbers (159, 160, 162, 164, 165) are graded C or
   D; the sources cited are the way to the values.
+
+## Chapter 7, Free-surface flow
+
+* **Figure 193:** 60 m is given as 28 wavelengths; with the printed wavelength
+  (2.3 m) it is 26.
+* **Figures 194–195** give opposite directions of travel.
+* **Figure 201:** the printed 19½ degrees agrees with $\arcsin(1/3)$.
