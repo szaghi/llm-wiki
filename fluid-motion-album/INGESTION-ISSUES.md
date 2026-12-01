@@ -37,3 +37,12 @@ the normative record.
   thickness as length they agree (450 against 500). Recorded, not corrected.
 * **Figure 31:** whether the frequency is in radians or cycles is not stated.
 * **Figure 28** spells its source "Courtanceau".
+
+## Chapter 3, Separation
+
+* **Figures 34 and 74** print no Reynolds number; the value of the earlier
+  picture of the same body is a reading, marked as such.
+* **Figures 40–42, 43, 44** quote both an experimental (4 or 5) and a
+  computed (5 to 7) onset of separation for the cylinder: both kept.
+* **Figures 18, 25 and 27** (chapters 1 and 2) disagree on the onset for a
+  sphere (20 and 24).

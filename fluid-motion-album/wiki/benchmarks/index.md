@@ -36,6 +36,34 @@ specified, B closable, C needs the cited work, D qualitative only.
 * [Blasius profile on a flat plate](/benchmarks/fig-030-blasius-profile.md) — Tellurium time line showing the laminar velocity profile in water at 9 cm/s, Reynolds number 500.
 * [Steady streaming around an oscillating cylinder](/benchmarks/fig-031-streaming-oscillating-cylinder.md) — Cylinder oscillated across its axis with amplitude 0.17 radius at frequency Reynolds number 70: inner and outer streaming.
 
+## 3. Separation
+
+* [Laminar separation on a 6:1 ellipse](/benchmarks/fig-032-thin-ellipse-separation.md) — Elliptic cylinder of axis ratio 6:1 at zero incidence and chord Reynolds number 4000: laminar separation at the rear.
+* [Boundary-layer separation on a blunter body of revolution](/benchmarks/fig-033-blunt-body-separation.md) — Body of revolution blunter than the Rankine ogive at diameter Reynolds number 6000: laminar separation, turbulent reattachment.
+* [NACA 64A015 at 5 degrees](/benchmarks/fig-034-naca-64a015-5deg.md) — NACA 64A015 raised to 5 degrees: laminar separation on the rear of the suction side.
+* [Separation on an inclined plate](/benchmarks/fig-035-inclined-plate-separation.md) — Plate 2 percent thick with beveled edges: laminar reattachment at 2.5 degrees and Re 10,000, turbulent at 50,000, full separation at 20 degrees.
+* [Laminar separation from a curved wall](/benchmarks/fig-038-curved-wall-separation.md) — Laminar layer at Reynolds number 20,000 leaving a convex wall tangentially and then breaking down.
+* [Turbulent separation over a block on a plate](/benchmarks/fig-039-block-turbulent-separation.md) — Step on a plate, tall against the laminar layer: closed recirculation ahead, plane flow.
+* [Circular cylinder, steady eddies: $\mathrm{Re}=9.6$ to $30.2$](/benchmarks/fig-040-cylinder-steady-eddies.md) — Cylinder at Reynolds numbers 9.6, 13.1, 26 and 30.2: standing eddies growing linearly with Reynolds number.
+* [Circular cylinder at $\mathrm{Re}=24.3$, pathlines](/benchmarks/fig-043-cylinder-re-24p3-pathlines.md) — Cylinder in oil at Reynolds number 24.3 with particle pathlines from which velocities were measured.
+* [Circular cylinder at $\mathrm{Re}=28.4$ and $41.0$, wake boundary](/benchmarks/fig-045-cylinder-wake-boundary.md) — Condensed milk marks the edge of the recirculating region at Reynolds numbers 28.4 and 41.0.
+* [Circular cylinder at $\mathrm{Re}=2000$ and $10{,}000$](/benchmarks/fig-047-cylinder-re-2000-10000.md) — Cylinder at Reynolds numbers 2000 and 10,000: laminar separation ahead of the maximum thickness, turbulent wake.
+* [Sphere, steady vortex ring: $\mathrm{Re}=25.5$ to $118$](/benchmarks/fig-049-sphere-steady-rings.md) — Sphere at Reynolds numbers 25.5, 26.8, 56.5 and 118: onset and logarithmic growth of the vortex ring.
+* [Sphere at $\mathrm{Re}=104$ and $202$, wake boundary](/benchmarks/fig-052-sphere-wake-boundary.md) — Condensed milk at Reynolds numbers 104 and 202: steady wake one diameter long, then a slowly oscillating one.
+* [Sphere at $\mathrm{Re}=15{,}000$, and at $30{,}000$ with a trip wire](/benchmarks/fig-055-sphere-trip-wire.md) — Instantaneous and mean flow past a sphere at Reynolds number 15,000 and, tripped by a wire hoop, at 30,000.
+* [Impulsively started cylinder, $\mathrm{Re}=50$, $500$, $5000$](/benchmarks/fig-059-cylinder-impulsive-start-series.md) — Impulsive start of a cylinder at Reynolds numbers 50, 500 and 5000, two instants each, seen from the cylinder.
+* [Impulsively started staggered array of cylinders](/benchmarks/fig-060-cylinder-array-impulsive.md) — Staggered array of cylinders at Reynolds number 3000 after moving about ten diameters.
+* [Impulsively started cylinder at $\mathrm{Re}=1700$](/benchmarks/fig-061-cylinder-impulsive-re-1700.md) — Impulsive start at Reynolds number 1700 at Ut/d = 1.92 (secondary vortices) and 4.05 (loss of symmetry).
+* [Impulsively started plate normal to itself](/benchmarks/fig-063-plate-impulsive-normal.md) — Plate moved normal to itself: vortex sheets at Re 88, standing eddies at Re 126, two-thirds power growth.
+* [Spinning baseball](/benchmarks/fig-066-spinning-baseball.md) — Smoke past a baseball at 77 ft/s spinning at 630 rpm: deflected wake.
+* [Airfoil with a blunt base: shedding and waves](/benchmarks/fig-067-blunt-airfoil-wake.md) — Blunt-based airfoil at Mach 0.6 and Reynolds number 220,000: waves from the oscillating wake, and the mean picture.
+* [Laminar flow up a step in a narrow gap](/benchmarks/fig-069-laminar-step-up.md) — Obstacle in a 1 mm gap with water at Reynolds number 1000: separation unlike the Hele-Shaw pattern.
+* [Axisymmetric flow down a step](/benchmarks/fig-070-axisymmetric-step-down.md) — Body of revolution with a step at length Reynolds number 10,000: laminar separation, steady just behind the step.
+* [Flat-based body: dead water and wake](/benchmarks/fig-071-flat-base-wake.md) — Laminar separation at a flat base, laminar dead-water region, then a turbulent wake.
+* [Symmetrical airfoil at incidence](/benchmarks/fig-072-airfoil-15pc-6deg.md) — Profile 15 percent thick at 6 degrees and Reynolds number 20,000: smoke shows upper-surface separation.
+* [Cone at angle of attack in water](/benchmarks/fig-073-cone-at-incidence.md) — Cone of 12 degrees semi-vertex angle at 16 degrees incidence and length Reynolds number 15,000: conical leeward separation.
+* [Rankine ogive at 30 degrees](/benchmarks/fig-074-rankine-ogive-incidence.md) — The ogive of figure 22 at 30 degrees: laminar separation and reattachment forming a horseshoe pattern.
+
 ## 10. Shock waves
 
 * [Normal shock in a supersonic nozzle at $\mathrm{Ma}=1.5$](/benchmarks/fig-225-normal-shock-in-nozzle.md) — A normal shock in a nozzle at Mach 1.5, with weak oblique waves from tape strips on the walls ending at it.
