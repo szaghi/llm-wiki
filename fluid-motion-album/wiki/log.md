@@ -2,6 +2,8 @@
 
 ## 2026-12-01
 
+* **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), chapter 1**: creeping flow.
+  * **Benchmarks (17):** the cases of figures 1–20, in the [benchmark index](/benchmarks/index.md).
 * **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), chapter 10 (pilot)**:
   Van Dyke (1982), *An Album of Fluid Motion*. Bundle scaffolded (D34).
   * **Benchmarks (24):** the cases of figures 225–251, in the

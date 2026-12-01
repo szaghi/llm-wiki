@@ -21,3 +21,10 @@ the normative record.
   its profile is not stated.
 * **Drawings.** Two sets were rejected in review and removed: the pages carry
   data only.
+
+## Chapter 1, Creeping flow
+
+* **Figures 8–9** name two fluids (glycerine, oil) for what reads as one
+  experiment.
+* **Figures 11, 12, 14, 17:** the oncoming profile or the reference length is
+  not stated; grade B or a marked reading.

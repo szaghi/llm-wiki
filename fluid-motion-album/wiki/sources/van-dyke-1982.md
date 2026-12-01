@@ -27,10 +27,9 @@ reserved."). The bundle records facts, restated, and reproduces no photograph
 
 # Coverage
 
-The book is ingested chapter by chapter. Chapter 10 (figures 225–251) is in.
-The other chapters and the unnumbered figures of the front matter (cover page,
-frontispiece, pages 4 and 7) are pending. The reference list (pages 173–174)
-is merged in full.
+The book is ingested chapter by chapter. Chapters in: 1, 10. The unnumbered
+figures of the front matter (frontispiece, pages 4 and 7) are pending. The
+reference list (pages 173–174) is merged in full.
 
 # Conventions of the book
 
@@ -50,4 +49,5 @@ is merged in full.
 # Audit list
 
 * [notation](/notation.md), [benchmark index](/benchmarks/index.md), [bibliography](/bibliography.md)
+* 1. Creeping flow: [fig. 1](/benchmarks/fig-001-hele-shaw-circle.md), [fig. 2](/benchmarks/fig-002-hele-shaw-rankine-half-body.md), [fig. 3](/benchmarks/fig-003-hele-shaw-inclined-plate.md), [fig. 4](/benchmarks/fig-004-hele-shaw-airfoil.md), [fig. 5](/benchmarks/fig-005-hele-shaw-block.md), [fig. 6](/benchmarks/fig-006-cylinder-re-0p16.md), [fig. 7](/benchmarks/fig-007-plate-normal-re-0p334.md), [fig. 8–9](/benchmarks/fig-008-sphere-in-tube-re-0p1.md), [fig. 10](/benchmarks/fig-010-wedge-eddies.md), [fig. 11](/benchmarks/fig-011-square-block-creeping.md), [fig. 12](/benchmarks/fig-012-fence-re-0p014.md), [fig. 13](/benchmarks/fig-013-semicircular-arc.md), [fig. 14](/benchmarks/fig-014-cavity-flow.md), [fig. 15](/benchmarks/fig-015-two-circles-tandem.md), [fig. 16](/benchmarks/fig-016-two-circles-side-by-side.md), [fig. 17](/benchmarks/fig-017-circle-near-plate-shear.md), [fig. 18–20](/benchmarks/fig-018-spheres-tandem.md)
 * 10. Shock waves: [fig. 225](/benchmarks/fig-225-normal-shock-in-nozzle.md), [fig. 226](/benchmarks/fig-226-unsteady-shock-formation.md), [fig. 227](/benchmarks/fig-227-steady-oblique-shock-formation.md), [fig. 228](/benchmarks/fig-228-attached-shock-on-wedge.md), [fig. 229](/benchmarks/fig-229-hydraulic-analogy-wedge.md), [fig. 230](/benchmarks/fig-230-choked-airfoil-grid.md), [fig. 231](/benchmarks/fig-231-symmetric-shock-on-wedge-plate.md), [fig. 232](/benchmarks/fig-232-dispersed-shock-carbon-dioxide.md), [fig. 233](/benchmarks/fig-233-relaxation-broadened-wedge-shock.md), [fig. 234](/benchmarks/fig-234-detached-shock-thick-wedge.md), [fig. 235](/benchmarks/fig-235-regular-reflection-wedge.md), [fig. 236](/benchmarks/fig-236-mach-reflection-wedge.md), [fig. 237](/benchmarks/fig-237-ordinary-mach-reflection.md), [fig. 238](/benchmarks/fig-238-irregular-mach-reflection.md), [fig. 239](/benchmarks/fig-239-shock-diffraction-edge.md), [fig. 240](/benchmarks/fig-240-shock-diffraction-box.md), [fig. 241](/benchmarks/fig-241-shock-diffraction-finite-wedge.md), [fig. 242–243](/benchmarks/fig-242-shock-diffraction-step.md), [fig. 244](/benchmarks/fig-244-shock-focusing.md), [fig. 245–246](/benchmarks/fig-245-lambda-shocks-biconvex-airfoil.md), [fig. 247, 249](/benchmarks/fig-247-shocks-on-curved-plate.md), [fig. 248](/benchmarks/fig-248-shock-airfoil-turbulent-layer.md), [fig. 250](/benchmarks/fig-250-transonic-bump.md), [fig. 251](/benchmarks/fig-251-shock-turbulent-layer-channel.md)

@@ -3,6 +3,26 @@
 One page per case of the book, sectioned by its eleven families. Grades: A fully
 specified, B closable, C needs the cited work, D qualitative only.
 
+## 1. Creeping flow
+
+* [Hele-Shaw flow around a circle](/benchmarks/fig-001-hele-shaw-circle.md) — Plane potential-flow streamlines around a circle, obtained in a Hele-Shaw cell with a 1 mm gap.
+* [Hele-Shaw flow around a Rankine half-body](/benchmarks/fig-002-hele-shaw-rankine-half-body.md) — Source in a uniform stream in a Hele-Shaw cell with a 0.5 mm gap: inner and outer streamlines of the half-body.
+* [Hele-Shaw flow around an inclined plate](/benchmarks/fig-003-hele-shaw-inclined-plate.md) — Potential flow without circulation around an inclined plate, in a Hele-Shaw cell with a 1 mm gap.
+* [Hele-Shaw flow around a NACA 64A015 at 13 degrees](/benchmarks/fig-004-hele-shaw-airfoil.md) — Potential flow without the Kutta condition around a NACA 64A015 airfoil at 13 degrees, in oil with a 1 mm gap.
+* [Hele-Shaw flow over a block on a wall](/benchmarks/fig-005-hele-shaw-block.md) — Unseparated potential flow over a rectangular block on a plate, in a Hele-Shaw cell.
+* [Circular cylinder at $\mathrm{Re}=0.16$](/benchmarks/fig-006-cylinder-re-0p16.md) — Nearly reversible viscous flow past a circular cylinder at Reynolds number 0.16.
+* [Plate normal to the stream at $\mathrm{Re}=0.334$](/benchmarks/fig-007-plate-normal-re-0p334.md) — Flow of glycerine normal to a plate at Reynolds number 0.334, almost symmetric, perhaps just separated.
+* [Sphere falling along a tube at $\mathrm{Re}=0.10$](/benchmarks/fig-008-sphere-in-tube-re-0p1.md) — Sphere centred in a tube two diameters wide at Reynolds number 0.10, seen from the sphere and from the laboratory.
+* [Creeping flow in a wedge: corner eddies](/benchmarks/fig-010-wedge-eddies.md) — Wedge of 28.5 degrees driven by a rotating cylinder at Reynolds number 0.17: first two of an infinite sequence of eddies.
+* [Square block on a wall in creeping flow](/benchmarks/fig-011-square-block-creeping.md) — Square block on a plate at Reynolds number 0.02: symmetric separation ahead and behind.
+* [Uniform flow past a fence at $\mathrm{Re}=0.014$](/benchmarks/fig-012-fence-re-0p014.md) — Thin fence on a wall at Reynolds number 0.014 in glycerine: separation ahead and behind in pure form.
+* [Streamlines around a semicircular arc](/benchmarks/fig-013-semicircular-arc.md) — Semicircular arc in glycerine at Reynolds number 0.031, with a pair of eddies in the cavity.
+* [Creeping flow over a rectangular cavity](/benchmarks/fig-014-cavity-flow.md) — Cavities of breadth to height 3, 2, 1 and 0.5 at Reynolds number 0.01: growth of the secondary eddy.
+* [Two circles in tandem](/benchmarks/fig-015-two-circles-tandem.md) — Two cylinders one diameter apart along the stream at Reynolds number 0.01: separation in the gap.
+* [Two circles side by side](/benchmarks/fig-016-two-circles-side-by-side.md) — Two cylinders abreast, 0.2 diameter apart, at Reynolds number 0.011: no visible separation.
+* [Circle in slow shear near a wall](/benchmarks/fig-017-circle-near-plate-shear.md) — Cylinder 0.1 diameter from a plate in linear shear at Reynolds number 0.011: large eddies.
+* [Spheres in tandem](/benchmarks/fig-018-spheres-tandem.md) — Two spheres one diameter apart, 0.7 diameter apart and touching, at Reynolds number about 0.01: from no separation to a vortex-ring pair.
+
 ## 10. Shock waves
 
 * [Normal shock in a supersonic nozzle at $\mathrm{Ma}=1.5$](/benchmarks/fig-225-normal-shock-in-nozzle.md) — A normal shock in a nozzle at Mach 1.5, with weak oblique waves from tape strips on the walls ending at it.
