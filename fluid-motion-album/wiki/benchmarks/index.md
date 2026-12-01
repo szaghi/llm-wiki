@@ -23,6 +23,19 @@ specified, B closable, C needs the cited work, D qualitative only.
 * [Circle in slow shear near a wall](/benchmarks/fig-017-circle-near-plate-shear.md) — Cylinder 0.1 diameter from a plate in linear shear at Reynolds number 0.011: large eddies.
 * [Spheres in tandem](/benchmarks/fig-018-spheres-tandem.md) — Two spheres one diameter apart, 0.7 diameter apart and touching, at Reynolds number about 0.01: from no separation to a vortex-ring pair.
 
+## 2. Laminar flow
+
+* [Laminar wake of a slender body of revolution](/benchmarks/fig-021-slender-body-wake.md) — Laminar wake core of a sharp-tailed slender body at Reynolds number 3600 in a water tunnel.
+* [Axisymmetric flow past a Rankine ogive](/benchmarks/fig-022-rankine-ogive.md) — Body of a point source in a uniform stream at Reynolds number 6000 and zero incidence: attached laminar flow.
+* [NACA 64A015 airfoil at zero incidence](/benchmarks/fig-023-naca-64a015-zero-incidence.md) — NACA 64A015 at zero incidence and chord Reynolds number 7000 in a water tunnel: laminar, apparently attached.
+* [Circular cylinder at $\mathrm{Re}=1.54$](/benchmarks/fig-024-cylinder-re-1p54.md) — Cylinder at Reynolds number 1.54: no fore-and-aft symmetry, not yet separated.
+* [Sphere at $\mathrm{Re}=9.8$](/benchmarks/fig-025-sphere-re-9p8.md) — Sphere at Reynolds number 9.8 with negligible wall effect: asymmetric, presumably attached.
+* [Rear of a sphere at $\mathrm{Re}=8.15$ and $17.9$](/benchmarks/fig-026-sphere-re-8-18.md) — Towed ball bearing at Reynolds numbers 8.15 and 17.9, attached in both.
+* [Sphere in a tube at $\mathrm{Re}=6.9$, absolute motion](/benchmarks/fig-028-sphere-in-tube-re-6p9.md) — Sphere a quarter of the tube diameter at Reynolds number 6.9 seen from the laboratory: the first sign of a wake.
+* [Flat plate at zero incidence](/benchmarks/fig-029-flat-plate-re-1e4.md) — Plate 2 percent thick at length Reynolds number 10,000: thin laminar layer and wake.
+* [Blasius profile on a flat plate](/benchmarks/fig-030-blasius-profile.md) — Tellurium time line showing the laminar velocity profile in water at 9 cm/s, Reynolds number 500.
+* [Steady streaming around an oscillating cylinder](/benchmarks/fig-031-streaming-oscillating-cylinder.md) — Cylinder oscillated across its axis with amplitude 0.17 radius at frequency Reynolds number 70: inner and outer streaming.
+
 ## 10. Shock waves
 
 * [Normal shock in a supersonic nozzle at $\mathrm{Ma}=1.5$](/benchmarks/fig-225-normal-shock-in-nozzle.md) — A normal shock in a nozzle at Mach 1.5, with weak oblique waves from tape strips on the walls ending at it.

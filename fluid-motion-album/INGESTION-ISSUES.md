@@ -28,3 +28,12 @@ the normative record.
   experiment.
 * **Figures 11, 12, 14, 17:** the oncoming profile or the reference length is
   not stated; grade B or a marked reading.
+
+## Chapter 2, Laminar flow
+
+* **Figure 30:** the printed definition of the Reynolds number (distance from
+  the leading edge) disagrees with the printed speed and displacement thickness
+  unless the fluid is twelve times as viscous as water. With the displacement
+  thickness as length they agree (450 against 500). Recorded, not corrected.
+* **Figure 31:** whether the frequency is in radians or cycles is not stated.
+* **Figure 28** spells its source "Courtanceau".
