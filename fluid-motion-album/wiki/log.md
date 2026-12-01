@@ -2,6 +2,8 @@
 
 ## 2026-12-01
 
+* **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), chapter 6**: turbulence.
+  * **Benchmarks (24):** the cases of figures 151–178, in the [benchmark index](/benchmarks/index.md).
 * **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), chapter 5**: instability.
   * **Benchmarks (41):** the cases of figures 102–150, in the [benchmark index](/benchmarks/index.md).
 * **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), chapter 4**: vortices.

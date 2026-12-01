@@ -63,3 +63,11 @@ the normative record.
 * **Figure 137:** the unit of 0.50 per second is ambiguous.
 * **Figure 103** cites no work; the credit is to the photographers.
 * **Figures 112, 113, 115, 129:** the Reynolds number is not defined.
+
+## Chapter 6, Turbulence
+
+* **Figures 154, 161, 178:** Reynolds number or its length is missing or not
+  defined; see the gaps.
+* **Figure 166:** the Schmidt number of the dye is not printed.
+* Wall-layer pictures without numbers (159, 160, 162, 164, 165) are graded C or
+  D; the sources cited are the way to the values.

@@ -131,6 +131,33 @@ specified, B closable, C needs the cited work, D qualitative only.
 * [Breakup of a vibrated liquid sheet](/benchmarks/fig-149-liquid-sheet-breakup.md) — Flat laminar water sheet from a nozzle oscillated axially at resonance.
 * [Cellular pattern in a rotating horizontal cylinder](/benchmarks/fig-150-rotating-horizontal-cylinder.md) — Partly filled horizontal cylinder: fingers at regular spacing that rise with the wall and fall back.
 
+## 6. Turbulence
+
+* [Turbulent wake of a projectile](/benchmarks/fig-151-projectile-wake.md) — Shadowgraph of the sharp edge of the turbulent wake far behind a supersonic bullet.
+* [Grid turbulence](/benchmarks/fig-152-grid-turbulence.md) — Smoke through a perforated plate at mesh Reynolds number 1500, and a finer grid with homogeneous decay.
+* [Material lines and surfaces in grid turbulence](/benchmarks/fig-154-material-lines-turbulence.md) — Hydrogen-bubble lines behind a grid at rod Reynolds number 1360, and a wrinkled sheet.
+* [Laminar and turbulent layers over a convex surface](/benchmarks/fig-156-laminar-turbulent-separation.md) — Laminar layer leaves the crest of a convex surface, the turbulent one stays attached; also a sharp corner.
+* [Turbulent boundary layer on a 3.3 m plate](/benchmarks/fig-157-turbulent-layer-plate.md) — Natural turbulent layer at momentum Reynolds number 3500 on a 3.3 m plate: intermittent outer part.
+* [Tripped turbulent layer on a tunnel floor](/benchmarks/fig-158-turbulent-layer-tripped.md) — Oil-fog picture 5.8 m downstream of a trip, momentum Reynolds number about 4000.
+* [Sublayer of a turbulent boundary layer](/benchmarks/fig-159-viscous-sublayer.md) — Streaks in the sublayer with a simultaneous side view, and smoke pockets in a close-up.
+* [Layers of a turbulent boundary layer](/benchmarks/fig-161-boundary-layer-hydrogen-bubbles.md) — Hydrogen-bubble wire at y+ = 2.7, 38, 101 and 407 over a flat plate: streaks to large scales.
+* [Falco's typical eddy](/benchmarks/fig-162-typical-eddy.md) — Oil-fog section of the lower two thirds of a turbulent layer with a vortex-ring-like eddy.
+* [Oblique sections of a turbulent layer](/benchmarks/fig-163-oblique-sections.md) — Head-on views in sheets inclined 45 degrees at momentum Reynolds numbers 600 and 9400.
+* [Turbulent layers in strong pressure gradients](/benchmarks/fig-164-pressure-gradient-layers.md) — Favourable gradient: stretching and relaminarization; adverse: thickening and separation.
+* [Turbulent layer meeting a cylinder](/benchmarks/fig-165-turbulent-layer-cylinder.md) — Cylinder on a wall in a turbulent layer: distorted outer eddies and an intermittent reversed jet.
+* [Turbulent water jet](/benchmarks/fig-166-turbulent-water-jet.md) — Laser-induced fluorescence in the symmetry plane of a round jet at Reynolds number about 2300.
+* [Subsonic jet becoming turbulent](/benchmarks/fig-167-subsonic-jet-transition.md) — Air jet of 5 cm diameter at 12 m/s: unstable interface, then turbulence.
+* [Supersonic jet becoming turbulent](/benchmarks/fig-168-supersonic-jet-diamonds.md) — Slightly over-expanded jet at Mach 1.8: diamonds that persist after transition.
+* [Entrainment by a plane turbulent jet](/benchmarks/fig-169-plane-jet-entrainment.md) — Plane jet of colored water at 100 cm/s: mean flow and streamlines induced outside.
+* [Entrainment by a round turbulent jet](/benchmarks/fig-170-round-jet-entrainment.md) — Round jet of colored water, 9 mm tube, 200 cm/s: paraboloidal streamlines outside.
+* [Plane jet issuing from a wall](/benchmarks/fig-171-plane-jet-from-wall.md) — Water jet at 30 cm/s from a slit in a wall: laminar, then turbulent, different outer flow.
+* [Wake of an inclined plate](/benchmarks/fig-172-inclined-plate-wake.md) — Plate at 45 degrees and Reynolds number 4300: sinuous turbulent wake.
+* [Wake of a grounded tankship](/benchmarks/fig-173-tankship-wake.md) — Oil from the Argo Merchant, at about 45 degrees to the current: wake like figure 172 at Reynolds number 10^7.
+* [Turbulent wake of a cylinder](/benchmarks/fig-174-cylinder-turbulent-wake.md) — Oil-fog slice, 40 diameters long and centred 50 diameters downstream, at Reynolds number 1770.
+* [Separated flow in a diffuser](/benchmarks/fig-175-diffuser-separation.md) — Pulsed hydrogen bubbles: layer attached to the upper wall, detached and recirculating on the lower.
+* [Large-scale structure in a mixing layer](/benchmarks/fig-176-mixing-layer-structure.md) — Nitrogen at 1000 cm/s over helium–argon of the same density at 380 cm/s, 4 and 8 atmospheres.
+* [Vortex pairing](/benchmarks/fig-178-vortex-pairing.md) — Nitrogen at 10 m/s over helium–argon at 3.5 m/s, 8 atmospheres, Reynolds number 850,000: pairing in sequence.
+
 ## 10. Shock waves
 
 * [Normal shock in a supersonic nozzle at $\mathrm{Ma}=1.5$](/benchmarks/fig-225-normal-shock-in-nozzle.md) — A normal shock in a nozzle at Mach 1.5, with weak oblique waves from tape strips on the walls ending at it.
