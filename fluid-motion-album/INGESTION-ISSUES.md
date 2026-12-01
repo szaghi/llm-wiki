@@ -93,3 +93,11 @@ the normative record.
   million). Printed values kept; a slip for 135,000 is possible.
 * **Figures 223–224:** Mach numbers 0.946 and 0.990 read from the full-page OCR
   and checked on the scan.
+
+## Chapter 11, Supersonic flow
+
+* **Figure 256:** the printed attachment limit (1.4) agrees with the computed
+  detachment Mach number (1.42) for a 10 degree wedge.
+* **Figures 257–258:** the angle of figure 257 is read as semi-vertex.
+* **Figures 252, 255** are qualitative; their models are unknown.
+* **Figure 276:** the printed Mach number agrees with the pressure ratio.

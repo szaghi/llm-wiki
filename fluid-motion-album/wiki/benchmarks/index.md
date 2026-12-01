@@ -231,3 +231,33 @@ specified, B closable, C needs the cited work, D qualitative only.
 * [Airfoil shock when the layer is turbulent](/benchmarks/fig-248-shock-airfoil-turbulent-layer.md) — One shock on an airfoil whose layer is turbulent, free-stream Mach 0.84.
 * [Transonic flow over a circular-arc bump](/benchmarks/fig-250-transonic-bump.md) — Channel flow over a 7 percent circular-arc bump: supersonic region ended by a shock interacting with the turbulent wall layer.
 * [Shock and turbulent boundary layer in a channel](/benchmarks/fig-251-shock-turbulent-layer-channel.md) — Long bump in a transonic channel, two states: weak normal shock (Mach 1.1 ahead) and trailing-edge lambda shock.
+
+## 11. Supersonic flow
+
+* [Model leaving its sabot at Mach 2](/benchmarks/fig-252-model-and-sabot.md) — Finned body fired upstream against a Mach-2 net stream: flow tears the sabot fingers away.
+* [Projectile at Mach 1.015](/benchmarks/fig-253-projectile-mach-1p015.md) — The shell of figures 223–224 slightly above sonic speed: detached bow wave, near field unchanged.
+* [Rifle bullet at Mach 1.1](/benchmarks/fig-254-rifle-bullet-mach-1p1.md) — Shadowgraph and schlieren of a bullet at Mach 1.1 in air.
+* [Airplane model at Mach 1.1](/benchmarks/fig-255-airplane-model-mach-1p1.md) — Winged model in free flight at Mach 1.1: marginally attached bow wave, tip vortices, herringbone from grooves.
+* [Detached bow wave on a 10 degree wedge](/benchmarks/fig-256-thin-wedge-detached.md) — Wedge-plate of 10 degrees semi-vertex angle at Mach 1.32: detached bow wave, density contours.
+* [Attached bow wave on a 22.5 degree cone](/benchmarks/fig-257-cone-attached.md) — Cone of 22.5 degrees at Mach 1.96: conical field, wave straight to the base expansion.
+* [Detached bow wave on a 60 degree cone](/benchmarks/fig-258-cone-detached.md) — Cone of 60 degrees at Mach 1.96: detached wave, embedded subsonic zone.
+* [Cone-cylinder at Mach 1.84](/benchmarks/fig-259-cone-cylinder-mach-1p84.md) — Cone-cylinder of 12.5 degrees semi-vertex angle at Mach 1.84: turbulent layer and Mach waves.
+* [Shock-free forebody at Mach 2.1](/benchmarks/fig-260-shock-free-forebody.md) — Concave-nosed body at Mach 2.1: smooth compression, bow wave away from the body.
+* [Ogive-cylinder at Mach 1.7](/benchmarks/fig-261-ogive-cylinder-mach-1p7.md) — Ogive-cylinder of 2 cm radius at Mach 1.7, small incidence: bow wave, roughness shocks, boattail expansion.
+* [Flat-faced plate and cylinder at Mach 2.0](/benchmarks/fig-262-flat-face-mach-2.md) — Bow-shock stand-off of a plane and an axisymmetric flat-faced body at Mach 2.0, with corner separation.
+* [Flat-faced cylinder at Mach 2.77 in carbon dioxide](/benchmarks/fig-264-cylinder-mach-2p77-co2.md) — Cylinder in free flight at Mach 2.77 in carbon dioxide: bow wave closer, reattachment shocks.
+* [Flat-faced cylinder at Mach 3.6](/benchmarks/fig-265-cylinder-mach-3p6.md) — Cylinder in free flight at Mach 3.6 in air, small negative incidence: wave from reattachment merging with wake wave.
+* [Sphere at Mach 1.53](/benchmarks/fig-266-sphere-mach-1p53.md) — Half-inch sphere at Mach 1.53 in air: subsonic behind the bow wave to 45 degrees, laminar separation near 90.
+* [Hemisphere-cylinder at Mach 1.96](/benchmarks/fig-267-hemisphere-cylinder-mach-1p96.md) — Hemisphere-cylinder at Mach 1.96, nose-radius Reynolds number 82,000: no separation at the junction.
+* [Sphere at Mach 5.7](/benchmarks/fig-268-sphere-mach-5p7.md) — Finite-fringe interferogram of a sphere at Mach 5.7: detached bow wave.
+* [Sphere at Mach 4.01](/benchmarks/fig-269-sphere-mach-4p01.md) — Half-inch sphere at Mach 4.01 in air: separation behind the equator, N-wave.
+* [Nylon sphere at Mach 7.6](/benchmarks/fig-270-sphere-mach-7p6.md) — Sphere at Mach 7.6 in air: bow wave close to the front, Mach waves from the surface.
+* [Sphere over a perforated plate](/benchmarks/fig-271-sphere-perforated-plate.md) — 9/16 inch sphere at Mach 3 over a plate with 1/16 inch holes 1/4 inch apart: acoustic waves below, vortex rings.
+* [Wedge of dead air](/benchmarks/fig-272-wedge-of-dead-air.md) — Mach 1.96 flow separating from a thin plate and reattaching at the corners of a thicker one.
+* [Power-law bodies at Mach 8.8](/benchmarks/fig-273-power-law-bodies.md) — Bodies of revolution of exponents 3/4, 1/2, 1/3 and 1/10 at Mach 8.8 in air: bow waves.
+* [Slender cone in helium at Mach 41](/benchmarks/fig-274-slender-cone-mach-41.md) — Cone of 3 degrees in helium at Mach 41 and Reynolds number 560,000: strong interaction.
+* [Periodic waves from a helium jet](/benchmarks/fig-275-helium-jet-waves.md) — Helium jet from a 0.26 cm nozzle: weak shocks at 85 kHz, 60 degrees from the axis, out of phase.
+* [Supersonic jet, long and short exposure](/benchmarks/fig-276-jet-mach-1p4.md) — Dry air from a 1 cm converging conical nozzle at pressure ratio 3.13, Mach 1.4: mean flow and instant.
+* [Jets from a sharp-edged orifice](/benchmarks/fig-277-orifice-jets.md) — Air through a 5 cm hole at pressure ratios 0.24 and 0.0072: near-parallel turbulent jet and hypersonic jet.
+* [Starting process in a nozzle](/benchmarks/fig-278-nozzle-starting.md) — Shock of Mach 3 passing a plane nozzle: contact surfaces, secondary shock, separated layers.
+* [Laval nozzle with wall disturbances](/benchmarks/fig-279-laval-nozzle-disturbances.md) — Plane Laval nozzle with a disturbing cylinder in the throat and 0.3 mm wall grooves: Mach lines.
