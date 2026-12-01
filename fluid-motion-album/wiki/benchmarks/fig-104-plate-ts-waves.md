@@ -13,6 +13,12 @@ Figures 104–105 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. In
 
 Laminar at 20,000; two-dimensional waves at 100,000; with one degree of incidence transition occurs on the plate.
 
+![Figure 104 of Van Dyke (1982)](/figures/fig-104-p062-a.svg)
+
+![Figure 104 of Van Dyke (1982)](/figures/fig-104-p062-b.svg)
+
+![Figure 105 of Van Dyke (1982)](/figures/fig-105-p062-c.svg)
+
 # Setup
 
 * Flat plate in water, aligned with the stream (104) or at $1^\circ$ (105).

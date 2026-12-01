@@ -13,6 +13,10 @@ Figure 108 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Mushroom plumes leave a heated copper plate periodically; the right picture has the larger heating rate.
 
+![Figure 108 of Van Dyke (1982)](/figures/fig-108-p063-d.svg)
+
+![Figure 108 of Van Dyke (1982)](/figures/fig-108-p063-e.svg)
+
 # Setup
 
 * Heated horizontal copper plate in water; thymol blue reaction as marker.

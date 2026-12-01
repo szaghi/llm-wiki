@@ -13,6 +13,14 @@ Figures 180–181 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Fr
 
 Still air: axisymmetric waves in the first diameter grow into chaos and spray. Coaxial air leaves the near field alone, but suppresses the helical mode 238 diameters downstream.
 
+![Figure 180 of Van Dyke (1982)](/figures/fig-180-p105-a.svg)
+
+![Figure 180 of Van Dyke (1982)](/figures/fig-180-p105-b.svg)
+
+![Figure 181 of Van Dyke (1982)](/figures/fig-181-p105-c.svg)
+
+![Figure 181 of Van Dyke (1982)](/figures/fig-181-p105-d.svg)
+
 # Setup
 
 * Water jet from a nozzle.

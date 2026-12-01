@@ -13,6 +13,10 @@ Figure 185 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surf
 
 A thin gas sheet trails from the rim, fully or in part, when speed and viscosity are large enough.
 
+![Figure 185 of Van Dyke (1982)](/figures/fig-185-p107-a.svg)
+
+![Figure 185 of Van Dyke (1982)](/figures/fig-185-p107-b.svg)
+
 # Setup
 
 * Bubbles rising in mineral oil.

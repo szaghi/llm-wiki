@@ -13,6 +13,8 @@ The unnumbered figure on page 4 of [Van Dyke (1982)](/sources/van-dyke-1982.md),
 
 The street is periodic but seems to disintegrate at the downstream edge, close to the observed upper limit of its stability.
 
+![The unnumbered figure on page 4 of Van Dyke (1982)](/figures/front-p004-a.svg)
+
 # Setup
 
 * Circular cylinder in a wind tunnel.

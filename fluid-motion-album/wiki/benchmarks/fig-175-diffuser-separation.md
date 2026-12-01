@@ -13,6 +13,8 @@ Figure 175 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 A bubble wire across the diffuser shows one wall attached and the other with detachment and recirculation.
 
+![Figure 175 of Van Dyke (1982)](/figures/fig-175-p101-b.svg)
+
 # Setup
 
 * Diffuser in water.

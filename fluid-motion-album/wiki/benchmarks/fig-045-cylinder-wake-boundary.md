@@ -13,6 +13,10 @@ Figures 45–46 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Sepa
 
 Only the boundary of the recirculating region shows. At 41.0, about the upper limit of steady flow, the far wake already oscillates and small gathers travel along the boundary.
 
+![Figure 45 of Van Dyke (1982)](/figures/fig-045-p030-a.svg)
+
+![Figure 46 of Van Dyke (1982)](/figures/fig-046-p030-b.svg)
+
 # Setup
 
 * Circular cylinder coated with condensed milk, set in motion through water.

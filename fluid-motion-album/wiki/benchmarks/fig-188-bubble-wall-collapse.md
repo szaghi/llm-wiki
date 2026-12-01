@@ -13,6 +13,10 @@ Figures 188–189 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Fr
 
 The collapse ends in a jet from the top towards the wall, seen as a thin dark line; it carries the bottom of the bubble ahead as a spike.
 
+![Figure 188 of Van Dyke (1982)](/figures/fig-188-p108-c.svg)
+
+![Figure 189 of Van Dyke (1982)](/figures/fig-189-p109-a.svg)
+
 # Setup
 
 * Spherical bubble made in still water by focused ruby-laser light, close to a flat solid.

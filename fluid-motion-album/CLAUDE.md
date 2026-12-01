@@ -19,13 +19,15 @@ agnostic of every other repository (`DECISIONS.md` D12, D17).
 ## Copyright rules (binding)
 
 - **No photograph of the book enters the repository**, in any form: not the
-  scan, a crop, a trace or a vectorization.
+  scan, a crop or a vectorization. **Exception (owner, 2026-12-01):** the L4
+  vector traces of the figures, in `wiki/figures/`, linked from the case pages
+  (D34 amendment). No other copy of a plate enters.
 - **No legend is copied**: no run of seven or more words shared with a legend,
   printed values and credits excepted. Facts (geometry, conditions, technique) are
   restated in the page's fields; features are described in our own words.
-- **Drawings.** The case pages carry none at present: two generated sets were
-  rejected in review (D34). A new kind of figure needs the owner's agreement.
-  Photographs and their traces stay out of the repository.
+- **Figures.** Each case page carries the trace of its figure below the opening
+  paragraph, one image per panel. Two generated sets were rejected in review
+  (D34); a new kind of figure still needs the owner's agreement.
 
 ## Case pages
 

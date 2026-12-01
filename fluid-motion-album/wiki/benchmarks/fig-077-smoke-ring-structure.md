@@ -13,6 +13,8 @@ Figure 77 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*,
 
 What looks like a closed ring is a toroidal spiral of the shed sheet.
 
+![Figure 77 of Van Dyke (1982)](/figures/fig-077-p044-a.svg)
+
 # Setup
 
 * Tube discharging smoke into still air.

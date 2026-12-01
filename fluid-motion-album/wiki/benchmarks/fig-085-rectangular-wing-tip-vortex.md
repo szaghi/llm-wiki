@@ -13,6 +13,8 @@ Figure 85 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*,
 
 The tip vortex comes off upstream of the trailing edge; the wake stays laminar.
 
+![Figure 85 of Van Dyke (1982)](/figures/fig-085-p051-a.svg)
+
 # Setup
 
 * Rectangular wing, NACA 0012, in water.

@@ -13,6 +13,8 @@ Figure 16 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping f
 
 With the pair across the stream, no eddy is seen.
 
+![Figure 16 of Van Dyke (1982)](/figures/fig-016-p016-b.svg)
+
 # Setup
 
 * Two equal circular cylinders abreast, glycerine.

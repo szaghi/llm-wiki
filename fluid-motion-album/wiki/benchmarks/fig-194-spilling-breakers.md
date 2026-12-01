@@ -13,6 +13,10 @@ Figures 194–195 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Fr
 
 Steep two-dimensional waves become a regular three-dimensional pattern by nonlinear instability.
 
+![Figure 194 of Van Dyke (1982)](/figures/fig-194-p114-a.svg)
+
+![Figure 195 of Van Dyke (1982)](/figures/fig-195-p114-b.svg)
+
 # Setup
 
 * Large outdoor basin with an oscillating wavemaker.

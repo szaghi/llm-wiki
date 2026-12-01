@@ -13,6 +13,10 @@ Figures 208–209 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Na
 
 Smoke shows the streamlines, an interferogram the isotherms at nearly the same conditions. The fluid below the inner cylinder is almost still.
 
+![Figure 208 of Van Dyke (1982)](/figures/fig-208-p122-a.svg)
+
+![Figure 209 of Van Dyke (1982)](/figures/fig-209-p122-b.svg)
+
 # Setup
 
 * Horizontal concentric cylinders, air at atmospheric pressure, the inner one hotter.

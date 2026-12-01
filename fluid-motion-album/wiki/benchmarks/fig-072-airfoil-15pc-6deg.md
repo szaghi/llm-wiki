@@ -13,6 +13,8 @@ Figure 72 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation
 
 Smoke in a wind tunnel marks separation over the upper surface.
 
+![Figure 72 of Van Dyke (1982)](/figures/fig-072-p041-a.svg)
+
 # Setup
 
 * Symmetrical profile, wind tunnel.

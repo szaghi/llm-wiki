@@ -13,6 +13,8 @@ Figure 202 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural c
 
 Isotherms around a heated cylinder across a fully developed laminar channel flow. Free convection makes the pattern asymmetric from top to bottom.
 
+![Figure 202 of Van Dyke (1982)](/figures/fig-202-p118-a.svg)
+
 # Setup
 
 * Copper cylinder spanning a rectangular channel, fully developed laminar air flow.

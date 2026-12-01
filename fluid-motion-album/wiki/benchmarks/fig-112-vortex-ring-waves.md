@@ -13,6 +13,22 @@ Figures 112, 114 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Ins
 
 A ring pushed from a 5 cm orifice grows sinusoidal waves, seven around it at the lower Reynolds number, eight at the higher, until it breaks down.
 
+![Figure 112 of Van Dyke (1982)](/figures/fig-112-p066-a.svg)
+
+![Figure 112 of Van Dyke (1982)](/figures/fig-112-p066-b.svg)
+
+![Figure 112 of Van Dyke (1982)](/figures/fig-112-p066-c.svg)
+
+![Figure 112 of Van Dyke (1982)](/figures/fig-112-p066-d.svg)
+
+![Figure 112 of Van Dyke (1982)](/figures/fig-112-p066-e.svg)
+
+![Figure 114 of Van Dyke (1982)](/figures/fig-114-p067-b.svg)
+
+![Figure 114 of Van Dyke (1982)](/figures/fig-114-p067-c.svg)
+
+![Figure 114 of Van Dyke (1982)](/figures/fig-114-p067-d.svg)
+
 # Setup
 
 * Circular orifice in water, dye-laden ejection.

@@ -13,6 +13,8 @@ Figure 30 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar fl
 
 A pulsed tellurium wire normal to the plate leaves a thin cloud which, moments later, has the shape of the velocity profile.
 
+![Figure 30 of Van Dyke (1982)](/figures/fig-030-p022-b.svg)
+
 # Setup
 
 * Flat plate in a water stream; wire perpendicular to it at the left.

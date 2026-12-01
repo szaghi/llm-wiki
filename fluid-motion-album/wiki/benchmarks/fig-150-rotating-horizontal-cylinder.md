@@ -13,6 +13,8 @@ Figure 150 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Thickened fingers form at equal distances along the axis, climb with the wall and drop again as sheets across the axis.
 
+![Figure 150 of Van Dyke (1982)](/figures/fig-150-p087-b.svg)
+
 # Setup
 
 * Hollow Plexiglas cylinder, partly filled, turning about a horizontal axis.

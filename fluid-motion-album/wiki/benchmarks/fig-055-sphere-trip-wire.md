@@ -13,6 +13,14 @@ Figures 55–58 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Sepa
 
 The Prandtl–Wieselsberger experiment. Untripped, the laminar layer separates ahead of the equator; tripped, a turbulent layer separates farther back and the wake and drag shrink.
 
+![Figure 55 of Van Dyke (1982)](/figures/fig-055-p034-a.svg)
+
+![Figure 56 of Van Dyke (1982)](/figures/fig-056-p034-b.svg)
+
+![Figure 57 of Van Dyke (1982)](/figures/fig-057-p035-a.svg)
+
+![Figure 58 of Van Dyke (1982)](/figures/fig-058-p035-b.svg)
+
 # Setup
 
 * Sphere in water; in figures 57 and 58 it carries a trip-wire hoop upstream of the equator.

@@ -13,6 +13,8 @@ Figure 203 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural c
 
 The plume follows the self-similar boundary-layer solution, its width growing as the 2/5 power of height.
 
+![Figure 203 of Van Dyke (1982)](/figures/fig-203-p119-a.svg)
+
 # Setup
 
 * Thin horizontal wire heated in still air.

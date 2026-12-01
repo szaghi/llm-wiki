@@ -13,6 +13,8 @@ Figure 168 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 Oblique and normal shocks adjust the jet to the ambient pressure; the diamonds remain visible in the turbulent part.
 
+![Figure 168 of Van Dyke (1982)](/figures/fig-168-p098-b.svg)
+
 # Setup
 
 * Round air jet, slightly over-expanded.

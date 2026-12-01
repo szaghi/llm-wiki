@@ -13,6 +13,16 @@ Figures 96–98 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vort
 
 The widened wake settles into two staggered rows. Smoke at different heights shows both shear layers, one, or the outer flow. In the frame of the vortices the pattern resembles von Kármán's.
 
+![Figure 96 of Van Dyke (1982)](/figures/fig-096-p057-a.svg)
+
+![Figure 96 of Van Dyke (1982)](/figures/fig-096-p057-b.svg)
+
+![Figure 97 of Van Dyke (1982)](/figures/fig-097-p057-c.svg)
+
+![Figure 97 of Van Dyke (1982)](/figures/fig-097-p057-d.svg)
+
+![Figure 98 of Van Dyke (1982)](/figures/fig-098-p057-e.svg)
+
 # Setup
 
 * Circular cylinder.

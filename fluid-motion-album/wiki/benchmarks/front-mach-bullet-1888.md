@@ -13,6 +13,8 @@ The unnumbered frontispiece (page 2) of [Van Dyke (1982)](/sources/van-dyke-1982
 
 Ernst Mach's schlieren picture of a bullet; the print is some thirty times the size of its negative (under 5 mm). Fixed wires appear as the vertical white lines.
 
+![The unnumbered frontispiece (page 2) of Van Dyke (1982)](/figures/front-p002-a.svg)
+
 # Setup
 
 * Bullet of brass, free flight.

@@ -13,6 +13,10 @@ Figure 255 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 Plan view with lifting wings and trailing vortices; side view with pressure pulses from grooves that trip the layer over the rear half.
 
+![Figure 255 of Van Dyke (1982)](/figures/fig-255-p157-a.svg)
+
+![Figure 255 of Van Dyke (1982)](/figures/fig-255-p157-b.svg)
+
 # Setup
 
 * Winged model fired from a gun into still air.

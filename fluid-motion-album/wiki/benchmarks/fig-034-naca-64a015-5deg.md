@@ -13,6 +13,8 @@ Figure 34 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation
 
 The profile of figure 23 raised to 5 degrees. The laminar layer on the suction side comes off over the rear part of the chord; the pressure side leaves cleanly at the trailing edge.
 
+![Figure 34 of Van Dyke (1982)](/figures/fig-034-p025-b.svg)
+
 # Setup
 
 * NACA 64A015 profile, plane flow, water.

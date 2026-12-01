@@ -13,6 +13,8 @@ Figure 117 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Laminar at the nozzle; one diameter downstream instability sets in, then rings, then turbulence.
 
+![Figure 117 of Van Dyke (1982)](/figures/fig-117-p070-a.svg)
+
 # Setup
 
 * Round jet of carbon dioxide into air.

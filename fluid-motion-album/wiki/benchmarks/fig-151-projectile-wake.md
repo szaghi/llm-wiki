@@ -13,6 +13,8 @@ Figure 151 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 Several hundred wake diameters behind the bullet, the irregular edge between turbulent and irrotational air is remarkably sharp.
 
+![Figure 151 of Van Dyke (1982)](/figures/fig-151-p088-a.svg)
+
 # Setup
 
 * Wake of a bullet in still air.

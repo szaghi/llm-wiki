@@ -13,6 +13,16 @@ Figures 109–111 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. In
 
 Arrowhead patches of turbulence in a laminar layer, growing nearly linearly as they travel downstream. Their outline gets more regular and the leading edge steeper with Reynolds number.
 
+![Figure 109 of Van Dyke (1982)](/figures/fig-109-p064-a.svg)
+
+![Figure 110 of Van Dyke (1982)](/figures/fig-110-p064-b.svg)
+
+![Figure 111 of Van Dyke (1982)](/figures/fig-111-p065-a.svg)
+
+![Figure 111 of Van Dyke (1982)](/figures/fig-111-p065-b.svg)
+
+![Figure 111 of Van Dyke (1982)](/figures/fig-111-p065-c.svg)
+
 # Setup
 
 * Flat plate, laminar layer, spots triggered at random.

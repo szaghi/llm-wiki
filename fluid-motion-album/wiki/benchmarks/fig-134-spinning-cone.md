@@ -13,6 +13,8 @@ Figure 134 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Spiral vortices that become lacy as they develop along the cone.
 
+![Figure 134 of Van Dyke (1982)](/figures/fig-134-p079-a.svg)
+
 # Setup
 
 * Cone spinning about its axis in an axial air stream.

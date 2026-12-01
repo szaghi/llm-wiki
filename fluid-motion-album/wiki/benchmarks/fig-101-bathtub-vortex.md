@@ -13,6 +13,8 @@ Figure 101 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*
 
 Water enters tangentially at the top of a tank and leaves at the bottom; the air core shows a varicose surface.
 
+![Figure 101 of Van Dyke (1982)](/figures/fig-101-p059-a.svg)
+
 # Setup
 
 * Tank of the San Francisco Exploratorium.

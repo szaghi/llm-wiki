@@ -13,6 +13,8 @@ Figure 25 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar fl
 
 Very slow fluid at the rear makes the onset of separation hard to see.
 
+![Figure 25 of Van Dyke (1982)](/figures/fig-025-p020-b.svg)
+
 # Setup
 
 * Sphere in water, wall effects negligible.

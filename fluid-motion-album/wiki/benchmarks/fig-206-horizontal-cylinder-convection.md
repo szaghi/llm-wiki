@@ -13,6 +13,8 @@ Figure 206 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural c
 
 The two layers meet at the top, where a steady laminar plume begins, as in figure 203.
 
+![Figure 206 of Van Dyke (1982)](/figures/fig-206-p121-a.svg)
+
 # Setup
 
 * Horizontal circular cylinder in air.

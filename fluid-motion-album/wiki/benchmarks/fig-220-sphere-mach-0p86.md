@@ -13,6 +13,8 @@ Figure 220 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *9. Subsonic 
 
 The shock makes the layer separate ahead of the equator, unlike the low-speed case of figure 58.
 
+![Figure 220 of Van Dyke (1982)](/figures/fig-220-p129-a.svg)
+
 # Setup
 
 * Sphere in free flight in air.

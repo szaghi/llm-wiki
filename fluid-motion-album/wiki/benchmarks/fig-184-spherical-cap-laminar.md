@@ -13,6 +13,8 @@ Figure 184 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surf
 
 Schlieren shows a laminar ring spiralling under the cap.
 
+![Figure 184 of Van Dyke (1982)](/figures/fig-184-p106-c.svg)
+
 # Setup
 
 * Bubble rising in a large tank of mineral oil.

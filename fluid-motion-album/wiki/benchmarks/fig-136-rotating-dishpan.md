@@ -13,6 +13,8 @@ Figure 136 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 A laboratory atmosphere: thin jet streams among vortices of many sizes on the free surface.
 
+![Figure 136 of Van Dyke (1982)](/figures/fig-136-p080-a.svg)
+
 # Setup
 
 * Cylinder of water, rotating counterclockwise, with rim heating and central cooling.

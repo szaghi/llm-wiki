@@ -13,6 +13,8 @@ Figure 70 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation
 
 The layer separates laminar at the step; the flow stays steady and laminar for a while and becomes turbulent downstream.
 
+![Figure 70 of Van Dyke (1982)](/figures/fig-070-p040-b.svg)
+
 # Setup
 
 * Body of revolution with a backward step, water.

@@ -13,6 +13,8 @@ Figure 7 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping fl
 
 Still nearly symmetric; whether a small separation exists behind the plate is left open by the author.
 
+![Figure 7 of Van Dyke (1982)](/figures/fig-007-p011-b.svg)
+
 # Setup
 
 * Flat plate normal to a uniform stream of glycerine.

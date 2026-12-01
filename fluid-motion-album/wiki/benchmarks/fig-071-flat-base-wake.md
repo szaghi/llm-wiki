@@ -13,6 +13,8 @@ Figure 71 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation
 
 The laminar layer leaves the base and encloses a laminar dead-water region; transition comes farther on.
 
+![Figure 71 of Van Dyke (1982)](/figures/fig-071-p040-c.svg)
+
 # Setup
 
 * Body of revolution with a flat base.

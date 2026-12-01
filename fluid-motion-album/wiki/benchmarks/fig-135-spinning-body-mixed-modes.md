@@ -13,6 +13,8 @@ Figure 135 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Tollmien–Schlichting waves and spiral vortices at once.
 
+![Figure 135 of Van Dyke (1982)](/figures/fig-135-p079-b.svg)
+
 # Setup
 
 * Spinning body with a cylindrical part in a smoke tunnel.

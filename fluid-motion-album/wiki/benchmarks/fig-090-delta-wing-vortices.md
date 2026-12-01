@@ -13,6 +13,10 @@ Figures 90–91 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vort
 
 A symmetric pair of leading-edge vortices, nearly conical over most of the wing; a section at the trailing edge shows them end-on.
 
+![Figure 90 of Van Dyke (1982)](/figures/fig-090-p054-a.svg)
+
+![Figure 91 of Van Dyke (1982)](/figures/fig-091-p054-b.svg)
+
 # Setup
 
 * Thin triangular wing in water.

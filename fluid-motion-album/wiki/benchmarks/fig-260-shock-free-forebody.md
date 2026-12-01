@@ -13,6 +13,8 @@ Figure 260 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 Axisymmetric relative of figure 227: the nose compresses smoothly and the bow wave forms farther out. The weak shock comes from a tip bent in the firing.
 
+![Figure 260 of Van Dyke (1982)](/figures/fig-260-p160-b.svg)
+
 # Setup
 
 * Body of revolution with a concave nose in free flight.

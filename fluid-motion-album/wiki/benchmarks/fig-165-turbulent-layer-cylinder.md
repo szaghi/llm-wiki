@@ -13,6 +13,8 @@ Figure 165 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 The turbulent counterpart of figure 92.
 
+![Figure 165 of Van Dyke (1982)](/figures/fig-165-p096-c.svg)
+
 # Setup
 
 * Circular cylinder normal to a wall in a turbulent layer.

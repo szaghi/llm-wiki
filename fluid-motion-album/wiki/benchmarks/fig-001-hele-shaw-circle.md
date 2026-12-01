@@ -13,6 +13,8 @@ Figure 1 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping fl
 
 A thin viscous layer between close plates gives, in plan view, the streamlines of plane potential flow. Nothing separates, although the real flow around a bluff body would.
 
+![Figure 1 of Van Dyke (1982)](/figures/fig-001-p008-a.svg)
+
 # Setup
 
 * Circle between two parallel plates, uniform stream from the left.

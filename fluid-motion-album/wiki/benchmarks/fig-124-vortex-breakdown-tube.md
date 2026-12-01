@@ -13,6 +13,12 @@ Figure 124 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Three types of breakdown as speed or swirl increase.
 
+![Figure 124 of Van Dyke (1982)](/figures/fig-124-p074-a.svg)
+
+![Figure 124 of Van Dyke (1982)](/figures/fig-124-p074-b.svg)
+
+![Figure 124 of Van Dyke (1982)](/figures/fig-124-p074-c.svg)
+
 # Setup
 
 * Slightly diverging tube, swirl given by vanes upstream.

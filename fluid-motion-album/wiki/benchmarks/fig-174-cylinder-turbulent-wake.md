@@ -13,6 +13,8 @@ Figure 174 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 Instantaneous pattern of the far wake in a laser sheet.
 
+![Figure 174 of Van Dyke (1982)](/figures/fig-174-p101-a.svg)
+
 # Setup
 
 * Circular cylinder.

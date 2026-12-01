@@ -13,6 +13,8 @@ Figure 186 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surf
 
 The turbulent wake's boundary resembles that of figure 151.
 
+![Figure 186 of Van Dyke (1982)](/figures/fig-186-p107-c.svg)
+
 # Setup
 
 * Bubble rising in water.

@@ -13,6 +13,18 @@ Figures 242–243 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. S
 
 A plane shock runs off a step. At $\mathrm{Ma}_s=1.3$ the corner signal spreads upstream as a circular expansion; at $2.4$ the flow behind the shock is supersonic and nothing travels upstream.
 
+![Figure 242 of Van Dyke (1982)](/figures/fig-242-p148-a.svg)
+
+![Figure 242 of Van Dyke (1982)](/figures/fig-242-p148-c.svg)
+
+![Figure 242 of Van Dyke (1982)](/figures/fig-242-p148-e.svg)
+
+![Figure 243 of Van Dyke (1982)](/figures/fig-243-p148-b.svg)
+
+![Figure 243 of Van Dyke (1982)](/figures/fig-243-p148-d.svg)
+
+![Figure 243 of Van Dyke (1982)](/figures/fig-243-p148-f.svg)
+
 # Setup
 
 * Backward step of $90^\circ$ (read off the photograph) in a shock tube, shock from the left; three frames per Mach number.

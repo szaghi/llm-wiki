@@ -13,6 +13,14 @@ Figure 222 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *9. Subsonic 
 
 As the stream nears sonic speed the shedding gives way to a necked wake that lasts into supersonic flow.
 
+![Figure 222 of Van Dyke (1982)](/figures/fig-222-p131-a.svg)
+
+![Figure 222 of Van Dyke (1982)](/figures/fig-222-p131-b.svg)
+
+![Figure 222 of Van Dyke (1982)](/figures/fig-222-p131-c.svg)
+
+![Figure 222 of Van Dyke (1982)](/figures/fig-222-p131-d.svg)
+
 # Setup
 
 * Circular cylinder.

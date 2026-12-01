@@ -13,6 +13,8 @@ Figure 252 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 A gun-launched model in a supersonic stream sheds the plastic sabot that protected it, breaking a wire grid to trigger the spark.
 
+![Figure 252 of Van Dyke (1982)](/figures/fig-252-p154-a.svg)
+
 # Setup
 
 * Finned axisymmetric body fired against a wind-tunnel stream.

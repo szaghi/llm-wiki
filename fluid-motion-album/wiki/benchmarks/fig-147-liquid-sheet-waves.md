@@ -13,6 +13,10 @@ Figure 147 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Side view: the growth expected from two-dimensional theory, then a complex wave. The drops on the axis come from the collapse of the rims.
 
+![Figure 147 of Van Dyke (1982)](/figures/fig-147-p086-a.svg)
+
+![Figure 147 of Van Dyke (1982)](/figures/fig-147-p086-b.svg)
+
 # Setup
 
 * Water sheet ejected downward from a fan-spray nozzle vibrated normal to it.

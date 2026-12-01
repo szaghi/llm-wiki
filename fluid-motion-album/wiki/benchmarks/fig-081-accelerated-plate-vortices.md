@@ -13,6 +13,18 @@ Figure 81 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*,
 
 A balsa-wood plate, moving vertically, draws benzene vapour into the vortex sheet from its edges, which the spark shadowgraphs show.
 
+![Figure 81 of Van Dyke (1982)](/figures/fig-081-p048-a.svg)
+
+![Figure 81 of Van Dyke (1982)](/figures/fig-081-p048-b.svg)
+
+![Figure 81 of Van Dyke (1982)](/figures/fig-081-p048-c.svg)
+
+![Figure 81 of Van Dyke (1982)](/figures/fig-081-p048-d.svg)
+
+![Figure 81 of Van Dyke (1982)](/figures/fig-081-p048-e.svg)
+
+![Figure 81 of Van Dyke (1982)](/figures/fig-081-p048-f.svg)
+
 # Setup
 
 * Square plate moved normal to itself from rest in air; pins a quarter of an inch apart give the scale.

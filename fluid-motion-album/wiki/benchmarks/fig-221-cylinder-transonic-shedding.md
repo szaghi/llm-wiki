@@ -13,6 +13,22 @@ Figure 221 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *9. Subsonic 
 
 Left, purely subsonic; right, intermittently supercritical flow.
 
+![Figure 221 of Van Dyke (1982)](/figures/fig-221-p130-a.svg)
+
+![Figure 221 of Van Dyke (1982)](/figures/fig-221-p130-b.svg)
+
+![Figure 221 of Van Dyke (1982)](/figures/fig-221-p130-c.svg)
+
+![Figure 221 of Van Dyke (1982)](/figures/fig-221-p130-d.svg)
+
+![Figure 221 of Van Dyke (1982)](/figures/fig-221-p130-e.svg)
+
+![Figure 221 of Van Dyke (1982)](/figures/fig-221-p130-f.svg)
+
+![Figure 221 of Van Dyke (1982)](/figures/fig-221-p130-g.svg)
+
+![Figure 221 of Van Dyke (1982)](/figures/fig-221-p130-h.svg)
+
 # Setup
 
 * Circular cylinder, slightly distorted by parallax.

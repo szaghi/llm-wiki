@@ -13,6 +13,10 @@ Figures 94–95 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vort
 
 Two streets in two fluids and two countries that look alike. The sheet first widens for some diameters.
 
+![Figure 94 of Van Dyke (1982)](/figures/fig-094-p056-a.svg)
+
+![Figure 95 of Van Dyke (1982)](/figures/fig-095-p056-b.svg)
+
 # Setup
 
 * Circular cylinder in water (94) or in a low-turbulence wind tunnel (95).

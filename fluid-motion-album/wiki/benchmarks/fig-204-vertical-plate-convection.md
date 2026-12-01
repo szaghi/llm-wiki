@@ -13,6 +13,8 @@ Figure 204 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural c
 
 Steady laminar layer with isotherms seen as fringes; the layer is thick at this Grashof number.
 
+![Figure 204 of Van Dyke (1982)](/figures/fig-204-p120-a.svg)
+
 # Setup
 
 * Vertical plate, uniformly heated, in air.

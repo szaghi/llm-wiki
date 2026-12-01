@@ -13,6 +13,8 @@ Figure 182 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surf
 
 Nearly spherical, slightly stretched by the walls, with fore-and-aft symmetry.
 
+![Figure 182 of Van Dyke (1982)](/figures/fig-182-p106-a.svg)
+
 # Setup
 
 * Bubble centred in a vertical tube of silicone oil.

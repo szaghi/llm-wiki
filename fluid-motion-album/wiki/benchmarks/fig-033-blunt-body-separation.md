@@ -13,6 +13,8 @@ Figure 33 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation
 
 Same Reynolds number and incidence as the ogive of figure 22, with a blunter nose: the laminar layer separates, becomes turbulent and reattaches, closing a short bubble.
 
+![Figure 33 of Van Dyke (1982)](/figures/fig-033-p025-a.svg)
+
 # Setup
 
 * Body of revolution blunter than a Rankine ogive, zero incidence, water.

@@ -13,6 +13,10 @@ Figures 152–153 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Tu
 
 Laminar shear layers behind the holes break down into turbulence; behind a finer grid the wakes merge quickly and the field decays nearly isotropically.
 
+![Figure 152 of Van Dyke (1982)](/figures/fig-152-p089-a.svg)
+
+![Figure 153 of Van Dyke (1982)](/figures/fig-153-p089-b.svg)
+
 # Setup
 
 * Perforated plate across a uniform stream, smoke wires.

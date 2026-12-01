@@ -13,6 +13,8 @@ Figure 32 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation
 
 White smoke from drops of titanium tetrachloride on the surface marks the laminar layer leaving the rear of a thin ellipse.
 
+![Figure 32 of Van Dyke (1982)](/figures/fig-032-p024-a.svg)
+
 # Setup
 
 * Elliptic cylinder, axis ratio 6:1, zero incidence, wind tunnel.

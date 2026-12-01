@@ -13,6 +13,8 @@ Figure 89 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*,
 
 The cross-flow Mach number is subsonic, so the bow shock stands farther and farther off along the cylinder. A weak shock starts at the cone–cylinder junction, others lie between the rear and the shed vortices.
 
+![Figure 89 of Van Dyke (1982)](/figures/fig-089-p053-b.svg)
+
 # Setup
 
 * Long cone-cylinder, probably that of figure 88 (the legend does not say).

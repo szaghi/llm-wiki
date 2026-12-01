@@ -13,6 +13,8 @@ Figure 130 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 The outer cylinder is started first, then the inner one slowly: a barber-pole of laminar and turbulent bands.
 
+![Figure 130 of Van Dyke (1982)](/figures/fig-130-p077-b.svg)
+
 # Setup
 
 * Counter-rotating cylinders.

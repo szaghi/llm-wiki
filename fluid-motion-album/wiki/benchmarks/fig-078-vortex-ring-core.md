@@ -13,6 +13,8 @@ Figure 78 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*,
 
 The low density in the core makes it dark; the tube had been cooled to bring out the outer parts. Half of the picture is a mirror image.
 
+![Figure 78 of Van Dyke (1982)](/figures/fig-078-p045-a.svg)
+
 # Setup
 
 * Tube in air; a pulse leaves its mouth.

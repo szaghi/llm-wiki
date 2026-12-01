@@ -13,6 +13,8 @@ Figure 39 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation
 
 A tall block with an essentially plane flow: the eddy ahead of it is closed, whereas the three-dimensional one of figure 92 drains around the sides.
 
+![Figure 39 of Van Dyke (1982)](/figures/fig-039-p027-b.svg)
+
 # Setup
 
 * Rectangular block on a plate; laminar oncoming layer thin against the block height.

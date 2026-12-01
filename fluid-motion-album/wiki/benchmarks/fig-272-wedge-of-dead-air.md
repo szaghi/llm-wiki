@@ -13,6 +13,8 @@ Figure 272 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 The separated region acts like a solid wedge-shaped leading edge: straight shock, then an expansion at the corner.
 
+![Figure 272 of Van Dyke (1982)](/figures/fig-272-p167-b.svg)
+
 # Setup
 
 * Thin plate ahead of a thicker one in a wind tunnel.

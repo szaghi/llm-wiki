@@ -13,6 +13,16 @@ Figures 63–65 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Sepa
 
 Dye shows the spiral sheet from each edge; aluminium dust shows the pair of standing eddies, whose length grows as the two-thirds power of time before the wake breaks into a street.
 
+![Figure 63 of Van Dyke (1982)](/figures/fig-063-p038-a.svg)
+
+![Figure 63 of Van Dyke (1982)](/figures/fig-063-p038-b.svg)
+
+![Figure 63 of Van Dyke (1982)](/figures/fig-063-p038-c.svg)
+
+![Figure 64 of Van Dyke (1982)](/figures/fig-064-p038-d.svg)
+
+![Figure 65 of Van Dyke (1982)](/figures/fig-065-p038-e.svg)
+
 # Setup
 
 * Flat plate moved normal to itself from rest in water.

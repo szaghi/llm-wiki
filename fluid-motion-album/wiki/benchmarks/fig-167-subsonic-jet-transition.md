@@ -13,6 +13,8 @@ Figure 167 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 The laminar edge goes unstable as in figure 102 and the whole jet becomes turbulent.
 
+![Figure 167 of Van Dyke (1982)](/figures/fig-167-p098-a.svg)
+
 # Setup
 
 * Round air jet into still air.

@@ -13,6 +13,10 @@ Figures 26–27 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Lami
 
 A towed steel ball, photographed behind its equator at two speeds below the onset of separation.
 
+![Figure 26 of Van Dyke (1982)](/figures/fig-026-p021-a.svg)
+
+![Figure 27 of Van Dyke (1982)](/figures/fig-027-p021-b.svg)
+
 # Setup
 
 * Steel ball bearing held sideways on a fine piano wire and towed through water; equatorial light sheet.

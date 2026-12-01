@@ -13,6 +13,12 @@ Figure 190 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surf
 
 Regular cavitation with wall nuclei in water at 204 °C, missing nuclei, higher fluctuation frequency in boiling water at 133 °C, and cavitation in cold water containing air.
 
+![Figure 190 of Van Dyke (1982)](/figures/fig-190-p109-b.svg)
+
+![Figure 190 of Van Dyke (1982)](/figures/fig-190-p109-c.svg)
+
+![Figure 190 of Van Dyke (1982)](/figures/fig-190-p109-d.svg)
+
 # Setup
 
 * Nozzle throat with fast water flow.

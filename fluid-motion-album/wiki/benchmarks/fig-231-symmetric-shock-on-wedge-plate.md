@@ -13,6 +13,8 @@ Figure 231 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 A shock tube serves as a short-duration wind tunnel: after the incident shock has passed, a steady supersonic stream flows past a plate with a wedge-shaped nose.
 
+![Figure 231 of Van Dyke (1982)](/figures/fig-231-p139-c.svg)
+
 # Setup
 
 * Plate with a wedge nose of $10^\circ$ semi-vertex angle, at zero incidence; the faces become parallel behind a shoulder (read off the photograph).

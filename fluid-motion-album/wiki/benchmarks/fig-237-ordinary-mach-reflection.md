@@ -13,6 +13,8 @@ Figure 237 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 Constant-density fringes of the double-sided Mach reflection on a symmetric wedge, with the density jump across each slip line visible.
 
+![Figure 237 of Van Dyke (1982)](/figures/fig-237-p144-a.svg)
+
 # Setup
 
 * Symmetric wedge of $22.5^\circ$ half angle, plane shock normal to the axis.

@@ -13,6 +13,8 @@ Figure 21 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar fl
 
 Dye leaked into the boundary layer marks the core of a wake that stays laminar over the whole picture; instability and transition come farther downstream.
 
+![Figure 21 of Van Dyke (1982)](/figures/fig-021-p018-a.svg)
+
 # Setup
 
 * Slender body of revolution with a sharp tail, aligned with the stream, held by fine tungsten wires in a water tunnel.

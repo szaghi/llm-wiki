@@ -13,6 +13,8 @@ Figure 240 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 A shock enters a box through a window, diffracts, and reflects from the end wall into a complicated but repeatable pattern of shocks, slip lines and vortices.
 
+![Figure 240 of Van Dyke (1982)](/figures/fig-240-p145-c.svg)
+
 # Setup
 
 * Rectangular box with a window at one end; shock in nitrogen.

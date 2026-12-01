@@ -13,6 +13,10 @@ Figure 251 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 A long bump in a transonic channel. In the first frame a weak normal shock stands on the profile; in the second a lambda shock springs from the trailing edge.
 
+![Figure 251 of Van Dyke (1982)](/figures/fig-251-p153-a.svg)
+
+![Figure 251 of Van Dyke (1982)](/figures/fig-251-p153-b.svg)
+
 # Setup
 
 * Long wall bump whose rear part is a circular arc; two back-pressure states.

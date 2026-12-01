@@ -13,6 +13,8 @@ Figure 257 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 Supersonic everywhere between wave and cone, so the field is conical.
 
+![Figure 257 of Van Dyke (1982)](/figures/fig-257-p159-a.svg)
+
 # Setup
 
 * Cone in a supersonic wind tunnel.

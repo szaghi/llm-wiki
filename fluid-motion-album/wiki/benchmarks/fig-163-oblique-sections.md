@@ -13,6 +13,12 @@ Figure 163 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 Sections inclined downstream and upstream by 45 degrees differ: hairpins are lit along or across.
 
+![Figure 163 of Van Dyke (1982)](/figures/fig-163-p095-b.svg)
+
+![Figure 163 of Van Dyke (1982)](/figures/fig-163-p095-c.svg)
+
+![Figure 163 of Van Dyke (1982)](/figures/fig-163-p095-d.svg)
+
 # Setup
 
 * Turbulent layer over a wall, light sheet.

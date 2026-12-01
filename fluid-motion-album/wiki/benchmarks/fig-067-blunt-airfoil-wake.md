@@ -13,6 +13,10 @@ Figures 67–68 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Sepa
 
 Schlieren frame with waves running upstream alternately over the two sides from the shedding wake, and a 1/400 s exposure that averages about a dozen cycles.
 
+![Figure 67 of Van Dyke (1982)](/figures/fig-067-p039-b.svg)
+
+![Figure 68 of Van Dyke (1982)](/figures/fig-068-p039-c.svg)
+
 # Setup
 
 * Airfoil with a blunt base; laminar separation at the base.

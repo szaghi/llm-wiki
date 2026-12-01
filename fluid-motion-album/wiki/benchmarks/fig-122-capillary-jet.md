@@ -13,6 +13,12 @@ Figures 122–123 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. In
 
 The last forcing wavelength is close to Rayleigh's fastest-growing one; the longer ones grow secondary swellings between the crests. Rotation amplifies the instability.
 
+![Figure 122 of Van Dyke (1982)](/figures/fig-122-p073-a.svg)
+
+![Figure 122 of Van Dyke (1982)](/figures/fig-122-p073-b.svg)
+
+![Figure 123 of Van Dyke (1982)](/figures/fig-123-p073-c.svg)
+
 # Setup
 
 * Water jet from a tube, perturbed by a loudspeaker.

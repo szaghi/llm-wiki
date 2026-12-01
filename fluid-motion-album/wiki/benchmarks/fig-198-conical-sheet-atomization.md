@@ -13,6 +13,10 @@ Figure 198 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surf
 
 The waves amplify, as they do in figure 147, until the sheet breaks.
 
+![Figure 198 of Van Dyke (1982)](/figures/fig-198-p115-c.svg)
+
+![Figure 198 of Van Dyke (1982)](/figures/fig-198-p115-d.svg)
+
 # Setup
 
 * Nozzle that spreads glycerine as a hollow cone.

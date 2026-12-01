@@ -13,6 +13,10 @@ Figure 137 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 A five-wave pattern, drifting slowly counterclockwise, pulsates by itself; two instants of the cycle.
 
+![Figure 137 of Van Dyke (1982)](/figures/fig-137-p081-a.svg)
+
+![Figure 137 of Van Dyke (1982)](/figures/fig-137-p081-b.svg)
+
 # Setup
 
 * Water between cylinders, rotating, heated at the rim and from a base ring.

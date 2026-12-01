@@ -13,6 +13,8 @@ Figure 23 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar fl
 
 Laminar flow past a symmetric profile with no visible separation, although a small one near the trailing edge would be expected.
 
+![Figure 23 of Van Dyke (1982)](/figures/fig-023-p019-b.svg)
+
 # Setup
 
 * NACA 64A015 profile, plane flow, water tunnel.

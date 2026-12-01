@@ -13,6 +13,8 @@ Figure 38 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation
 
 The layer, dark because it holds no bubbles, leaves the wall near the start of the convex part, stays laminar while the dark line lasts and then becomes turbulent.
 
+![Figure 38 of Van Dyke (1982)](/figures/fig-038-p027-a.svg)
+
 # Setup
 
 * Wall with a convex surface downstream of a plate whose leading edge is out of view, water.

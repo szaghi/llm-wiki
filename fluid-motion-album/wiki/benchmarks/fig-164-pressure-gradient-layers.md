@@ -13,6 +13,10 @@ Figure 164 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 A strong favourable gradient stretches and relaminarizes the layer; a strong adverse one thickens and separates it.
 
+![Figure 164 of Van Dyke (1982)](/figures/fig-164-p096-a.svg)
+
+![Figure 164 of Van Dyke (1982)](/figures/fig-164-p096-b.svg)
+
 # Setup
 
 * Turbulent layer on a wall with an imposed pressure gradient.

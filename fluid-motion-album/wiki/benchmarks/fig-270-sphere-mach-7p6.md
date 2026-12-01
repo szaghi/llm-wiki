@@ -13,6 +13,8 @@ Figure 270 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 The bow wave is forced close to the body; Mach waves from the surface mark the end of the subsonic region.
 
+![Figure 270 of Van Dyke (1982)](/figures/fig-270-p166-b.svg)
+
 # Setup
 
 * Nylon sphere in free flight in air.

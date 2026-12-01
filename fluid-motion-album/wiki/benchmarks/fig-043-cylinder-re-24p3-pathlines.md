@@ -13,6 +13,8 @@ Figure 43 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation
 
 Pathlines of magnesium cuttings, measured to give the velocity field to two per cent.
 
+![Figure 43 of Van Dyke (1982)](/figures/fig-043-p029-a.svg)
+
 # Setup
 
 * Circular cylinder moving through oil, light sheet.

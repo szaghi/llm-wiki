@@ -13,6 +13,8 @@ Figure 66 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation
 
 Smoke lines past a spinning ball whose wake is deflected.
 
+![Figure 66 of Van Dyke (1982)](/figures/fig-066-p039-a.svg)
+
 # Setup
 
 * Baseball (with seams) in a wind tunnel, spin axis normal to the picture (read off the photograph).

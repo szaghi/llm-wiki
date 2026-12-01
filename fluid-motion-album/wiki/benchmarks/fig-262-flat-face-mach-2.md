@@ -13,6 +13,10 @@ Figures 262–263 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. S
 
 The stand-off is roughly half as large for the axisymmetric body as for the plane one of the same cross section. Both separate at the corner and reattach through oblique shocks.
 
+![Figure 262 of Van Dyke (1982)](/figures/fig-262-p162-a.svg)
+
+![Figure 263 of Van Dyke (1982)](/figures/fig-263-p162-b.svg)
+
 # Setup
 
 * Flat-faced plate (262, with gaps in the middle that do not matter) and cylinder (263) in a wind tunnel.

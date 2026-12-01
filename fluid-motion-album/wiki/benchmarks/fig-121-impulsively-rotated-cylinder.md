@@ -13,6 +13,14 @@ Figure 121 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 The layer is uniform at first; ring vortices appear, grow and merge.
 
+![Figure 121 of Van Dyke (1982)](/figures/fig-121-p072-a.svg)
+
+![Figure 121 of Van Dyke (1982)](/figures/fig-121-p072-b.svg)
+
+![Figure 121 of Van Dyke (1982)](/figures/fig-121-p072-c.svg)
+
+![Figure 121 of Van Dyke (1982)](/figures/fig-121-p072-d.svg)
+
 # Setup
 
 * Rod of 1 cm started rotating in water at rest.

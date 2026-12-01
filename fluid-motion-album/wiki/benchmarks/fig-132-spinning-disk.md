@@ -13,6 +13,8 @@ Figure 132 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Titanium tetrachloride smoke on a black disk shows the laminar centre and the spiral transition zone, under a stroboscope.
 
+![Figure 132 of Van Dyke (1982)](/figures/fig-132-p078-a.svg)
+
 # Setup
 
 * Disk spinning counterclockwise in still air.

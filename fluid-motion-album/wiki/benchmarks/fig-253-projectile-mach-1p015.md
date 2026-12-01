@@ -13,6 +13,8 @@ Figure 253 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 A detached bow wave precedes the shell, yet the pattern close to it is almost that of figure 224: the near field is frozen through Mach one.
 
+![Figure 253 of Van Dyke (1982)](/figures/fig-253-p155-a.svg)
+
 # Setup
 
 * Model artillery shell in free flight.

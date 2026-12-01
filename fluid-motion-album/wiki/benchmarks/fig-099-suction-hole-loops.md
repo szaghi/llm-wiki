@@ -13,6 +13,10 @@ Figures 99–100 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vor
 
 At low suction each hole sends a steady counter-rotating pair downstream. At higher suction loops detach periodically and rise well out of the layer.
 
+![Figure 99 of Van Dyke (1982)](/figures/fig-099-p058-a.svg)
+
+![Figure 100 of Van Dyke (1982)](/figures/fig-100-p058-b.svg)
+
 # Setup
 
 * Laminar boundary layer over a row of holes with suction, smoke tunnel.

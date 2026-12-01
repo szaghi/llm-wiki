@@ -13,6 +13,10 @@ Figure 277 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 The first jet runs nearly parallel with strong mixing and shocks; the second expands into a hypersonic jet.
 
+![Figure 277 of Van Dyke (1982)](/figures/fig-277-p171-a.svg)
+
+![Figure 277 of Van Dyke (1982)](/figures/fig-277-p171-b.svg)
+
 # Setup
 
 * Sharp-edged orifice.

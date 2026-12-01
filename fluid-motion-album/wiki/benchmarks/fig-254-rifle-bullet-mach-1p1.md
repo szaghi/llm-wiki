@@ -13,6 +13,10 @@ Figure 254 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 Two techniques on similar flows; the schlieren knife edge is vertical. Large arcs are the shocks' traces on the tunnel windows.
 
+![Figure 254 of Van Dyke (1982)](/figures/fig-254-p156-a.svg)
+
+![Figure 254 of Van Dyke (1982)](/figures/fig-254-p156-b.svg)
+
 # Setup
 
 * Rifle bullet in free flight in the atmosphere.

@@ -13,6 +13,8 @@ Figure 248 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 With a turbulent boundary layer a single shock ends the supersonic region, closer to the inviscid picture than the laminar cases.
 
+![Figure 248 of Van Dyke (1982)](/figures/fig-248-p151-b.svg)
+
 # Setup
 
 * Airfoil in a transonic stream; profile not stated.

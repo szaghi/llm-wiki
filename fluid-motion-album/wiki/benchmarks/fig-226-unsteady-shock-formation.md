@@ -13,6 +13,12 @@ Figure 226 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 A compression wave in a shock tube steepens into a shock as it runs. The primary wave meets a hanging plastic sheet head-on; the sheet, having mass, accelerates smoothly and launches a continuous compression instead of a ragged diaphragm wave.
 
+![Figure 226 of Van Dyke (1982)](/figures/fig-226-p137-a.svg)
+
+![Figure 226 of Van Dyke (1982)](/figures/fig-226-p137-b.svg)
+
+![Figure 226 of Van Dyke (1982)](/figures/fig-226-p137-c.svg)
+
 # Setup
 
 * Shock tube; plastic sheet across the tube, out of view at the left.

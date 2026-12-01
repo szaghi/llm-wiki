@@ -13,6 +13,8 @@ Figure 234 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 The wedge is too blunt for an attached shock at this Mach number. The detached shock leaves a subsonic region on the face that ends at the shoulder, where an expansion makes the flow supersonic again.
 
+![Figure 234 of Van Dyke (1982)](/figures/fig-234-p141-a.svg)
+
 # Setup
 
 * Wedge of $45^\circ$ half angle (marked A), shoulder at C; beyond C the surface is parallel to the stream (read off the photograph).

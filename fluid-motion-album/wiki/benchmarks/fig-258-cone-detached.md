@@ -13,6 +13,8 @@ Figure 258 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 At this Mach number the wave detaches beyond 40 degrees of semi-vertex angle. Two crinkled curves are the bow wave on the tunnel-window layers.
 
+![Figure 258 of Van Dyke (1982)](/figures/fig-258-p159-b.svg)
+
 # Setup
 
 * Cone in a supersonic wind tunnel.

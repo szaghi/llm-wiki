@@ -13,6 +13,8 @@ Figure 115 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 The number of waves grows with the Reynolds number; here the ring comes from a shock tube 50 cm away.
 
+![Figure 115 of Van Dyke (1982)](/figures/fig-115-p068-a.svg)
+
 # Setup
 
 * Ring in air from a shock tube.

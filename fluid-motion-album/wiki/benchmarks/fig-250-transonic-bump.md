@@ -13,6 +13,8 @@ Figure 250 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 A wall bump in a transonic channel, with a local supersonic region that ends in a shock interacting with the turbulent boundary layer.
 
+![Figure 250 of Van Dyke (1982)](/figures/fig-250-p152-b.svg)
+
 # Setup
 
 * Circular-arc bump 7 per cent thick on a channel wall.

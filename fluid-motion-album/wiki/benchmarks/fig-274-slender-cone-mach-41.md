@@ -13,6 +13,8 @@ Figure 274 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 Strong interaction: the layer reaches about 80 per cent of the way to the shock.
 
+![Figure 274 of Van Dyke (1982)](/figures/fig-274-p168-d.svg)
+
 # Setup
 
 * Slender cone in a hypersonic helium stream.

@@ -13,6 +13,8 @@ Figure 227 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 A concave cylindrical surface in a supersonic stream sends out compression waves that converge, roughly to a point, and form an oblique shock turning the stream through the full angle of the surface.
 
+![Figure 227 of Van Dyke (1982)](/figures/fig-227-p137-d.svg)
+
 # Setup
 
 * Flat plate at zero incidence, with a slightly blunt leading edge, followed by a concave cylindrical surface.

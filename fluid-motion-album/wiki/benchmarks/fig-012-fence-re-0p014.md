@@ -13,6 +13,8 @@ Figure 12 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping f
 
 The block reduced to a thin fence: the front and rear separations without the top face.
 
+![Figure 12 of Van Dyke (1982)](/figures/fig-012-p014-a.svg)
+
 # Setup
 
 * Thin fence standing on a wall, glycerine.

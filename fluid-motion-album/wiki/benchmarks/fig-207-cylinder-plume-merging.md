@@ -13,6 +13,8 @@ Figure 207 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural c
 
 Two laminar layers join into a plume; no separation is seen.
 
+![Figure 207 of Van Dyke (1982)](/figures/fig-207-p121-b.svg)
+
 # Setup
 
 * Horizontal heated cylinder in water, illuminated particles.

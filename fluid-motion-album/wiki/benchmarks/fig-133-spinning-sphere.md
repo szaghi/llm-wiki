@@ -13,6 +13,8 @@ Figure 133 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 As on the disk, spiral vortices appear in the transition zone.
 
+![Figure 133 of Van Dyke (1982)](/figures/fig-133-p078-b.svg)
+
 # Setup
 
 * Sphere spinning in still air, rotation vector to the left.

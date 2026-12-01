@@ -13,6 +13,8 @@ Figure 211 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural c
 
 The plume of each cylinder envelops the thermal layer of the one above.
 
+![Figure 211 of Van Dyke (1982)](/figures/fig-211-p123-b.svg)
+
 # Setup
 
 * Three horizontal cylinders in a vertical row (read off the photograph), air.

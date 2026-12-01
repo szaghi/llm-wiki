@@ -13,6 +13,10 @@ Figures 217–218 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Na
 
 In concentrated solution the cap rises at constant speed, similar to itself, with a spiral vortex ring; in weak saline the ring spiral is absent.
 
+![Figure 217 of Van Dyke (1982)](/figures/fig-217-p126-b.svg)
+
+![Figure 218 of Van Dyke (1982)](/figures/fig-218-p127-a.svg)
+
 # Setup
 
 * Small electrode injecting heat at a point in a liquid.

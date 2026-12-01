@@ -13,6 +13,8 @@ Figure 88 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*,
 
 A symmetric pair forward; downstream the vortices come off alternately, like a vortex street in planes normal to the axis.
 
+![Figure 88 of Van Dyke (1982)](/figures/fig-088-p053-a.svg)
+
 # Setup
 
 * Long cone-cylinder in a wind tunnel.

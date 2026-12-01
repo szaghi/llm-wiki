@@ -13,6 +13,8 @@ Figure 11 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping f
 
 Unlike the potential flow of figure 5, the viscous flow separates both ahead of the block and behind it, symmetrically, with smaller eddies in the corners.
 
+![Figure 11 of Van Dyke (1982)](/figures/fig-011-p013-b.svg)
+
 # Setup
 
 * Square block on a flat wall, plane flow of glycerine.

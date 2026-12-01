@@ -13,6 +13,10 @@ Figure 127 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Machine oil between a fixed glass cylinder and a rotating metal one, end plates fixed. The sudden start makes narrower vortices than a smooth one would.
 
+![Figure 127 of Van Dyke (1982)](/figures/fig-127-p076-a.svg)
+
+![Figure 127 of Van Dyke (1982)](/figures/fig-127-p076-b.svg)
+
 # Setup
 
 * Taylor–Couette apparatus, inner cylinder rotating, fixed outer cylinder and ends.

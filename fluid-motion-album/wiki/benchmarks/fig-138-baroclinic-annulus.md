@@ -13,6 +13,8 @@ Figure 138 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 A negative radial temperature gradient and rotation give four baroclinic waves.
 
+![Figure 138 of Van Dyke (1982)](/figures/fig-138-p081-c.svg)
+
 # Setup
 
 * Water annulus rotating counterclockwise.

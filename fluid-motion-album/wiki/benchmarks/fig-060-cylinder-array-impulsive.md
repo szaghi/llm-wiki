@@ -13,6 +13,8 @@ Figure 60 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation
 
 The array has travelled about ten diameters; each cylinder carries a forming wake.
 
+![Figure 60 of Van Dyke (1982)](/figures/fig-060-p037-a.svg)
+
 # Setup
 
 * Staggered array of circular cylinders set in motion.

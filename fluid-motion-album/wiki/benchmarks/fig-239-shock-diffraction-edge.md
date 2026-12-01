@@ -13,6 +13,10 @@ Figure 239 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 A weak shock passes over a vertical edge and leaves a slip line that rolls into a vortex. In the later frame the reflected shock has been kinked and swept by the vortex.
 
+![Figure 239 of Van Dyke (1982)](/figures/fig-239-p145-a.svg)
+
+![Figure 239 of Van Dyke (1982)](/figures/fig-239-p145-b.svg)
+
 # Setup
 
 * Vertical edge (thin plate) standing on the floor of a shock tube; plane shock passing over it.

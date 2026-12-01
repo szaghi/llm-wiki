@@ -13,6 +13,8 @@ Figure 113 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 A regular six-sided pattern from waves around a smoke ring.
 
+![Figure 113 of Van Dyke (1982)](/figures/fig-113-p067-a.svg)
+
 # Setup
 
 * Smoke ring in air.

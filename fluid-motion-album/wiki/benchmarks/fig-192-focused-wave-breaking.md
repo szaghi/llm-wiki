@@ -13,6 +13,18 @@ Figure 192 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surf
 
 The wavemaker adds 32 components whose crests meet at a point, where the wave breaks.
 
+![Figure 192 of Van Dyke (1982)](/figures/fig-192-p112-a.svg)
+
+![Figure 192 of Van Dyke (1982)](/figures/fig-192-p112-b.svg)
+
+![Figure 192 of Van Dyke (1982)](/figures/fig-192-p112-c.svg)
+
+![Figure 192 of Van Dyke (1982)](/figures/fig-192-p112-d.svg)
+
+![Figure 192 of Van Dyke (1982)](/figures/fig-192-p112-e.svg)
+
+![Figure 192 of Van Dyke (1982)](/figures/fig-192-p112-f.svg)
+
 # Setup
 
 * Wave tank, wave travelling from right to left.

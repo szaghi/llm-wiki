@@ -13,6 +13,18 @@ Figure 116 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 The two trails move together in a symmetric nearly sinusoidal pattern, link into rings and disintegrate.
 
+![Figure 116 of Van Dyke (1982)](/figures/fig-116-p069-a.svg)
+
+![Figure 116 of Van Dyke (1982)](/figures/fig-116-p069-b.svg)
+
+![Figure 116 of Van Dyke (1982)](/figures/fig-116-p069-c.svg)
+
+![Figure 116 of Van Dyke (1982)](/figures/fig-116-p069-d.svg)
+
+![Figure 116 of Van Dyke (1982)](/figures/fig-116-p069-e.svg)
+
+![Figure 116 of Van Dyke (1982)](/figures/fig-116-p069-f.svg)
+
 # Setup
 
 * Trailing vortices of a B-47 aircraft, made visible by condensed moisture.

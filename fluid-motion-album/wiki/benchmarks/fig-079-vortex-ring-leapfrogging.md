@@ -13,6 +13,16 @@ Figure 79 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*,
 
 Two rings ejected in succession: the rear one speeds up in the field of the front one, shrinks and slips through, and then the roles change.
 
+![Figure 79 of Van Dyke (1982)](/figures/fig-079-p046-a.svg)
+
+![Figure 79 of Van Dyke (1982)](/figures/fig-079-p046-b.svg)
+
+![Figure 79 of Van Dyke (1982)](/figures/fig-079-p046-c.svg)
+
+![Figure 79 of Van Dyke (1982)](/figures/fig-079-p046-d.svg)
+
+![Figure 79 of Van Dyke (1982)](/figures/fig-079-p046-e.svg)
+
 # Setup
 
 * Orifice with a piston struck by two pendulums; smoke wire across the orifice.

@@ -13,6 +13,8 @@ Figure 219 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *9. Subsonic 
 
 Interferogram with shocks near mid-chord, a tiny laminar separation at the shoulder and a layer thickening towards the trailing edge.
 
+![Figure 219 of Van Dyke (1982)](/figures/fig-219-p128-a.svg)
+
 # Setup
 
 * Symmetric profile at zero incidence (implied) in a duct.

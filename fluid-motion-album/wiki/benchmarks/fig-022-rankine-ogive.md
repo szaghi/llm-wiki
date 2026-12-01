@@ -13,6 +13,8 @@ Figure 22 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar fl
 
 The axisymmetric counterpart of figure 2. The shape is gentle enough for the laminar layer to stay attached.
 
+![Figure 22 of Van Dyke (1982)](/figures/fig-022-p019-a.svg)
+
 # Setup
 
 * Rankine ogive (surface of a point source in a uniform stream) at zero incidence, water.

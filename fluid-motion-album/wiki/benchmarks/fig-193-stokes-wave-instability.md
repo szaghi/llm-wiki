@@ -13,6 +13,10 @@ Figure 193 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surf
 
 Weak forcing at the unstable side bands brings on the drastic distortion 28 wavelengths along; without it the train breaks up later.
 
+![Figure 193 of Van Dyke (1982)](/figures/fig-193-p113-a.svg)
+
+![Figure 193 of Van Dyke (1982)](/figures/fig-193-p113-b.svg)
+
 # Setup
 
 * Towing basin, plane waves from an oscillating plunger.

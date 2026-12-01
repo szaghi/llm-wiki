@@ -13,6 +13,8 @@ Figure 29 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar fl
 
 The stream is barely disturbed by the laminar layer and wake, whose thickness is a small fraction of the plate length (some per cent).
 
+![Figure 29 of Van Dyke (1982)](/figures/fig-029-p022-a.svg)
+
 # Setup
 
 * Flat plate with bevelled edges, water.

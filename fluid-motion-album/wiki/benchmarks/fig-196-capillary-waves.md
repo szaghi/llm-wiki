@@ -13,6 +13,10 @@ Figures 196–197 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Fr
 
 Two-dimensional capillary waves have sharp troughs and broad crests; at 16 knots a longer wave is preceded by short capillaries. The channel wall stays wetted by a film.
 
+![Figure 196 of Van Dyke (1982)](/figures/fig-196-p115-a.svg)
+
+![Figure 197 of Van Dyke (1982)](/figures/fig-197-p115-b.svg)
+
 # Setup
 
 * Water channel under wind.

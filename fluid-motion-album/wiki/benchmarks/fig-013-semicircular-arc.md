@@ -13,6 +13,8 @@ Figure 13 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping f
 
 A thin semicircular shell at a Reynolds number so low that reversing the stream does not visibly change the picture. Two eddies sit in the cavity.
 
+![Figure 13 of Van Dyke (1982)](/figures/fig-013-p014-b.svg)
+
 # Setup
 
 * Semicircular arc in a uniform stream of glycerine.

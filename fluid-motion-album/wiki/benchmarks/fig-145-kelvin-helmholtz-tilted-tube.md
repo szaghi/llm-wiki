@@ -13,6 +13,10 @@ Figure 145 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Brine runs down and water up the slope; the interface grows waves that become regular rolls.
 
+![Figure 145 of Van Dyke (1982)](/figures/fig-145-p085-a.svg)
+
+![Figure 145 of Van Dyke (1982)](/figures/fig-145-p085-b.svg)
+
 # Setup
 
 * Long rectangular tube with water above coloured brine, first horizontal, then tilted.

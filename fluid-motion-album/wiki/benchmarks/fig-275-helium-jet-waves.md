@@ -13,6 +13,8 @@ Figure 275 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 The jet is turbulent within one diameter and sheds weak shocks in a cone about 60 degrees from its axis; above and below the axis the waves are half a period apart.
 
+![Figure 275 of Van Dyke (1982)](/figures/fig-275-p169-a.svg)
+
 # Setup
 
 * Converging round nozzle, helium into air.

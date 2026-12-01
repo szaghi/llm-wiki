@@ -13,6 +13,8 @@ Figure 265 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 The wave from reattachment joins the wake wave to form the rear of an N-wave at great distance. The face looks squashed: an optical effect.
 
+![Figure 265 of Van Dyke (1982)](/figures/fig-265-p163-b.svg)
+
 # Setup
 
 * Circular cylinder in free flight.

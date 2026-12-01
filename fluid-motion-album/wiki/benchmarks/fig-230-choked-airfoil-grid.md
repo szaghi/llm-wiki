@@ -13,6 +13,10 @@ Figure 230 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 The passage between two symmetrical airfoils is choked. With one back pressure a weak normal shock returns the flow to the upstream subsonic Mach number; with a lower one the flow stays supersonic behind the grid.
 
+![Figure 230 of Van Dyke (1982)](/figures/fig-230-p139-a.svg)
+
+![Figure 230 of Van Dyke (1982)](/figures/fig-230-p139-b.svg)
+
 # Setup
 
 * Straight grid of symmetrical airfoils in a wind tunnel; one passage is shown.

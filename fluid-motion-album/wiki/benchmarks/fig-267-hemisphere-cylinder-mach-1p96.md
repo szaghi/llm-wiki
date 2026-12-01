@@ -13,6 +13,8 @@ Figure 267 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 The boundary layer on the cylinder is visible; nothing separates at the junction with the sphere.
 
+![Figure 267 of Van Dyke (1982)](/figures/fig-267-p165-a.svg)
+
 # Setup
 
 * Hemisphere-cylinder in a wind tunnel.

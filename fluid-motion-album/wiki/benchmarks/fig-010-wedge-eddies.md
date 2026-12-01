@@ -13,6 +13,8 @@ Figure 10 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping f
 
 A cylinder turning at the top of a liquid-filled wedge drives a sequence of ever weaker eddies towards the corner; two are visible in a 90-minute exposure.
 
+![Figure 10 of Van Dyke (1982)](/figures/fig-010-p013-a.svg)
+
 # Setup
 
 * Wedge with a free surface at the top; circular cylinder rotating clockwise, steadily, just below the surface.

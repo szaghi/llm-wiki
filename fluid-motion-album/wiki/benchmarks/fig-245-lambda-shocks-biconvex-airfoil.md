@@ -13,6 +13,10 @@ Figures 245–246 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. S
 
 With a laminar boundary layer the local supersonic region ends in a succession of lambda shocks at Mach 0.8; at 0.9 they have merged into one, ahead of which the layer has separated and become turbulent.
 
+![Figure 245 of Van Dyke (1982)](/figures/fig-245-p150-a.svg)
+
+![Figure 246 of Van Dyke (1982)](/figures/fig-246-p150-b.svg)
+
 # Setup
 
 * Biconvex airfoil, 12 per cent thick, in a transonic stream.

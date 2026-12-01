@@ -13,6 +13,8 @@ Figure 157 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 Smoke from a wire near the sharp leading edge shows how intermittent the outer layer is.
 
+![Figure 157 of Van Dyke (1982)](/figures/fig-157-p092-a.svg)
+
 # Setup
 
 * Flat plate with a sharp leading edge in a wind tunnel; layer develops naturally.

@@ -13,6 +13,14 @@ Figure 14 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping f
 
 Four cavities under a slow stream. The narrower the cavity, the larger the second eddy below the first.
 
+![Figure 14 of Van Dyke (1982)](/figures/fig-014-p015-a.svg)
+
+![Figure 14 of Van Dyke (1982)](/figures/fig-014-p015-b.svg)
+
+![Figure 14 of Van Dyke (1982)](/figures/fig-014-p015-c.svg)
+
+![Figure 14 of Van Dyke (1982)](/figures/fig-014-p015-d.svg)
+
 # Setup
 
 * Rectangular cavity of height $h$ and breadth $b$ in a wall, glycerine flowing over it.

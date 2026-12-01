@@ -13,6 +13,8 @@ Figure 24 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar fl
 
 Symmetry is lost but the flow has not separated; that starts at about Reynolds number 5.
 
+![Figure 24 of Van Dyke (1982)](/figures/fig-024-p020-a.svg)
+
 # Setup
 
 * Circular cylinder in a uniform stream of water.

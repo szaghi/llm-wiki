@@ -13,6 +13,8 @@ Figure 87 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*,
 
 A long body at moderate incidence carries a symmetric pair on its lee side; dye spirals around the nearer core.
 
+![Figure 87 of Van Dyke (1982)](/figures/fig-087-p052-a.svg)
+
 # Setup
 
 * Long ogive-cylinder in water.

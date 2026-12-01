@@ -13,6 +13,10 @@ Figures 52, 54 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separ
 
 At 104 the recirculating wake is a full diameter long and steady. The rear of the region begins to oscillate slowly near 130; at 202 the flow is still laminar.
 
+![Figure 52 of Van Dyke (1982)](/figures/fig-052-p033-a.svg)
+
+![Figure 54 of Van Dyke (1982)](/figures/fig-054-p033-c.svg)
+
 # Setup
 
 * Sphere coated with condensed milk in water.

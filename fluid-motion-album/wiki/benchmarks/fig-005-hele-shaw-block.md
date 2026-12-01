@@ -13,6 +13,8 @@ Figure 5 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping fl
 
 The cell follows the potential flow into the concave corners and around the convex ones, with no separation anywhere.
 
+![Figure 5 of Van Dyke (1982)](/figures/fig-005-p010-b.svg)
+
 # Setup
 
 * Rectangular block on a straight wall, water.

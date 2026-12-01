@@ -13,6 +13,8 @@ Figure 228 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 Air at Mach 1.96 meets a sharp wedge whose lower face is parallel to the stream. The upper face makes a strong-looking attached shock; the lower one only a weak wave, produced by the laminar boundary layer.
 
+![Figure 228 of Van Dyke (1982)](/figures/fig-228-p138-a.svg)
+
 # Setup
 
 * Wedge of $10^\circ$ total angle, lower face parallel to the stream.

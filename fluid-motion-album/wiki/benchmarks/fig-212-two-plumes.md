@@ -13,6 +13,8 @@ Figure 212 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural c
 
 Plumes like that of figure 203 drift together by entraining the air between them.
 
+![Figure 212 of Van Dyke (1982)](/figures/fig-212-p123-c.svg)
+
 # Setup
 
 * Two parallel horizontal heated wires in air.

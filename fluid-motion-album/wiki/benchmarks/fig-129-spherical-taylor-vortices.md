@@ -13,6 +13,8 @@ Figure 129 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Laminar vortices fill a band near the equator.
 
+![Figure 129 of Van Dyke (1982)](/figures/fig-129-p077-a.svg)
+
 # Setup
 
 * Concentric spheres, outer fixed, inner rotating; silicone oil.

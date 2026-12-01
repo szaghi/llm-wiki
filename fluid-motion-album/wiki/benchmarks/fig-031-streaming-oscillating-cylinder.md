@@ -13,6 +13,8 @@ Figure 31 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar fl
 
 A loudspeaker shakes a long cylinder in a water–glycerine mixture. Under stroboscopic light only the steady second-order motion is seen: in the inner region it runs to the cylinder on the oscillation axis, in the outer one the other way.
 
+![Figure 31 of Van Dyke (1982)](/figures/fig-031-p023-a.svg)
+
 # Setup
 
 * Long circular cylinder of radius $R$, oscillating normal to its axis in fluid at rest.

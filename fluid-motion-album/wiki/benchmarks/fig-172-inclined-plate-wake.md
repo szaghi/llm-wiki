@@ -13,6 +13,8 @@ Figure 172 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 Aluminium flakes show the sinuous form of the wake.
 
+![Figure 172 of Van Dyke (1982)](/figures/fig-172-p100-a.svg)
+
 # Setup
 
 * Flat plate at 45 degrees in water.

@@ -13,6 +13,12 @@ Figure 235 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 A plane shock runs onto a steep wedge and reflects regularly. Without viscosity there is no reference length, so the pattern grows in proportion to time.
 
+![Figure 235 of Van Dyke (1982)](/figures/fig-235-p142-a.svg)
+
+![Figure 235 of Van Dyke (1982)](/figures/fig-235-p142-b.svg)
+
+![Figure 235 of Van Dyke (1982)](/figures/fig-235-p142-c.svg)
+
 # Setup
 
 * Wedge of $60^\circ$ on a wall, plane shock from the left.

@@ -13,6 +13,14 @@ Figure 156 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 Two pairs of pictures: on a curved wall and on a sharp corner the turbulent layer follows the surface where the laminar one leaves it.
 
+![Figure 156 of Van Dyke (1982)](/figures/fig-156-p091-a.svg)
+
+![Figure 156 of Van Dyke (1982)](/figures/fig-156-p091-b.svg)
+
+![Figure 156 of Van Dyke (1982)](/figures/fig-156-p091-c.svg)
+
+![Figure 156 of Van Dyke (1982)](/figures/fig-156-p091-d.svg)
+
 # Setup
 
 * Models with a convex surface and with a corner, wind tunnel, titanium tetrachloride smoke.

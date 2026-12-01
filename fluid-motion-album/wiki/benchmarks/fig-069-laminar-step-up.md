@@ -13,6 +13,8 @@ Figure 69 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation
 
 The apparatus of the Hele-Shaw pictures run with water, fast enough for inertia: the pattern is closer to figure 11 than to figures 5 or 39.
 
+![Figure 69 of Van Dyke (1982)](/figures/fig-069-p040-a.svg)
+
 # Setup
 
 * Obstacle (step) spanning a gap between glass plates.

@@ -13,6 +13,8 @@ Figure 149 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Axial forcing at resonance cuts the sheet into filaments, a step towards drops of regulated size.
 
+![Figure 149 of Van Dyke (1982)](/figures/fig-149-p087-a.svg)
+
 # Setup
 
 * Flat laminar sheet from a fan nozzle.

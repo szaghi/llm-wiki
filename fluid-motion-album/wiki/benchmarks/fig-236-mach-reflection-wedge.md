@@ -13,6 +13,22 @@ Figure 236 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 For a shallower wedge regular reflection is impossible: a Mach stem, normal to the wall, joins the incident and reflected shocks at a triple point that sheds a slip line.
 
+![Figure 236 of Van Dyke (1982)](/figures/fig-236-p143-a.svg)
+
+![Figure 236 of Van Dyke (1982)](/figures/fig-236-p143-b.svg)
+
+![Figure 236 of Van Dyke (1982)](/figures/fig-236-p143-c.svg)
+
+![Figure 236 of Van Dyke (1982)](/figures/fig-236-p143-d.svg)
+
+![Figure 236 of Van Dyke (1982)](/figures/fig-236-p143-e.svg)
+
+![Figure 236 of Van Dyke (1982)](/figures/fig-236-p143-f.svg)
+
+![Figure 236 of Van Dyke (1982)](/figures/fig-236-p143-g.svg)
+
+![Figure 236 of Van Dyke (1982)](/figures/fig-236-p143-h.svg)
+
 # Setup
 
 * Wedge of $25^\circ$, plane shock from the left; eight frames.

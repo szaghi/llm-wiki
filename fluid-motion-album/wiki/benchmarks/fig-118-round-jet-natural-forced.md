@@ -13,6 +13,10 @@ Figures 118, 120 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Ins
 
 Natural: rings break down much like those of figure 114. Forced at its own frequency by a loudspeaker: the laminar part is shorter and the rings more regular.
 
+![Figure 118 of Van Dyke (1982)](/figures/fig-118-p070-b.svg)
+
+![Figure 120 of Van Dyke (1982)](/figures/fig-120-p071-b.svg)
+
 # Setup
 
 * Round jet in air.

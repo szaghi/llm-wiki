@@ -13,6 +13,18 @@ Figure 76 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*,
 
 A piston drives water out of a sharp-edged nozzle. The sheet from the edge rolls up; after the piston stops, the ring pulls out a vortex of opposite sign.
 
+![Figure 76 of Van Dyke (1982)](/figures/fig-076-p043-a.svg)
+
+![Figure 76 of Van Dyke (1982)](/figures/fig-076-p043-b.svg)
+
+![Figure 76 of Van Dyke (1982)](/figures/fig-076-p043-c.svg)
+
+![Figure 76 of Van Dyke (1982)](/figures/fig-076-p043-d.svg)
+
+![Figure 76 of Van Dyke (1982)](/figures/fig-076-p043-e.svg)
+
+![Figure 76 of Van Dyke (1982)](/figures/fig-076-p043-f.svg)
+
 # Setup
 
 * Sharp-edged circular nozzle in a tank of water at rest.

@@ -13,6 +13,8 @@ Figure 75 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*,
 
 Helical vortices from the blade tips and roots, marked by smoke in a wind tunnel.
 
+![Figure 75 of Van Dyke (1982)](/figures/fig-075-p042-a.svg)
+
 # Setup
 
 * Propeller in a uniform stream.

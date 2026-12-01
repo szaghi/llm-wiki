@@ -13,6 +13,20 @@ Figure 241 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 A plane shock passes a triangular wedge. Mach reflection on the faces is followed by separation at the base corners, vortex roll-up and a dense pattern of crossing waves, symmetric about the axis.
 
+![Figure 241 of Van Dyke (1982)](/figures/fig-241-p146-a.svg)
+
+![Figure 241 of Van Dyke (1982)](/figures/fig-241-p146-b.svg)
+
+![Figure 241 of Van Dyke (1982)](/figures/fig-241-p146-c.svg)
+
+![Figure 241 of Van Dyke (1982)](/figures/fig-241-p146-d.svg)
+
+![Figure 241 of Van Dyke (1982)](/figures/fig-241-p146-e.svg)
+
+![Figure 241 of Van Dyke (1982)](/figures/fig-241-p146-f.svg)
+
+![Figure 241 of Van Dyke (1982)](/figures/fig-241-p147-a.svg)
+
 # Setup
 
 * Isosceles wedge, apex towards the shock, flat base.

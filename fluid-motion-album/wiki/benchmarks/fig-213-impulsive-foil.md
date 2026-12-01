@@ -13,6 +13,10 @@ Figure 213 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural c
 
 The effect of the leading edge climbs until the steady layer of figure 205 is reached.
 
+![Figure 213 of Van Dyke (1982)](/figures/fig-213-p124-a.svg)
+
+![Figure 213 of Van Dyke (1982)](/figures/fig-213-p124-b.svg)
+
 # Setup
 
 * Foil heated electrically from rest in pressurized air.

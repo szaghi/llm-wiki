@@ -13,6 +13,8 @@ Figure 15 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping f
 
 The interaction of the pair separates the flow between them at any speed, although a single cylinder stays attached up to a Reynolds number of about 5.
 
+![Figure 15 of Van Dyke (1982)](/figures/fig-015-p016-a.svg)
+
 # Setup
 
 * Two equal circular cylinders, one behind the other, glycerine.

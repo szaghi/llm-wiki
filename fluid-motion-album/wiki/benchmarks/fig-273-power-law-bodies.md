@@ -13,6 +13,12 @@ Figure 273 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 Bow waves of bodies whose radius grows as a power of the axial distance (1/2 is a paraboloid).
 
+![Figure 273 of Van Dyke (1982)](/figures/fig-273-p168-a.svg)
+
+![Figure 273 of Van Dyke (1982)](/figures/fig-273-p168-b.svg)
+
+![Figure 273 of Van Dyke (1982)](/figures/fig-273-p168-c.svg)
+
 # Setup
 
 * Bodies of revolution in air.

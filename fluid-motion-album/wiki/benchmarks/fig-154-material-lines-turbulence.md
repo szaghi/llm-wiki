@@ -13,6 +13,10 @@ Figures 154–155 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Tu
 
 Pulsed bubble lines are stretched and wrinkled as they travel; a continuous sheet crinkles, bright where seen edge on.
 
+![Figure 154 of Van Dyke (1982)](/figures/fig-154-p090-a.svg)
+
+![Figure 155 of Van Dyke (1982)](/figures/fig-155-p090-b.svg)
+
 # Setup
 
 * Platinum wire across a water tunnel behind a grid.

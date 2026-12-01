@@ -13,6 +13,8 @@ Figure 17 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping f
 
 Next to a no-slip wall the cylinder carries large eddies, whereas the pair of figure 16 has only a symmetry plane between its members and stays attached.
 
+![Figure 17 of Van Dyke (1982)](/figures/fig-017-p016-c.svg)
+
 # Setup
 
 * Circular cylinder close to a plane wall in a linear shear flow, glycerine.

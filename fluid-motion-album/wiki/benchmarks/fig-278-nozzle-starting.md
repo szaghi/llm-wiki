@@ -13,6 +13,8 @@ Figure 278 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 The incident shock has left the nozzle; behind it are contact surfaces with vortices and, upstream of them, a second shock swept downstream and separating the layers.
 
+![Figure 278 of Van Dyke (1982)](/figures/fig-278-p171-c.svg)
+
 # Setup
 
 * Plane nozzle, incident shock.

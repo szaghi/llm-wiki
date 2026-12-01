@@ -13,6 +13,8 @@ Figure 142 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 The pattern adapts to a circular wall; a tiny dent in the plate makes diamond-shaped cells.
 
+![Figure 142 of Van Dyke (1982)](/figures/fig-142-p083-b.svg)
+
 # Setup
 
 * Thin layer of silicone oil on a uniformly heated copper plate, circular boundary.

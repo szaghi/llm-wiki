@@ -13,6 +13,8 @@ Figure 162 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 A mushroom-like ring vortex, which scales on wall units and not on the layer thickness.
 
+![Figure 162 of Van Dyke (1982)](/figures/fig-162-p095-a.svg)
+
 # Setup
 
 * Turbulent boundary layer, laser sheet.

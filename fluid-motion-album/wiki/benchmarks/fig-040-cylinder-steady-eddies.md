@@ -13,6 +13,16 @@ Figures 40–42, 44 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. 
 
 A standing pair of eddies behind the cylinder. Eddy length is linear in the Reynolds number up to the instability above 40; the distance between the eddy cores grows more like the square root.
 
+![Figure 40 of Van Dyke (1982)](/figures/fig-040-p028-a.svg)
+
+![Figure 41 of Van Dyke (1982)](/figures/fig-041-p028-b.svg)
+
+![Figure 42 of Van Dyke (1982)](/figures/fig-042-p028-c.svg)
+
+![Figure 42 of Van Dyke (1982)](/figures/fig-042-p028-d.svg)
+
+![Figure 44 of Van Dyke (1982)](/figures/fig-044-p029-b.svg)
+
 # Setup
 
 * Circular cylinder moving through a tank of water with aluminium powder, light sheet (fig. 40); in fig. 44 the walls are 8 diameters away.

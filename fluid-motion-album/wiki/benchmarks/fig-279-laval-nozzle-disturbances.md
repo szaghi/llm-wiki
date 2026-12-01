@@ -13,6 +13,8 @@ Figure 279 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 Weak waves from triangular grooves mark the Mach lines; the cylinder stands for a disturbed rocket engine.
 
+![Figure 279 of Van Dyke (1982)](/figures/fig-279-p172-a.svg)
+
 # Setup
 
 * Plane Laval nozzle with a cylinder on the lower throat wall and grooved walls.

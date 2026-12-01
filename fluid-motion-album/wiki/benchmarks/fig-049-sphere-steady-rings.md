@@ -13,6 +13,14 @@ Figures 49–51, 53 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. 
 
 The ring appears near 25 and lengthens logarithmically with the Reynolds number; a cylinder's eddies lengthen linearly.
 
+![Figure 49 of Van Dyke (1982)](/figures/fig-049-p032-a.svg)
+
+![Figure 50 of Van Dyke (1982)](/figures/fig-050-p032-b.svg)
+
+![Figure 51 of Van Dyke (1982)](/figures/fig-051-p032-c.svg)
+
+![Figure 53 of Van Dyke (1982)](/figures/fig-053-p033-b.svg)
+
 # Setup
 
 * Sphere in water (figs. 49, 50, 53) or falling along a wide tube of oil with negligible wall effect (fig. 51).

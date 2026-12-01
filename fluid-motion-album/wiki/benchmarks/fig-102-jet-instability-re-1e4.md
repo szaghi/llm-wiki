@@ -13,6 +13,8 @@ Figure 102 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Smoke from a wire shows the edge of a jet oscillating, rolling into rings and breaking down.
 
+![Figure 102 of Van Dyke (1982)](/figures/fig-102-p060-a.svg)
+
 # Setup
 
 * Laminar air jet from a circular tube into still air.

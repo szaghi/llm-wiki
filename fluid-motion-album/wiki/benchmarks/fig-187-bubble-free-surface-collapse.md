@@ -13,6 +13,10 @@ Figure 187 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surf
 
 A spike enters the air while a slender jet threads the bubble downwards as it collapses.
 
+![Figure 187 of Van Dyke (1982)](/figures/fig-187-p108-a.svg)
+
+![Figure 187 of Van Dyke (1982)](/figures/fig-187-p108-b.svg)
+
 # Setup
 
 * Vapor bubble from a spark between probes in water, experiment in free fall (no buoyancy).

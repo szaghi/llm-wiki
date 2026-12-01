@@ -13,6 +13,8 @@ Figure 2 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping fl
 
 Fluid fed through an orifice into a stream of the same fluid in a Hele-Shaw cell forms the plane half-body of a point source in a uniform flow.
 
+![Figure 2 of Van Dyke (1982)](/figures/fig-002-p009-a.svg)
+
 # Setup
 
 * Two parallel plates, point source at the left in a uniform stream of the same viscous fluid.

@@ -13,6 +13,8 @@ Figure 276 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 Long exposure: a train of expansions and compressions. Short: the complicated instantaneous structure.
 
+![Figure 276 of Van Dyke (1982)](/figures/fig-276-p170-a.svg)
+
 # Setup
 
 * Converging conical nozzle.

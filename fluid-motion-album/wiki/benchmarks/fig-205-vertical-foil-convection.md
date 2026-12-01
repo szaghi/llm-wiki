@@ -13,6 +13,8 @@ Figure 205 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural c
 
 Uniform flux makes the layer grow as the 1/5 power of height. The picture is stretched six times across by the optics.
 
+![Figure 205 of Van Dyke (1982)](/figures/fig-205-p120-b.svg)
+
 # Setup
 
 * Stretched metal foil heated electrically in nitrogen.

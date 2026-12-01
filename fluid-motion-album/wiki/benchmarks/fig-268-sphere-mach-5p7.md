@@ -13,6 +13,8 @@ Figure 268 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 Bow wave very clear; the layer and wake are not shown.
 
+![Figure 268 of Van Dyke (1982)](/figures/fig-268-p165-b.svg)
+
 # Setup
 
 * Sphere in free flight.

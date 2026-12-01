@@ -13,6 +13,10 @@ Figure 214 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural c
 
 A vibrating ribbon excites the layer: the disturbances decay at 11.5 Hz and grow at 3 Hz, as linear theory says.
 
+![Figure 214 of Van Dyke (1982)](/figures/fig-214-p125-a.svg)
+
+![Figure 214 of Van Dyke (1982)](/figures/fig-214-p125-b.svg)
+
 # Setup
 
 * Electrically heated foil in nitrogen with a vibrating ribbon.

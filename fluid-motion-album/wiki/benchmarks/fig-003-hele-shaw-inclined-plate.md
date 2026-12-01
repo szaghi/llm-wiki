@@ -13,6 +13,8 @@ Figure 3 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping fl
 
 The cell cannot hold circulation, so the picture is the zero-lift potential flow: the flow turns around both edges.
 
+![Figure 3 of Van Dyke (1982)](/figures/fig-003-p009-b.svg)
+
 # Setup
 
 * Flat plate inclined to the stream between parallel plates, water.

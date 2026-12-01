@@ -13,6 +13,10 @@ Figures 176–177 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Tu
 
 Simultaneous edge and plan views: spanwise rolls and, in plan, streamwise streaks of secondary vortex pairs whose spacing grows downstream. Doubling the pressure doubles the Reynolds number and adds small scales only.
 
+![Figure 176 of Van Dyke (1982)](/figures/fig-176-p102-a.svg)
+
+![Figure 177 of Van Dyke (1982)](/figures/fig-177-p102-b.svg)
+
 # Setup
 
 * Plane mixing layer between two gas streams of equal density.

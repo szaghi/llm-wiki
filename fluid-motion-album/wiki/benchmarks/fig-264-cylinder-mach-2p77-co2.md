@@ -13,6 +13,8 @@ Figure 264 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 The bow wave hugs the face more than in figure 263, since the Mach number is larger and the adiabatic exponent smaller. A second oblique shock comes from a bump on the cylinder.
 
+![Figure 264 of Van Dyke (1982)](/figures/fig-264-p163-a.svg)
+
 # Setup
 
 * Circular cylinder with a flat face, free flight.

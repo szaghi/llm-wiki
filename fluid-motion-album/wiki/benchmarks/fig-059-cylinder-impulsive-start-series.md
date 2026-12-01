@@ -13,6 +13,18 @@ Figure 59 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation
 
 Six frames labelled with Reynolds number and dimensionless time, in the frame of the cylinder.
 
+![Figure 59 of Van Dyke (1982)](/figures/fig-059-p036-a.svg)
+
+![Figure 59 of Van Dyke (1982)](/figures/fig-059-p036-b.svg)
+
+![Figure 59 of Van Dyke (1982)](/figures/fig-059-p036-c.svg)
+
+![Figure 59 of Van Dyke (1982)](/figures/fig-059-p036-d.svg)
+
+![Figure 59 of Van Dyke (1982)](/figures/fig-059-p036-e.svg)
+
+![Figure 59 of Van Dyke (1982)](/figures/fig-059-p036-f.svg)
+
 # Setup
 
 * Circular cylinder set impulsively in motion in oil; camera moving with it.

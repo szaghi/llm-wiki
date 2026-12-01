@@ -13,6 +13,10 @@ Figures 8–9 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creepi
 
 The same falling sphere photographed with the camera moving with it (relative motion) and fixed (absolute motion).
 
+![Figure 8 of Van Dyke (1982)](/figures/fig-008-p012-a.svg)
+
+![Figure 9 of Van Dyke (1982)](/figures/fig-009-p012-b.svg)
+
 # Setup
 
 * Freely falling sphere, steady, centred in a tube whose bore is two sphere diameters; the picture is turned so that the stream runs left to right.

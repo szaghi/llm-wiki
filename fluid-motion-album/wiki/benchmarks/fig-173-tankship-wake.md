@@ -13,6 +13,8 @@ Figure 173 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 Crude oil on the sea shows a wake strikingly like that of a small plate, at a Reynolds number thousands of times larger.
 
+![Figure 173 of Van Dyke (1982)](/figures/fig-173-p100-b.svg)
+
 # Setup
 
 * Grounded ship in a current.

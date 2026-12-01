@@ -13,6 +13,8 @@ Figure 259 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 The layer becomes turbulent soon behind the vertex and radiates Mach waves.
 
+![Figure 259 of Van Dyke (1982)](/figures/fig-259-p160-a.svg)
+
 # Setup
 
 * Cone-cylinder in free flight in air.

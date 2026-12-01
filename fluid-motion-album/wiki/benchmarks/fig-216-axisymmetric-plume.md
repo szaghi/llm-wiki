@@ -13,6 +13,8 @@ Figure 216 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural c
 
 Plume from a concentrated heat source.
 
+![Figure 216 of Van Dyke (1982)](/figures/fig-216-p126-a.svg)
+
 # Setup
 
 * Small diffusion flame in air.

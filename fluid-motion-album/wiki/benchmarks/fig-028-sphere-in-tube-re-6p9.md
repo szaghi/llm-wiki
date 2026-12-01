@@ -13,6 +13,8 @@ Figure 28 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar fl
 
 Compared with figure 9, the disturbance now reaches farther behind the sphere than ahead.
 
+![Figure 28 of Van Dyke (1982)](/figures/fig-028-p021-c.svg)
+
 # Setup
 
 * Sphere moving along a tube, silicone oil.

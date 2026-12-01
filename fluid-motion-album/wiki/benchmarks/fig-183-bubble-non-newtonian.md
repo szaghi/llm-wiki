@@ -13,6 +13,8 @@ Figure 183 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surf
 
 Shear thinning and elasticity break the symmetry and sharpen the rear.
 
+![Figure 183 of Van Dyke (1982)](/figures/fig-183-p106-b.svg)
+
 # Setup
 
 * Bubble in a vertical tube of polymer solution.

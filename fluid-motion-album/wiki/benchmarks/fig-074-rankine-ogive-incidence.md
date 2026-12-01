@@ -13,6 +13,8 @@ Figure 74 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation
 
 Surface streamlines run tangent to the edge of a thin separation and reattachment layer which looks like a horseshoe vortex on the lee side.
 
+![Figure 74 of Van Dyke (1982)](/figures/fig-074-p041-c.svg)
+
 # Setup
 
 * Rankine ogive of figure 22 in water.

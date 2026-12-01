@@ -13,6 +13,10 @@ Figures 128, 131 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Ins
 
 With a larger inner cylinder, axisymmetric cells just above critical; doubly periodic with six waves at 8.5; and, after a chaotic start, a regular turbulent pattern at 1625 within a minute.
 
+![Figure 128 of Van Dyke (1982)](/figures/fig-128-p076-c.svg)
+
+![Figure 131 of Van Dyke (1982)](/figures/fig-131-p077-c.svg)
+
 # Setup
 
 * Taylor–Couette apparatus of figure 127 with a larger inner cylinder; only the inner one rotates.

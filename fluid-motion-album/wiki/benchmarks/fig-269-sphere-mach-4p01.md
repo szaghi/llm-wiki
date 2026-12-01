@@ -13,6 +13,8 @@ Figure 269 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 Separation just behind the equator with a weak shock; the waves form the N-wave heard as a double boom.
 
+![Figure 269 of Van Dyke (1982)](/figures/fig-269-p166-a.svg)
+
 # Setup
 
 * Sphere in free flight in atmospheric air.

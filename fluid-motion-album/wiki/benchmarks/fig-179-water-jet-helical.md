@@ -13,6 +13,8 @@ Figure 179 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surf
 
 At this Reynolds number the jet is destroyed by a helical instability far downstream, whereas slow jets break axisymmetrically (figure 122).
 
+![Figure 179 of Van Dyke (1982)](/figures/fig-179-p104-a.svg)
+
 # Setup
 
 * Water jet from a nozzle in still air; suspended rayon particles.

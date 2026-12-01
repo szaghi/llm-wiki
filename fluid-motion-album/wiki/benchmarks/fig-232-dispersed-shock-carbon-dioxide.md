@@ -13,6 +13,8 @@ Figure 232 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 A shock so weak that vibrational relaxation alone carries it: the transition is continuous over millimetres, with no embedded discontinuity.
 
+![Figure 232 of Van Dyke (1982)](/figures/fig-232-p140-a.svg)
+
 # Setup
 
 * Plane shock moving to the right in a shock tube filled with carbon dioxide.

@@ -13,6 +13,10 @@ Figures 159–160 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Tu
 
 Streaks in the sublayer seen from above and, by a mirror, from the side; and pockets in smoke close to the wall.
 
+![Figure 159 of Van Dyke (1982)](/figures/fig-159-p093-a.svg)
+
+![Figure 160 of Van Dyke (1982)](/figures/fig-160-p093-b.svg)
+
 # Setup
 
 * Flat wall, water with aluminium particles (159), smoke on a wind-tunnel floor (160).

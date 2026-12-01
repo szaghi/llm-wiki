@@ -13,6 +13,18 @@ Figure 244 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 A plane shock coming from the right is reflected by a parabolic cylinder. Expansions from the reflector corners cross and form triple points; a nearly plane Mach stem passes the focus and leaves hot gas and slipstreams that become turbulent.
 
+![Figure 244 of Van Dyke (1982)](/figures/fig-244-p149-a.svg)
+
+![Figure 244 of Van Dyke (1982)](/figures/fig-244-p149-b.svg)
+
+![Figure 244 of Van Dyke (1982)](/figures/fig-244-p149-c.svg)
+
+![Figure 244 of Van Dyke (1982)](/figures/fig-244-p149-d.svg)
+
+![Figure 244 of Van Dyke (1982)](/figures/fig-244-p149-e.svg)
+
+![Figure 244 of Van Dyke (1982)](/figures/fig-244-p149-f.svg)
+
 # Setup
 
 * Parabolic-cylinder reflector on the left, shock arriving from the right; after the second frame the reflector is displaced to the left.

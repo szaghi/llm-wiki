@@ -13,6 +13,8 @@ Figure 6 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping fl
 
 At so low a Reynolds number the pattern is nearly symmetric fore and aft. It looks like the potential flow of figure 1, but the disturbance decays much more slowly with distance.
 
+![Figure 6 of Van Dyke (1982)](/figures/fig-006-p011-a.svg)
+
 # Setup
 
 * Circular cylinder in a uniform stream of water.

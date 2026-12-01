@@ -13,6 +13,8 @@ Figure 238 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 For a strong incident shock the reflected wave has a straight and a curved part; at their junction a further shock runs to the slip line of the first triple point.
 
+![Figure 238 of Van Dyke (1982)](/figures/fig-238-p144-b.svg)
+
 # Setup
 
 * Wedge on a wall with a vertical rear face; frame taken as the Mach stem reaches the base.

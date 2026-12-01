@@ -13,6 +13,20 @@ Figures 223–224 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *9. Su
 
 The shocks spread laterally to great distances as Mach one is approached; the last two pictures are from one firing, the second earlier in flight.
 
+![Figure 223 of Van Dyke (1982)](/figures/fig-223-p132-a.svg)
+
+![Figure 223 of Van Dyke (1982)](/figures/fig-223-p132-b.svg)
+
+![Figure 223 of Van Dyke (1982)](/figures/fig-223-p132-c.svg)
+
+![Figure 223 of Van Dyke (1982)](/figures/fig-223-p133-a.svg)
+
+![Figure 223 of Van Dyke (1982)](/figures/fig-223-p133-b.svg)
+
+![Figure 224 of Van Dyke (1982)](/figures/fig-224-p134-a.svg)
+
+![Figure 224 of Van Dyke (1982)](/figures/fig-224-p135-a.svg)
+
 # Setup
 
 * Model of an artillery shell in free flight at less than 1.5 degrees of incidence.

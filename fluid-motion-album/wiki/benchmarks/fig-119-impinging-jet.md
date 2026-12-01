@@ -13,6 +13,8 @@ Figure 119 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 The vortices that hit the plate feed back on the shear layer near the nozzle.
 
+![Figure 119 of Van Dyke (1982)](/figures/fig-119-p071-a.svg)
+
 # Setup
 
 * Round jet normal to a flat plate, water.

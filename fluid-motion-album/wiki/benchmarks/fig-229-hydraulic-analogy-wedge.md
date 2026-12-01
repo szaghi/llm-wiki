@@ -13,6 +13,8 @@ Figure 229 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 A thin sheet of water flowing faster than its long gravity waves is turned by a wedge, imitating the oblique shocks of the preceding figure. Capillary waves, which have no counterpart in the gas, run ahead.
 
+![Figure 229 of Van Dyke (1982)](/figures/fig-229-p138-b.svg)
+
 # Setup
 
 * Uniform water sheet over a horizontal plane.

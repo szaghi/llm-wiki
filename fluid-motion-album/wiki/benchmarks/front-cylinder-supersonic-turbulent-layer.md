@@ -13,6 +13,8 @@ The unnumbered figure on page 7 of [Van Dyke (1982)](/sources/van-dyke-1982.md),
 
 Bow shock bent by the layer, primary separation and reversed flow, horseshoe vortices around the front, and two tornado-like vortices that leave the surface in the near wake.
 
+![The unnumbered figure on page 7 of Van Dyke (1982)](/figures/front-p007-a.svg)
+
 # Setup
 
 * Cylinder bolted normal to a tunnel window (wall) in a supersonic stream.

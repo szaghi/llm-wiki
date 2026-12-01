@@ -13,6 +13,8 @@ Figure 4 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping fl
 
 Without circulation the rear stagnation point lies on the upper side and the flow turns the trailing edge with, ideally, infinite speed.
 
+![Figure 4 of Van Dyke (1982)](/figures/fig-004-p010-a.svg)
+
 # Setup
 
 * NACA 64A015 profile between parallel plates, oil.

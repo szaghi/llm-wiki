@@ -13,6 +13,8 @@ Figure 84 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*,
 
 Cross sections of the sheet rolling up behind a square-tipped wing towed through water.
 
+![Figure 84 of Van Dyke (1982)](/figures/fig-084-p050-a.svg)
+
 # Setup
 
 * Rectangular wing, Clark Y section, square tips, held by fine wires.

@@ -13,6 +13,10 @@ Figures 199–200 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Fr
 
 A bore is a moving hydraulic jump. Below a depth ratio of 1.6 it is undular, carrying the energy away in waves; above it, turbulent.
 
+![Figure 199 of Van Dyke (1982)](/figures/fig-199-p116-a.svg)
+
+![Figure 200 of Van Dyke (1982)](/figures/fig-200-p116-b.svg)
+
 # Setup
 
 * River, flood tide.

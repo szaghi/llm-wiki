@@ -13,6 +13,8 @@ Figure 106 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Left to right: plane waves, three-dimensional roll-up, turbulence, in a perspective view.
 
+![Figure 106 of Van Dyke (1982)](/figures/fig-106-p063-a.svg)
+
 # Setup
 
 * Flat-plate layer in water.

@@ -13,6 +13,10 @@ Figures 82–83 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vort
 
 A weak shock sets the air in motion normal to a thin wedge; the spiral shed at its tip keeps its shape while its size increases linearly in time. The density field about its centre is almost circular.
 
+![Figure 82 of Van Dyke (1982)](/figures/fig-082-p049-a.svg)
+
+![Figure 83 of Van Dyke (1982)](/figures/fig-083-p049-b.svg)
+
 # Setup
 
 * Thin wedge in a shock tube, flow normal to it, set moving by a weak plane shock that has gone by.

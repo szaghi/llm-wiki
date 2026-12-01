@@ -13,6 +13,8 @@ Figure 215 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural c
 
 A ribbon along the wire's length, above it in the mid-plane, is oscillated at 3.6 Hz and its disturbances grow as they are carried up.
 
+![Figure 215 of Van Dyke (1982)](/figures/fig-215-p125-c.svg)
+
 # Setup
 
 * Horizontal heated wire in air, ribbon above.

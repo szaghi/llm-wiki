@@ -13,6 +13,10 @@ Figures 92–93 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vort
 
 The laminar layer separates ahead of a short cylinder and rolls into three vortices that wrap its front; two of opposite sign lie closer to the plate. Figure 93 is the plan view of a similar case.
 
+![Figure 92 of Van Dyke (1982)](/figures/fig-092-p055-a.svg)
+
+![Figure 93 of Van Dyke (1982)](/figures/fig-093-p055-b.svg)
+
 # Setup
 
 * Circular cylinder on a flat plate in a Blasius layer, air.

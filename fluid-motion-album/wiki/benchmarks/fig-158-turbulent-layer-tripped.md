@@ -13,6 +13,8 @@ Figure 158 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 Fog put in the laminar layer, which is then tripped, shows the pattern 5.8 m downstream.
 
+![Figure 158 of Van Dyke (1982)](/figures/fig-158-p092-b.svg)
+
 # Setup
 
 * Wind-tunnel floor, tripped layer.

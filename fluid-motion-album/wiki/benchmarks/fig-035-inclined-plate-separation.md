@@ -13,6 +13,12 @@ Figures 35–37 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Sepa
 
 Three states of one plate: a long laminar leading-edge bubble, a short one closed by a turbulent layer at higher speed, and global separation at large incidence.
 
+![Figure 35 of Van Dyke (1982)](/figures/fig-035-p026-a.svg)
+
+![Figure 36 of Van Dyke (1982)](/figures/fig-036-p026-b.svg)
+
+![Figure 37 of Van Dyke (1982)](/figures/fig-037-p026-c.svg)
+
 # Setup
 
 * Flat plate, bevelled edges, water.

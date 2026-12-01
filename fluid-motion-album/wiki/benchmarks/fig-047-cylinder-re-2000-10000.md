@@ -13,6 +13,10 @@ Figures 47–48 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Sepa
 
 A laminar layer over the front, separation as far upstream as it ever gets, and a turbulent wake. At five times the speed the pattern is hardly changed, so the drag coefficient is nearly constant over this range.
 
+![Figure 47 of Van Dyke (1982)](/figures/fig-047-p031-a.svg)
+
+![Figure 48 of Van Dyke (1982)](/figures/fig-048-p031-b.svg)
+
 # Setup
 
 * Circular cylinder in a stream.

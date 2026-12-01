@@ -13,6 +13,8 @@ Figure 261 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 Bow wave straight near the conical tip, weak shocks from roughness, a growing turbulent layer, expansions at the boattail and base, and wake shocks.
 
+![Figure 261 of Van Dyke (1982)](/figures/fig-261-p161-a.svg)
+
 # Setup
 
 * Ogive-cylinder in free flight.

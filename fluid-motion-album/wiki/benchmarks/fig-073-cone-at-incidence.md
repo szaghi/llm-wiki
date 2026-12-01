@@ -13,6 +13,8 @@ Figure 73 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation
 
 Colored fluid on the surface follows a thin separation layer over the lee side; the flow looks conical.
 
+![Figure 73 of Van Dyke (1982)](/figures/fig-073-p041-b.svg)
+
 # Setup
 
 * Cone, $12^\circ$ semi-vertex angle, inclined to a water stream.

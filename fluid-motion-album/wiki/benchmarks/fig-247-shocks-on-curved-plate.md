@@ -13,6 +13,10 @@ Figures 247, 249 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Sh
 
 A curved plate carries a local supersonic region in a subsonic stream, imitating an airfoil. Figure 247 raises the local Mach number with a laminar layer; figure 249 doubles the Reynolds number at nearly fixed Mach number until the layer is turbulent.
 
+![Figure 247 of Van Dyke (1982)](/figures/fig-247-p151-a.svg)
+
+![Figure 249 of Van Dyke (1982)](/figures/fig-249-p152-a.svg)
+
 # Setup
 
 * Curved plate in a subsonic stream with an embedded supersonic region; six stations in each series, each photographed with two knife-edge directions.

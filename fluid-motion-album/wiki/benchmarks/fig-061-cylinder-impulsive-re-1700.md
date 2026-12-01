@@ -13,6 +13,10 @@ Figures 61–62 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Sepa
 
 At $Ut/d=1.92$ a pair of small secondary vortices sits upstream of each main one; at $4.05$ the symmetry has gone and shedding begins.
 
+![Figure 61 of Van Dyke (1982)](/figures/fig-061-p037-b.svg)
+
+![Figure 62 of Van Dyke (1982)](/figures/fig-062-p037-c.svg)
+
 # Setup
 
 * Circular cylinder set impulsively in motion in water.

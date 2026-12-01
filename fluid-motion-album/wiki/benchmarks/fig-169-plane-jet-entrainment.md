@@ -13,6 +13,8 @@ Figure 169 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 A time exposure shows the jet and the slow motion it draws from the surroundings.
 
+![Figure 169 of Van Dyke (1982)](/figures/fig-169-p099-a.svg)
+
 # Setup
 
 * Plane water jet into water at rest.

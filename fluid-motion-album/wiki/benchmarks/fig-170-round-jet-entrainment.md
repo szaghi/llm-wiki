@@ -13,6 +13,8 @@ Figure 170 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 Boundary-layer theory gives paraboloids of revolution outside a round jet and parabolas outside a plane one.
 
+![Figure 170 of Van Dyke (1982)](/figures/fig-170-p099-b.svg)
+
 # Setup
 
 * Round water jet from a tube into water at rest.

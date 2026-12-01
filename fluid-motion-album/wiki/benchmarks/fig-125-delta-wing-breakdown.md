@@ -13,6 +13,10 @@ Figures 125–126 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. In
 
 The pair of laminar vortices bursts into turbulence; doubling the speed moves the burst upstream, nearly to its limit.
 
+![Figure 125 of Van Dyke (1982)](/figures/fig-125-p075-a.svg)
+
+![Figure 126 of Van Dyke (1982)](/figures/fig-126-p075-b.svg)
+
 # Setup
 
 * Thin equilateral triangular wing in a water tunnel, seen from above.

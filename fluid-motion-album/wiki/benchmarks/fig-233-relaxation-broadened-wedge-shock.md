@@ -13,6 +13,8 @@ Figure 233 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 At the tip the shock is sharp because the vibrational energy is still frozen; further out the gas relaxes and the shock spreads into a fully dispersed wave.
 
+![Figure 233 of Van Dyke (1982)](/figures/fig-233-p140-b.svg)
+
 # Setup
 
 * Wedge in a shock-tube stream of nitrous oxide; upper face inclined at $2^\circ$ to the stream.

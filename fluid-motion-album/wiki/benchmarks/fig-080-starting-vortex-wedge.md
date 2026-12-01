@@ -13,6 +13,20 @@ Figure 80 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*,
 
 A piston drives water past a wedge at nearly constant speed, normal to its axis; dye seeps from its surface into the starting vortex. At 12.5 s the piston stops and a stopping vortex appears.
 
+![Figure 80 of Van Dyke (1982)](/figures/fig-080-p047-a.svg)
+
+![Figure 80 of Van Dyke (1982)](/figures/fig-080-p047-b.svg)
+
+![Figure 80 of Van Dyke (1982)](/figures/fig-080-p047-c.svg)
+
+![Figure 80 of Van Dyke (1982)](/figures/fig-080-p047-d.svg)
+
+![Figure 80 of Van Dyke (1982)](/figures/fig-080-p047-e.svg)
+
+![Figure 80 of Van Dyke (1982)](/figures/fig-080-p047-f.svg)
+
+![Figure 80 of Van Dyke (1982)](/figures/fig-080-p047-g.svg)
+
 # Setup
 
 * Wedge in water ($30^\circ$ semi-vertex angle), stream across its axis.

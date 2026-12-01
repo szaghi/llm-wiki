@@ -13,6 +13,8 @@ Figure 144 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Three-dimensional waves develop between the streamwise vortices of a layer on a concave wall.
 
+![Figure 144 of Van Dyke (1982)](/figures/fig-144-p084-e.svg)
+
 # Setup
 
 * Concave wall; cathode wire normal to it.

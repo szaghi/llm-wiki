@@ -13,6 +13,20 @@ Figure 191 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surf
 
 Ellipses at zero reflection, circular at the surface and flat at the bottom; with reflection they flatten and tilt, until a pure standing wave makes the paths streamlines. Open loops show a slow drift.
 
+![Figure 191 of Van Dyke (1982)](/figures/fig-191-p110-a.svg)
+
+![Figure 191 of Van Dyke (1982)](/figures/fig-191-p110-b.svg)
+
+![Figure 191 of Van Dyke (1982)](/figures/fig-191-p110-c.svg)
+
+![Figure 191 of Van Dyke (1982)](/figures/fig-191-p111-a.svg)
+
+![Figure 191 of Van Dyke (1982)](/figures/fig-191-p111-b.svg)
+
+![Figure 191 of Van Dyke (1982)](/figures/fig-191-p111-c.svg)
+
+![Figure 191 of Van Dyke (1982)](/figures/fig-191-p111-d.svg)
+
 # Setup
 
 * Two wave trains of equal frequency in opposite directions, one the partial reflection of the other.

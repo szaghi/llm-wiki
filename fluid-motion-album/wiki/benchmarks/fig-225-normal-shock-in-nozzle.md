@@ -13,6 +13,8 @@ Figure 225 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock wa
 
 A nearly straight normal shock stands in a supersonic nozzle flow. Tape strips on floor and ceiling shed pairs of weak oblique waves that criss-cross the supersonic stream and stop at the shock, which is the visual proof that the flow behind it is subsonic.
 
+![Figure 225 of Van Dyke (1982)](/figures/fig-225-p136-a.svg)
+
 # Setup
 
 * Supersonic nozzle or wind-tunnel test section, flow from left to right, walls parallel as far as the photograph shows (read off it).

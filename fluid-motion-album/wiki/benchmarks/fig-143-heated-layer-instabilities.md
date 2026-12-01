@@ -13,6 +13,14 @@ Figure 143 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Successive differential interferograms show the starting plume becoming unstable, then the thermal layer, then turbulence at both plates.
 
+![Figure 143 of Van Dyke (1982)](/figures/fig-143-p084-a.svg)
+
+![Figure 143 of Van Dyke (1982)](/figures/fig-143-p084-b.svg)
+
+![Figure 143 of Van Dyke (1982)](/figures/fig-143-p084-c.svg)
+
+![Figure 143 of Van Dyke (1982)](/figures/fig-143-p084-d.svg)
+
 # Setup
 
 * Horizontal layer of Freon between plates.

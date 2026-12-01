@@ -13,6 +13,10 @@ Figure 107 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 A straight plume goes unstable; two trailing vortices appear, linked by a ladder of loops.
 
+![Figure 107 of Van Dyke (1982)](/figures/fig-107-p063-b.svg)
+
+![Figure 107 of Van Dyke (1982)](/figures/fig-107-p063-c.svg)
+
 # Setup
 
 * Buoyant smoke plume in a light draft.

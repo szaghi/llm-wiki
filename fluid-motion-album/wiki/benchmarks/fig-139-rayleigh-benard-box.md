@@ -13,6 +13,12 @@ Figure 139 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Uniform heating gives rolls parallel to the short side; a temperature difference growing to the left makes the motion stronger there; the third box rotates about a vertical axis.
 
+![Figure 139 of Van Dyke (1982)](/figures/fig-139-p082-a.svg)
+
+![Figure 139 of Van Dyke (1982)](/figures/fig-139-p082-b.svg)
+
+![Figure 139 of Van Dyke (1982)](/figures/fig-139-p082-c.svg)
+
 # Setup
 
 * Rectangular box of silicone oil heated from below.

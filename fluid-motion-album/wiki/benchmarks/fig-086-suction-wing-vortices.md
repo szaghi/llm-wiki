@@ -13,6 +13,8 @@ Figure 86 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*,
 
 With suction through the surface the flow is attached at a large incidence and the vortex cores start at the trailing edge at the tips, unlike figure 85.
 
+![Figure 86 of Van Dyke (1982)](/figures/fig-086-p051-b.svg)
+
 # Setup
 
 * Rectangular wing with a porous skin (perforated metal and blotting paper), smoke tunnel.

@@ -13,6 +13,8 @@ Figure 256 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 The bow wave stands off the wedge at this Mach number; it would attach above 1.4, with a conical field as in figure 228.
 
+![Figure 256 of Van Dyke (1982)](/figures/fig-256-p158-a.svg)
+
 # Setup
 
 * Wedge-plate in a supersonic tunnel, air.

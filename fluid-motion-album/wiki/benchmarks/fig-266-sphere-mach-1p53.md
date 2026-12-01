@@ -13,6 +13,8 @@ Figure 266 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 The flow is subsonic behind the front part of the bow wave and over the surface to 45 degrees; near 90 the laminar layer separates through an oblique shock and turns turbulent, and the wake emits weak waves.
 
+![Figure 266 of Van Dyke (1982)](/figures/fig-266-p164-a.svg)
+
 # Setup
 
 * Sphere in free flight in air.

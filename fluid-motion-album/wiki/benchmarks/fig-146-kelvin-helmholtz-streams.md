@@ -13,6 +13,8 @@ Figure 146 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Laser-lit dye in the slow stream. Forcing at the most unstable frequency gives single rolls; at half of it, the subharmonic.
 
+![Figure 146 of Van Dyke (1982)](/figures/fig-146-p085-c.svg)
+
 # Setup
 
 * Two parallel water streams, the upper one faster.

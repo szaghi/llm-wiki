@@ -13,6 +13,8 @@ Figure 141 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Surface tension, more than buoyancy, drives the hexagons: fluid rises in the centre and sinks at the edges.
 
+![Figure 141 of Van Dyke (1982)](/figures/fig-141-p083-a.svg)
+
 # Setup
 
 * Layer of silicone oil, heated below, open to the air.

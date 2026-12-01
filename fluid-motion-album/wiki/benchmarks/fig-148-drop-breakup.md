@@ -13,6 +13,12 @@ Figure 148 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 Umbrella-shaped deformation; at a slightly lower Weber number the bag type appears (marked X in the third frame).
 
+![Figure 148 of Van Dyke (1982)](/figures/fig-148-p086-c.svg)
+
+![Figure 148 of Van Dyke (1982)](/figures/fig-148-p086-d.svg)
+
+![Figure 148 of Van Dyke (1982)](/figures/fig-148-p086-e.svg)
+
 # Setup
 
 * Water drops injected in an air stream from left to right.

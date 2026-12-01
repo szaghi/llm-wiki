@@ -13,6 +13,10 @@ Figure 140 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 A circular wall makes circular rolls. A hotter rim adds an overall circulation which makes alternate rolls larger and smaller.
 
+![Figure 140 of Van Dyke (1982)](/figures/fig-140-p082-d.svg)
+
+![Figure 140 of Van Dyke (1982)](/figures/fig-140-p082-e.svg)
+
 # Setup
 
 * Circular layer of silicone oil between a heated copper plate and a uniformly cooled glass plate.

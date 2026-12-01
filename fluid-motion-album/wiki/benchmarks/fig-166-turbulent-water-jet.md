@@ -13,6 +13,8 @@ Figure 166 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 Concentration of jet fluid in the mid-plane, fine enough to resolve the Kolmogorov scale downstream.
 
+![Figure 166 of Van Dyke (1982)](/figures/fig-166-p097-a.svg)
+
 # Setup
 
 * Round water jet discharging downward into a water tank.

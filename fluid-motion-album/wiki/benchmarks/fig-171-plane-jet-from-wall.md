@@ -13,6 +13,8 @@ Figure 171 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 The same jet as figure 169 once turbulent, but the wall changes the induced flow.
 
+![Figure 171 of Van Dyke (1982)](/figures/fig-171-p099-c.svg)
+
 # Setup
 
 * Plane water jet leaving a wall through a long slit.

@@ -13,6 +13,12 @@ Figures 18–20 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Cree
 
 Three-dimensional counterpart of figure 15. At one diameter the spheres show no separation; at 0.7 they do, with a ring on each; touching spheres carry a single pair of merged rings.
 
+![Figure 18 of Van Dyke (1982)](/figures/fig-018-p017-a.svg)
+
+![Figure 19 of Van Dyke (1982)](/figures/fig-019-p017-b.svg)
+
+![Figure 20 of Van Dyke (1982)](/figures/fig-020-p017-c.svg)
+
 # Setup
 
 * Two equal spheres, one behind the other, glycerine.

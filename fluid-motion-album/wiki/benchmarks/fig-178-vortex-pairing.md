@@ -13,6 +13,16 @@ Figure 178 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulenc
 
 Two vortices, separate at the top, pair in the third frame and are one at the bottom.
 
+![Figure 178 of Van Dyke (1982)](/figures/fig-178-p103-a.svg)
+
+![Figure 178 of Van Dyke (1982)](/figures/fig-178-p103-b.svg)
+
+![Figure 178 of Van Dyke (1982)](/figures/fig-178-p103-c.svg)
+
+![Figure 178 of Van Dyke (1982)](/figures/fig-178-p103-d.svg)
+
+![Figure 178 of Van Dyke (1982)](/figures/fig-178-p103-e.svg)
+
 # Setup
 
 * Plane mixing layer, equal densities; a probe is visible at the right.

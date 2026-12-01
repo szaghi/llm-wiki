@@ -13,6 +13,14 @@ Figure 103 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instabili
 
 A coloured filament runs the length of the tube in laminar flow, breaks up as the speed is raised and fills the tube in the last frames.
 
+![Figure 103 of Van Dyke (1982)](/figures/fig-103-p061-a.svg)
+
+![Figure 103 of Van Dyke (1982)](/figures/fig-103-p061-b.svg)
+
+![Figure 103 of Van Dyke (1982)](/figures/fig-103-p061-c.svg)
+
+![Figure 103 of Van Dyke (1982)](/figures/fig-103-p061-d.svg)
+
 # Setup
 
 * Glass tube with a bell-shaped entry.

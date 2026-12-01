@@ -13,6 +13,8 @@ Figure 201 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surf
 
 Away from the bow wave and the wake, the waves lie in Kelvin's wedge.
 
+![Figure 201 of Van Dyke (1982)](/figures/fig-201-p117-a.svg)
+
 # Setup
 
 * Ship at steady speed in deep water, seen from above.

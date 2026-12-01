@@ -13,6 +13,8 @@ Figure 210 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural c
 
 Isotherms averaged over 30 cm of depth under the left half of the plate, whose edge lies above a small dust-diffraction pattern.
 
+![Figure 210 of Van Dyke (1982)](/figures/fig-210-p123-a.svg)
+
 # Setup
 
 * Horizontal heated rectangular aluminium plate, air below.

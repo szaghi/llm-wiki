@@ -13,6 +13,8 @@ Figure 271 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Superson
 
 The bow wave pushes sound through the holes; below the plate the waves' envelope is a Mach cone, used to measure the Mach number. A vortex ring moves down at each hole and a second moves up.
 
+![Figure 271 of Van Dyke (1982)](/figures/fig-271-p167-a.svg)
+
 # Setup
 
 * Sphere flying past a perforated plate.
