@@ -2,6 +2,8 @@
 
 ## 2026-12-01
 
+* **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), chapter 9**: subsonic flow.
+  * **Benchmarks (5):** the cases of figures 219–224, in the [benchmark index](/benchmarks/index.md).
 * **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), chapter 8**: natural convection.
   * **Benchmarks (15):** the cases of figures 202–218, in the [benchmark index](/benchmarks/index.md).
 * **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), chapter 7**: free-surface flow.

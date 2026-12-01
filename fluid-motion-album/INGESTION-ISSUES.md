@@ -85,3 +85,11 @@ the normative record.
   (33,000), not the diameter (270,000): the length is not stated.
 * **Figure 204:** "uniformly heated" leaves open isothermal or uniform flux.
 * **Figure 213** labels read on the scan.
+
+## Chapter 9, Subsonic flow
+
+* **Figure 221:** the Reynolds numbers of the two Mach numbers do not scale
+  with one cylinder and one pressure (1.35 million against an expected 0.16
+  million). Printed values kept; a slip for 135,000 is possible.
+* **Figures 223–224:** Mach numbers 0.946 and 0.990 read from the full-page OCR
+  and checked on the scan.

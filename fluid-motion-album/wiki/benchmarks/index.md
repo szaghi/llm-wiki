@@ -197,6 +197,14 @@ specified, B closable, C needs the cited work, D qualitative only.
 * [Axisymmetric plume](/benchmarks/fig-216-axisymmetric-plume.md) — Steady laminar plume over a 0.5 mm diffusion flame in air.
 * [Starting plumes, Prandtl 21 and 7](/benchmarks/fig-217-starting-plumes.md) — Plumes of 1 cal/s in sodium carbonate solution and in 0.1 percent saline: spiral cap at Prandtl 21, none at 7.
 
+## 9. Subsonic flow
+
+* [Symmetric airfoil at Mach 0.8](/benchmarks/fig-219-airfoil-mach-0p8.md) — Profile 16.3 percent thick, 12.7 cm chord, at Mach 0.8 in a 10 cm duct: near-symmetric pattern with shocks.
+* [Sphere at Mach 0.86](/benchmarks/fig-220-sphere-mach-0p86.md) — Free-flight sphere at Mach 0.86 and Reynolds number 920,000: shock-induced separation ahead of the equator.
+* [Cylinder shedding at Mach 0.45 and 0.64](/benchmarks/fig-221-cylinder-transonic-shedding.md) — Multiple sparks at 30,000 per second: one third of a shedding period at Mach 0.45 and 0.64.
+* [Cylinder at Mach 0.80 to 0.98](/benchmarks/fig-222-cylinder-near-sonic.md) — Change from periodic shedding to a quasi-steady necked wake at Mach 0.80, 0.90, 0.95 and 0.98.
+* [Projectile at Mach 0.84 to 0.99](/benchmarks/fig-223-projectile-transonic.md) — Free-flight model shell: shock pattern growing into the subsonic field at seven printed Mach numbers.
+
 ## 10. Shock waves
 
 * [Normal shock in a supersonic nozzle at $\mathrm{Ma}=1.5$](/benchmarks/fig-225-normal-shock-in-nozzle.md) — A normal shock in a nozzle at Mach 1.5, with weak oblique waves from tape strips on the walls ending at it.
