@@ -46,3 +46,11 @@ the normative record.
   computed (5 to 7) onset of separation for the cylinder: both kept.
 * **Figures 18, 25 and 27** (chapters 1 and 2) disagree on the onset for a
   sphere (20 and 24).
+
+## Chapter 4, Vortices
+
+* **Figures 92–93:** the boundary-layer thickness of figure 92 is $d/6$ by its
+  own legend and $d/3$ by the legend of figure 93. Recorded as a gap.
+* **Figures 87, 89 and 94:** printed values cross-check (Reynolds number from
+  speed, length and water; normal Mach number).
+* **Figure 88/89** do not name the visualization technique.

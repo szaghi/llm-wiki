@@ -64,6 +64,29 @@ specified, B closable, C needs the cited work, D qualitative only.
 * [Cone at angle of attack in water](/benchmarks/fig-073-cone-at-incidence.md) — Cone of 12 degrees semi-vertex angle at 16 degrees incidence and length Reynolds number 15,000: conical leeward separation.
 * [Rankine ogive at 30 degrees](/benchmarks/fig-074-rankine-ogive-incidence.md) — The ogive of figure 22 at 30 degrees: laminar separation and reattachment forming a horseshoe pattern.
 
+## 4. Vortices
+
+* [Tip and root vortices of a propeller](/benchmarks/fig-075-propeller-vortices.md) — Smoke shows helical tip and root vortices behind a propeller at 4080 rpm in a 48 ft/s stream.
+* [Roll-up of a vortex ring at a nozzle](/benchmarks/fig-076-vortex-ring-formation.md) — Water pushed from a 5 cm nozzle at 4.6 cm/s: roll-up of the sheet, stop of the piston at 1.6 s and secondary vortex.
+* [Structure of a smoke ring](/benchmarks/fig-077-smoke-ring-structure.md) — Smoke ring from a tube at Reynolds number about 10,000: a tightly wound toroidal spiral.
+* [Core of a vortex ring in air](/benchmarks/fig-078-vortex-ring-core.md) — Spark shadowgraph of a ring left by a pressure pulse that has diffracted at a tube mouth.
+* [Leapfrogging of two vortex rings](/benchmarks/fig-079-vortex-ring-leapfrogging.md) — Two puffs from an 8 cm orifice at Reynolds number about 1600: the second ring passes through the first and is passed in turn.
+* [Starting vortex on a wedge](/benchmarks/fig-080-starting-vortex-wedge.md) — Wedge of 30 degrees semi-vertex angle started in water: spiral vortex to 12.5 s, then a stopping vortex.
+* [Vortices on an accelerated plate](/benchmarks/fig-081-accelerated-plate-vortices.md) — Three-inch square plate accelerated to 24 ft/s in air, shadowgraphs at six printed times and speeds.
+* [Self-similar vortex at a wedge tip](/benchmarks/fig-082-shock-tube-wedge-vortex.md) — Self-similar vortex shed by a thin wedge after a weak shock: schlieren and density contours.
+* [Vortex sheet behind a rectangular wing](/benchmarks/fig-084-wing-wake-cross-sections.md) — Clark Y wing at 9 degrees and chord Reynolds number 100,000: wake cross sections at six distances.
+* [Tip vortex of a rectangular wing](/benchmarks/fig-085-rectangular-wing-tip-vortex.md) — NACA 0012 wing, aspect ratio 4, at 12.5 degrees and Reynolds number 10,000: tip vortex and laminar wake.
+* [Trailing vortices of a wing with suction](/benchmarks/fig-086-suction-wing-vortices.md) — Suction keeps a wing attached at 24 degrees and Reynolds number 100,000: vortices leave at the tips.
+* [Vortex pair behind an inclined ogive-cylinder](/benchmarks/fig-087-ogive-cylinder-vortex-pair.md) — Ogive-cylinder at 30 degrees in water at 4 cm/s, Reynolds number 400: symmetric lee vortices.
+* [Cone-cylinder at 30 degrees, Mach 0.4](/benchmarks/fig-088-cone-cylinder-subsonic-vortices.md) — Cone-cylinder at 30 degrees, Mach 0.4 and diameter Reynolds number 80,000: symmetric pair then alternate vortices.
+* [Cone-cylinder at 35 degrees, Mach 1.6](/benchmarks/fig-089-cone-cylinder-supersonic-vortices.md) — Cone-cylinder at 35 degrees and Mach 1.6: bow shock moving away downstream, shocks between body and shed vortices.
+* [Vortices above a delta wing](/benchmarks/fig-090-delta-wing-vortices.md) — Thin delta wing of 15 degrees semi-vertex angle at 20 degrees and chord Reynolds number 20,000: conical vortex pair.
+* [Horseshoe vortices ahead of a cylinder on a plate](/benchmarks/fig-092-horseshoe-vortices.md) — Short cylinder in a laminar layer at Reynolds numbers 5000 and 4000: multiple horseshoe vortices.
+* [Vortex street at $\mathrm{Re}=140$ and $200$](/benchmarks/fig-094-karman-street-140-200.md) — Streaklines behind a cylinder at Reynolds number 140 (water) and 200 (air): nearly the same picture.
+* [Vortex street at $\mathrm{Re}=105$ and $100$, and in absolute motion](/benchmarks/fig-096-karman-street-105.md) — Streaklines at Reynolds number 105, smoke at several heights at 100, and the street seen moving with the vortices.
+* [Vortex loops from suction holes in a laminar layer](/benchmarks/fig-099-suction-hole-loops.md) — Row of suction holes under a laminar layer: at high suction, horseshoe loops detach periodically.
+* [Inertial waves on a bathtub vortex](/benchmarks/fig-101-bathtub-vortex.md) — Air-core vortex in a tank with tangential inflow: varicose core from inertial waves.
+
 ## 10. Shock waves
 
 * [Normal shock in a supersonic nozzle at $\mathrm{Ma}=1.5$](/benchmarks/fig-225-normal-shock-in-nozzle.md) — A normal shock in a nozzle at Mach 1.5, with weak oblique waves from tape strips on the walls ending at it.
