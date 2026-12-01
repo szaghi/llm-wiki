@@ -3,13 +3,13 @@ type: Benchmark
 title: "Vortex breakdown over a delta wing"
 description: "Equilateral delta wing at 20 degrees, Reynolds numbers 5000 and 10,000: breakdown moves upstream."
 status: established
-tags: [family-05-instability, grade-a, dye, delta-wing, vortex-breakdown]
+tags: [family-05-instability, grade-b, dye, delta-wing, vortex-breakdown]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Vortex breakdown over a delta wing
 
-Figures 125–126 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 75. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 125–126 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 75. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 The pair of laminar vortices bursts into turbulence; doubling the speed moves the burst upstream, nearly to its limit.
 

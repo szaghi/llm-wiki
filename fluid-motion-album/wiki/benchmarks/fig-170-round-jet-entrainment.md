@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Entrainment by a round turbulent jet
 
-Figure 170 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 99. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 170 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 99. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Boundary-layer theory gives paraboloids of revolution outside a round jet and parabolas outside a plane one.
 

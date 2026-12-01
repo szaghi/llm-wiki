@@ -22,7 +22,7 @@ Surface streamlines run tangent to the edge of a thin separation and reattachmen
 | Quantity | As printed | Value | Provenance |
 |---|---|---|---|
 | Incidence | 30° | $30^\circ$ | printed |
-| Reynolds number | — | $6000$ (diameter) if unchanged from figure 22; the legend does not say | derived |
+| Reynolds number | — | — | missing |
 
 # Visualization
 
@@ -34,7 +34,7 @@ Dye or coloured-fluid filaments: streaklines. They coincide with streamlines onl
 
 # Gaps
 
-* The Reynolds number is not printed for this picture.
+* The Reynolds number is not printed for this picture. Stated assumption: 6000 (diameter), the value of figure 22, if the speed was unchanged.
 
 # Citations
 

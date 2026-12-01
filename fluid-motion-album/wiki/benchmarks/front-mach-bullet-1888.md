@@ -11,7 +11,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 The unnumbered frontispiece (page 2) of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *Front matter*, page 2. Reproducibility grade **D** (qualitative only).
 
-Ernst Mach's schlieren picture of a bullet; the plate is enlarged some thirty times from a negative under 5 mm. The vertical white lines are fixed wires.
+Ernst Mach's schlieren picture of a bullet; the print is some thirty times the size of its negative (under 5 mm). Fixed wires appear as the vertical white lines.
 
 # Setup
 

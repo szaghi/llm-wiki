@@ -3,13 +3,13 @@ type: Benchmark
 title: "Turbulent water jet"
 description: "Laser-induced fluorescence in the symmetry plane of a round jet at Reynolds number about 2300."
 status: established
-tags: [family-06-turbulence, grade-a, lif, jet, turbulence]
+tags: [family-06-turbulence, grade-b, lif, jet, turbulence]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Turbulent water jet
 
-Figure 166 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 97. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 166 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 97. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 Concentration of jet fluid in the mid-plane, fine enough to resolve the Kolmogorov scale downstream.
 

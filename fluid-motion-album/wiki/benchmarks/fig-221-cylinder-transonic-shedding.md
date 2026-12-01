@@ -23,8 +23,12 @@ Left, purely subsonic; right, intermittently supercritical flow.
 |---|---|---|---|
 | Spark rate | 30,000 per second | $33.3\ \mu$s between frames | printed and derived |
 | Mach and Reynolds numbers, left | 0.45, 110,000 | $\mathrm{Ma}=0.45$, $\mathrm{Re}=1.1\times10^5$ | printed |
-| Mach and Reynolds numbers, right | 0.64, 1.35 million | $\mathrm{Ma}=0.64$, $\mathrm{Re}=1.35\times10^6$ | printed |
-| Same-cylinder scaling | — | at equal pressure and temperature $0.64/0.45$ times $1.1\times10^5$ is $1.6\times10^5$, eight times less than printed | derived |
+| Mach number, right | 0.64 | $\mathrm{Ma}=0.64$ | printed |
+| Reynolds number, right | 1.35 million | $1.35\times10^6$, see the checks | printed, doubtful |
+| Check, same cylinder and stagnation state | — | $1.1\times10^5\times1.30=1.43\times10^5$ at $0.64$ (1 atm and 290 K stagnation, isentropic, Sutherland viscosity) | derived |
+| Diameter implied by the left sequence | — | $\approx11.6$ mm under the same assumptions | derived |
+| Check, shedding | — | four frames (read off the photograph), so three intervals for a third of a period: $f\approx3.3$ kHz, Strouhal number $fd/U=0.26$ (left) and $0.18$ (right) with that diameter | derived |
+| Stagnation pressure needed for the printed value | — | $\approx9.4$ atm with that diameter | derived |
 
 # Visualization
 
@@ -36,7 +40,7 @@ Shadowgraph: compare $\nabla^2\rho$ integrated along the line of sight.
 
 # Gaps
 
-* The two Reynolds numbers do not scale with the same cylinder and pressure: another cylinder, a pressurized tunnel, or a slip (135,000 would fit). Not decided here.
+* **The printed 1.35 million is probably a slip for 135,000**, which is 6 per cent from the scaled value and fits the shedding frequency. Use 135,000 as a stated choice until the cited paper is checked; a pressurized tunnel would also explain the printed value. The diameter is not printed.
 
 # Citations
 

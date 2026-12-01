@@ -11,7 +11,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 Figure 260 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 160. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
-The axisymmetric counterpart of figure 227: the nose compresses smoothly and the bow wave forms farther out. The weak shock comes from a tip bent in the firing.
+Axisymmetric relative of figure 227: the nose compresses smoothly and the bow wave forms farther out. The weak shock comes from a tip bent in the firing.
 
 # Setup
 

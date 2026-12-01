@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Kármán street at $\mathrm{Re}=300$
 
-The unnumbered figure on page 4 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *Front matter*, page 4. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+The unnumbered figure on page 4 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *Front matter*, page 4. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 The street is periodic but seems to disintegrate at the downstream edge, close to the observed upper limit of its stability.
 

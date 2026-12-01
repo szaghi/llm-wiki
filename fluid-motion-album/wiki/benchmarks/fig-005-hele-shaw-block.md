@@ -1,7 +1,7 @@
 ---
 type: Benchmark
 title: "Hele-Shaw flow over a block on a wall"
-description: "Unseparated potential flow over a rectangular block on a plate, in a Hele-Shaw cell."
+description: "Unseparated potential flow over a wall-mounted block, in a Hele-Shaw cell."
 status: established
 tags: [family-01-creeping-flow, grade-b, dye, hele-shaw, potential-flow, block]
 timestamp: 2026-12-01T00:00:00Z

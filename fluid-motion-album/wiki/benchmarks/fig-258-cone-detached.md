@@ -9,9 +9,9 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Detached bow wave on a 60 degree cone
 
-Figure 258 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 159. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 258 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 159. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
-No attached wave above a semi-vertex angle of 40 degrees at this Mach number. Two crinkled curves are the bow wave on the tunnel-window layers.
+At this Mach number the wave detaches beyond 40 degrees of semi-vertex angle. Two crinkled curves are the bow wave on the tunnel-window layers.
 
 # Setup
 

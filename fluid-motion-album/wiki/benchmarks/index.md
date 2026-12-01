@@ -1,7 +1,7 @@
 # Benchmarks
 
-One page per case of the book, sectioned by its eleven families. Grades: A fully
-specified, B closable, C needs the cited work, D qualitative only.
+One page per case of the book, sectioned by its eleven families. Grades: A specified
+by the legend, B closable, C needs the cited work, D qualitative only.
 
 ## Front matter
 
@@ -15,7 +15,7 @@ specified, B closable, C needs the cited work, D qualitative only.
 * [Hele-Shaw flow around a Rankine half-body](/benchmarks/fig-002-hele-shaw-rankine-half-body.md) — Source in a uniform stream in a Hele-Shaw cell with a 0.5 mm gap: inner and outer streamlines of the half-body.
 * [Hele-Shaw flow around an inclined plate](/benchmarks/fig-003-hele-shaw-inclined-plate.md) — Potential flow without circulation around an inclined plate, in a Hele-Shaw cell with a 1 mm gap.
 * [Hele-Shaw flow around a NACA 64A015 at 13 degrees](/benchmarks/fig-004-hele-shaw-airfoil.md) — Potential flow without the Kutta condition around a NACA 64A015 airfoil at 13 degrees, in oil with a 1 mm gap.
-* [Hele-Shaw flow over a block on a wall](/benchmarks/fig-005-hele-shaw-block.md) — Unseparated potential flow over a rectangular block on a plate, in a Hele-Shaw cell.
+* [Hele-Shaw flow over a block on a wall](/benchmarks/fig-005-hele-shaw-block.md) — Unseparated potential flow over a wall-mounted block, in a Hele-Shaw cell.
 * [Circular cylinder at $\mathrm{Re}=0.16$](/benchmarks/fig-006-cylinder-re-0p16.md) — Nearly reversible viscous flow past a circular cylinder at Reynolds number 0.16.
 * [Plate normal to the stream at $\mathrm{Re}=0.334$](/benchmarks/fig-007-plate-normal-re-0p334.md) — Flow of glycerine normal to a plate at Reynolds number 0.334, almost symmetric, perhaps just separated.
 * [Sphere falling along a tube at $\mathrm{Re}=0.10$](/benchmarks/fig-008-sphere-in-tube-re-0p1.md) — Sphere centred in a tube two diameters wide at Reynolds number 0.10, seen from the sphere and from the laboratory.
@@ -31,7 +31,7 @@ specified, B closable, C needs the cited work, D qualitative only.
 
 ## 2. Laminar flow
 
-* [Laminar wake of a slender body of revolution](/benchmarks/fig-021-slender-body-wake.md) — Laminar wake core of a sharp-tailed slender body at Reynolds number 3600 in a water tunnel.
+* [Laminar wake behind a slender body](/benchmarks/fig-021-slender-body-wake.md) — Laminar wake core of a sharp-tailed slender body at Reynolds number 3600 in a water tunnel.
 * [Axisymmetric flow past a Rankine ogive](/benchmarks/fig-022-rankine-ogive.md) — Body of a point source in a uniform stream at Reynolds number 6000 and zero incidence: attached laminar flow.
 * [NACA 64A015 airfoil at zero incidence](/benchmarks/fig-023-naca-64a015-zero-incidence.md) — NACA 64A015 at zero incidence and chord Reynolds number 7000 in a water tunnel: laminar, apparently attached.
 * [Circular cylinder at $\mathrm{Re}=1.54$](/benchmarks/fig-024-cylinder-re-1p54.md) — Cylinder at Reynolds number 1.54: no fore-and-aft symmetry, not yet separated.
@@ -147,7 +147,7 @@ specified, B closable, C needs the cited work, D qualitative only.
 * [Tripped turbulent layer on a tunnel floor](/benchmarks/fig-158-turbulent-layer-tripped.md) — Oil-fog picture 5.8 m downstream of a trip, momentum Reynolds number about 4000.
 * [Sublayer of a turbulent boundary layer](/benchmarks/fig-159-viscous-sublayer.md) — Streaks in the sublayer with a simultaneous side view, and smoke pockets in a close-up.
 * [Layers of a turbulent boundary layer](/benchmarks/fig-161-boundary-layer-hydrogen-bubbles.md) — Hydrogen-bubble wire at y+ = 2.7, 38, 101 and 407 over a flat plate: streaks to large scales.
-* [Falco's typical eddy](/benchmarks/fig-162-typical-eddy.md) — Oil-fog section of the lower two thirds of a turbulent layer with a vortex-ring-like eddy.
+* [Falco's typical eddy](/benchmarks/fig-162-typical-eddy.md) — Oil-fog section through the inner two thirds of a turbulent layer, with a vortex-ring-like eddy.
 * [Oblique sections of a turbulent layer](/benchmarks/fig-163-oblique-sections.md) — Head-on views in sheets inclined 45 degrees at momentum Reynolds numbers 600 and 9400.
 * [Turbulent layers in strong pressure gradients](/benchmarks/fig-164-pressure-gradient-layers.md) — Favourable gradient: stretching and relaminarization; adverse: thickening and separation.
 * [Turbulent layer meeting a cylinder](/benchmarks/fig-165-turbulent-layer-cylinder.md) — Cylinder on a wall in a turbulent layer: distorted outer eddies and an intermittent reversed jet.
@@ -183,7 +183,7 @@ specified, B closable, C needs the cited work, D qualitative only.
 * [Capillary and capillary-gravity waves](/benchmarks/fig-196-capillary-waves.md) — Wind waves in a channel at 12 and 16 knots: capillary waves, and a train ahead of a gravity wave.
 * [Atomization of a conical sheet](/benchmarks/fig-198-conical-sheet-atomization.md) — Conical sheet of glycerine: waves grow until it breaks into drops.
 * [Bores on the River Severn](/benchmarks/fig-199-tidal-bores.md) — Turbulent bore over about 20 cm of water and undular bore in a river about 2 m deep.
-* [Wave pattern of a ship](/benchmarks/fig-201-ship-wave-pattern.md) — Kelvin wedge of 19½ degrees behind a ship, effective origin one ship length ahead of the bow.
+* [Wave pattern of a ship](/benchmarks/fig-201-ship-wave-pattern.md) — Kelvin wedge of 19½ degrees behind a ship, effective origin a ship length upstream of the bow.
 
 ## 8. Natural convection
 
@@ -259,11 +259,11 @@ specified, B closable, C needs the cited work, D qualitative only.
 * [Sphere at Mach 4.01](/benchmarks/fig-269-sphere-mach-4p01.md) — Half-inch sphere at Mach 4.01 in air: separation behind the equator, N-wave.
 * [Nylon sphere at Mach 7.6](/benchmarks/fig-270-sphere-mach-7p6.md) — Sphere at Mach 7.6 in air: bow wave close to the front, Mach waves from the surface.
 * [Sphere over a perforated plate](/benchmarks/fig-271-sphere-perforated-plate.md) — 9/16 inch sphere at Mach 3 over a plate with 1/16 inch holes 1/4 inch apart: acoustic waves below, vortex rings.
-* [Wedge of dead air](/benchmarks/fig-272-wedge-of-dead-air.md) — Mach 1.96 flow separating from a thin plate and reattaching at the corners of a thicker one.
+* [Wedge of dead air](/benchmarks/fig-272-wedge-of-dead-air.md) — Mach 1.96 flow leaves a thin plate and reattaches at the corners of a thicker one.
 * [Power-law bodies at Mach 8.8](/benchmarks/fig-273-power-law-bodies.md) — Bodies of revolution of exponents 3/4, 1/2, 1/3 and 1/10 at Mach 8.8 in air: bow waves.
 * [Slender cone in helium at Mach 41](/benchmarks/fig-274-slender-cone-mach-41.md) — Cone of 3 degrees in helium at Mach 41 and Reynolds number 560,000: strong interaction.
 * [Periodic waves from a helium jet](/benchmarks/fig-275-helium-jet-waves.md) — Helium jet from a 0.26 cm nozzle: weak shocks at 85 kHz, 60 degrees from the axis, out of phase.
 * [Supersonic jet, long and short exposure](/benchmarks/fig-276-jet-mach-1p4.md) — Dry air from a 1 cm converging conical nozzle at pressure ratio 3.13, Mach 1.4: mean flow and instant.
 * [Jets from a sharp-edged orifice](/benchmarks/fig-277-orifice-jets.md) — Air through a 5 cm hole at pressure ratios 0.24 and 0.0072: near-parallel turbulent jet and hypersonic jet.
 * [Starting process in a nozzle](/benchmarks/fig-278-nozzle-starting.md) — Shock of Mach 3 passing a plane nozzle: contact surfaces, secondary shock, separated layers.
-* [Laval nozzle with wall disturbances](/benchmarks/fig-279-laval-nozzle-disturbances.md) — Plane Laval nozzle with a disturbing cylinder in the throat and 0.3 mm wall grooves: Mach lines.
+* [Laval nozzle with wall disturbances](/benchmarks/fig-279-laval-nozzle-disturbances.md) — Laval nozzle (plane) with a cylinder in the throat and 0.3 mm wall grooves: Mach lines.

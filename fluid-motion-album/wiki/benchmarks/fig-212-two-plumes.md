@@ -3,13 +3,13 @@ type: Benchmark
 title: "Interaction of two plumes"
 description: "Plumes of two parallel heated wires (18 cm long, 7.2 cm apart) that merge."
 status: established
-tags: [family-08-natural-convection, grade-b, interferogram, plume]
+tags: [family-08-natural-convection, grade-c, interferogram, plume]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Interaction of two plumes
 
-Figure 212 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 123. Reproducibility grade **B** (closable by a measurement or a stated choice).
+Figure 212 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 123. Reproducibility grade **C** (needs the cited work).
 
 Plumes like that of figure 203 drift together by entraining the air between them.
 

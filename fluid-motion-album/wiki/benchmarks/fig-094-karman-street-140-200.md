@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Vortex street at $\mathrm{Re}=140$ and $200$
 
-Figures 94–95 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*, page 56. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 94–95 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*, page 56. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Two streets in two fluids and two countries that look alike. The sheet first widens for some diameters.
 

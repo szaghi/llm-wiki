@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Spheres in tandem
 
-Figures 18–20 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 17. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 18–20 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 17. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Three-dimensional counterpart of figure 15. At one diameter the spheres show no separation; at 0.7 they do, with a ring on each; touching spheres carry a single pair of merged rings.
 
@@ -26,7 +26,7 @@ Three-dimensional counterpart of figure 15. At one diameter the spheres show no 
 | Spacing, fig. 20 | tangent | $0$ | printed |
 | Diameter | 1.6 cm | $1.6\times10^{-2}$ m | printed |
 | Reynolds number | 0.013 | $\mathrm{Re}=0.013$ (figs. 19 and 20), about the same as the circles in fig. 18 | printed |
-| Onset for an isolated sphere | 20 | $\mathrm{Re}\approx20$ | printed |
+| Onset for an isolated sphere | only above 20 | $\mathrm{Re}>20$ (lower bound) | printed |
 
 # Visualization
 
@@ -39,7 +39,7 @@ Suspended particles lit by a sheet of light over an exposure: short pathlines in
 # Gaps
 
 * Theory gives an infinite sequence of rings towards the contact point: only the first is resolvable.
-* Figure 27 quotes about 24 for the onset of separation behind an isolated sphere, against 20 here and in figure 25: the legends do not agree.
+* For an isolated sphere the legends are consistent: "only above" 20 here and in figure 25 is a lower bound, figure 27 gives about 24, and figures 27 and 50 bracket the onset between 17.9 (attached) and 26.8 (clearly separated).
 
 # Citations
 

@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Cylinder through a supersonic turbulent layer
 
-The unnumbered figure on page 7 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *Front matter*, page 7. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+The unnumbered figure on page 7 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *Front matter*, page 7. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Bow shock bent by the layer, primary separation and reversed flow, horseshoe vortices around the front, and two tornado-like vortices that leave the surface in the near wake.
 

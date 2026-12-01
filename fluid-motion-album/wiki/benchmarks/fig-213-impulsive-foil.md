@@ -3,13 +3,13 @@ type: Benchmark
 title: "Impulsively heated vertical foil"
 description: "Foil 0.013 mm thick heated suddenly in air at 17 atmospheres, frames from 1/2 to 7 s."
 status: established
-tags: [family-08-natural-convection, grade-b, interferogram, vertical-plate, natural-convection]
+tags: [family-08-natural-convection, grade-c, interferogram, vertical-plate, natural-convection]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Impulsively heated vertical foil
 
-Figure 213 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 124. Reproducibility grade **B** (closable by a measurement or a stated choice).
+Figure 213 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 124. Reproducibility grade **C** (needs the cited work).
 
 The effect of the leading edge climbs until the steady layer of figure 205 is reached.
 

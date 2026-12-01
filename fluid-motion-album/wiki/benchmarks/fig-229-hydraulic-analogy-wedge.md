@@ -16,7 +16,7 @@ A thin sheet of water flowing faster than its long gravity waves is turned by a 
 # Setup
 
 * Uniform water sheet over a horizontal plane.
-* Sharp wedge of $10^\circ$ with its lower edge parallel to the stream, as in figure 228.
+* Sharp wedge of $10^\circ$ lower face along the stream, as in figure 228.
 
 # Conditions
 

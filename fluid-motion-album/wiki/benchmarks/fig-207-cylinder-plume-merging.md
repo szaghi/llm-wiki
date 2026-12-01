@@ -11,7 +11,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 Figure 207 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 121. Reproducibility grade **C** (needs the cited work).
 
-Two laminar layers meet to form a plume; the flow seems not to separate.
+Two laminar layers join into a plume; no separation is seen.
 
 # Setup
 

@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Laminar separation on a 6:1 ellipse
 
-Figure 32 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 24. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 32 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 24. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 White smoke from drops of titanium tetrachloride on the surface marks the laminar layer leaving the rear of a thin ellipse.
 

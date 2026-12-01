@@ -3,13 +3,13 @@ type: Benchmark
 title: "Material lines and surfaces in grid turbulence"
 description: "Hydrogen-bubble lines behind a grid at rod Reynolds number 1360, and a wrinkled sheet."
 status: established
-tags: [family-06-turbulence, grade-b, hydrogen-bubbles, grid, turbulence]
+tags: [family-06-turbulence, grade-c, hydrogen-bubbles, grid, turbulence]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Material lines and surfaces in grid turbulence
 
-Figures 154–155 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 90. Reproducibility grade **B** (closable by a measurement or a stated choice).
+Figures 154–155 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 90. Reproducibility grade **C** (needs the cited work).
 
 Pulsed bubble lines are stretched and wrinkled as they travel; a continuous sheet crinkles, bright where seen edge on.
 

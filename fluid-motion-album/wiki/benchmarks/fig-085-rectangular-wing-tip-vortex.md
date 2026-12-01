@@ -3,13 +3,13 @@ type: Benchmark
 title: "Tip vortex of a rectangular wing"
 description: "NACA 0012 wing, aspect ratio 4, at 12.5 degrees and Reynolds number 10,000: tip vortex and laminar wake."
 status: established
-tags: [family-04-vortices, grade-a, dye, wing, trailing-vortex]
+tags: [family-04-vortices, grade-b, dye, wing, trailing-vortex]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Tip vortex of a rectangular wing
 
-Figure 85 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*, page 51. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 85 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*, page 51. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 The tip vortex comes off upstream of the trailing edge; the wake stays laminar.
 

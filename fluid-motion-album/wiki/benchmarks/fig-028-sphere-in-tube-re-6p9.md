@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Sphere in a tube at $\mathrm{Re}=6.9$, absolute motion
 
-Figure 28 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar flow*, page 21. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 28 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar flow*, page 21. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Compared with figure 9, the disturbance now reaches farther behind the sphere than ahead.
 

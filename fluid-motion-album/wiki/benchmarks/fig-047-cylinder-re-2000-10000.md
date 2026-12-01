@@ -3,13 +3,13 @@ type: Benchmark
 title: "Circular cylinder at $\\mathrm{Re}=2000$ and $10{,}000$"
 description: "Cylinder at Reynolds numbers 2000 and 10,000: laminar separation ahead of the maximum thickness, turbulent wake."
 status: established
-tags: [family-03-separation, grade-a, bubbles, smoke, cylinder, turbulent-wake]
+tags: [family-03-separation, grade-b, bubbles, smoke, cylinder, turbulent-wake]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Circular cylinder at $\mathrm{Re}=2000$ and $10{,}000$
 
-Figures 47–48 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 31. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 47–48 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 31. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 A laminar layer over the front, separation as far upstream as it ever gets, and a turbulent wake. At five times the speed the pattern is hardly changed, so the drag coefficient is nearly constant over this range.
 

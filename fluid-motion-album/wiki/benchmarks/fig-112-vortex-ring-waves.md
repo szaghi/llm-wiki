@@ -3,13 +3,13 @@ type: Benchmark
 title: "Instability of a laminar vortex ring"
 description: "Rings in water at Reynolds numbers about 1500 (seven waves) and about 2000 (eight waves)."
 status: established
-tags: [family-05-instability, grade-a, dye, vortex-ring, instability]
+tags: [family-05-instability, grade-c, dye, vortex-ring, instability]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Instability of a laminar vortex ring
 
-Figures 112, 114 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 66–67. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 112, 114 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 66–67. Reproducibility grade **C** (needs the cited work).
 
 A ring pushed from a 5 cm orifice grows sinusoidal waves, seven around it at the lower Reynolds number, eight at the higher, until it breaks down.
 

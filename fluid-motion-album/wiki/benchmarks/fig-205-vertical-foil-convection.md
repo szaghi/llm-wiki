@@ -3,13 +3,13 @@ type: Benchmark
 title: "Free convection from a vertical foil"
 description: "Electrically heated foil in nitrogen at 17 atmospheres: uniform flux, growth with the one-fifth power."
 status: established
-tags: [family-08-natural-convection, grade-a, interferogram, vertical-plate, natural-convection]
+tags: [family-08-natural-convection, grade-c, interferogram, vertical-plate, natural-convection]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Free convection from a vertical foil
 
-Figure 205 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 120. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 205 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 120. Reproducibility grade **C** (needs the cited work).
 
 Uniform flux makes the layer grow as the 1/5 power of height. The picture is stretched six times across by the optics.
 

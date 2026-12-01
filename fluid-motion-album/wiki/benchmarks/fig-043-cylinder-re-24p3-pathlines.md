@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Circular cylinder at $\mathrm{Re}=24.3$, pathlines
 
-Figure 43 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 29. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 43 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 29. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Pathlines of magnesium cuttings, measured to give the velocity field to two per cent.
 

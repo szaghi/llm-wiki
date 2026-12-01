@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Starting plumes, Prandtl 21 and 7
 
-Figures 217–218 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 126–127. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 217–218 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 126–127. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 In concentrated solution the cap rises at constant speed, similar to itself, with a spiral vortex ring; in weak saline the ring spiral is absent.
 

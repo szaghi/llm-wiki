@@ -3,13 +3,13 @@ type: Benchmark
 title: "Vortex street at $\\mathrm{Re}=105$ and $100$, and in absolute motion"
 description: "Streaklines at Reynolds number 105, smoke at several heights at 100, and the street seen moving with the vortices."
 status: established
-tags: [family-04-vortices, grade-a, precipitation, smoke, particles, cylinder, vortex-shedding]
+tags: [family-04-vortices, grade-b, precipitation, smoke, particles, cylinder, vortex-shedding]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Vortex street at $\mathrm{Re}=105$ and $100$, and in absolute motion
 
-Figures 96–98 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*, page 57. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 96–98 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*, page 57. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 The widened wake settles into two staggered rows. Smoke at different heights shows both shear layers, one, or the outer flow. In the frame of the vortices the pattern resembles von Kármán's.
 

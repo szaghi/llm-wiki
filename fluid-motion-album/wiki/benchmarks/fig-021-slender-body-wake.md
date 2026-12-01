@@ -1,13 +1,13 @@
 ---
 type: Benchmark
-title: "Laminar wake of a slender body of revolution"
+title: "Laminar wake behind a slender body"
 description: "Laminar wake core of a sharp-tailed slender body at Reynolds number 3600 in a water tunnel."
 status: established
 tags: [family-02-laminar-flow, grade-d, dye, wake, body-of-revolution]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
-# Laminar wake of a slender body of revolution
+# Laminar wake behind a slender body
 
 Figure 21 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar flow*, page 18. Reproducibility grade **D** (qualitative only).
 

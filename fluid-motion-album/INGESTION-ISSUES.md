@@ -9,58 +9,71 @@ the normative record.
   output was opened. 112 numbers passed the acceptance rule (both models and
   PP-OCR agree on the value) and none was wrong. Three crops were flagged:
   143-00 (a power of ten), 151-00 and 151-01 (hand-lettered Mach numbers).
-* **Figure 227:** the printed turning of 22.5 degrees at Mach 1.96 exceeds
-  the attached-shock limit of 22.27 degrees ($\gamma=1.4$). Recorded as a gap,
-  not corrected.
+* **Figure 227 (reviewed 2026-12-01: withdrawn).** The earlier claim that the printed
+  turning exceeds the attached-shock limit holds for a single shock from the
+  undisturbed stream, which is not this flow. The page now gives the isentropic
+  wall layer and the pressure-matched outer shock.
 * **Figure 231** is $0.8^\circ$ below detachment, so it is sensitive to the
   Mach number.
-* **Low-resolution readings** of two wedge angles (figures 238 and 241) are
-  marked `measured` with their uncertainty. Confirm them before a simulation.
-* **Human decisions.** Grade limits: 231, 234 and 228 are graded A for
-  inviscid flow, although no length or Reynolds number is printed. 248 is D:
-  its profile is not stated.
-* **Drawings.** Two sets were rejected in review and removed: the pages carry
-  data only.
+* **Wedge angles of figures 238 and 241 (reviewed 2026-12-01: resolved).** Line fits at
+  full resolution give 29.3 (± 0.5) and 54.4 (± 0.7) degrees; the pilot readings
+  (28 ± 1.5, 55 ± 2) were inside their uncertainties. Check them in the cited works.
+* **Grades (reviewed 2026-12-01).** 228, 231 and 234 keep A, read as inviscid; 248 keeps
+  D. All 91 pages graded A were re-read: 34 lowered to B and 5 to C, because an
+  input that a printed feature depends on was left open. The other 138 pages were
+  re-read too: 15 moved (9 B to C, 2 C to D, 2 C to B, 2 D to C).
+* **Drawings (reviewed 2026-12-01: closed).** Two sets were rejected and removed. The law
+  now says that the pages carry none at present; `tools/site_sync.py` keeps its
+  support for the bundle's own figures.
 
 ## Chapter 1, Creeping flow
 
-* **Figures 8–9** name two fluids (glycerine, oil) for what reads as one
-  experiment.
+* **Figures 8–9 (reviewed 2026-12-01: closed).** Two fluids are named (glycerine, oil),
+  perhaps for two runs; the case depends only on the Reynolds number and the
+  diameter ratio.
 * **Figures 11, 12, 14, 17:** the oncoming profile or the reference length is
   not stated; grade B or a marked reading.
 
 ## Chapter 2, Laminar flow
 
-* **Figure 30:** the printed definition of the Reynolds number (distance from
-  the leading edge) disagrees with the printed speed and displacement thickness
-  unless the fluid is twelve times as viscous as water. With the displacement
-  thickness as length they agree (450 against 500). Recorded, not corrected.
-* **Figure 31:** whether the frequency is in radians or cycles is not stated.
+* **Figure 30 (reviewed 2026-12-01: resolved).** "Based on distance from the leading
+  edge" contradicts the printed speed and displacement thickness in water; with
+  the displacement thickness as length they agree. The definition is tagged
+  `printed, doubtful`; the page gives the consistent set and tells to use it.
+* **Figure 31 (reviewed 2026-12-01: open).** Radians or cycles: two candidates on the page;
+  a computation of the inner streaming region decides.
 * **Figure 28** spells its source "Courtanceau".
 
 ## Chapter 3, Separation
 
-* **Figures 34 and 74** print no Reynolds number; the value of the earlier
-  picture of the same body is a reading, marked as such.
+* **Figures 34 and 74 (reviewed 2026-12-01: corrected).** No Reynolds number is printed; the
+  value carried over from the earlier picture is now a stated assumption in the
+  gaps, not a `derived` row.
 * **Figures 40–42, 43, 44** quote both an experimental (4 or 5) and a
   computed (5 to 7) onset of separation for the cylinder: both kept.
-* **Figures 18, 25 and 27** (chapters 1 and 2) disagree on the onset for a
-  sphere (20 and 24).
+* **Figures 18, 25 and 27 (reviewed 2026-12-01: closed).** Consistent: 20 is a lower
+  bound, 24 the estimate, and figures 27 and 50 bracket the onset between 17.9 and
+  26.8. The earlier note that the legends disagree was wrong.
 
 ## Chapter 4, Vortices
 
-* **Figures 92–93:** the boundary-layer thickness of figure 92 is $d/6$ by its
-  own legend and $d/3$ by the legend of figure 93. Recorded as a gap.
+* **Figures 92–93 (reviewed 2026-12-01: resolved by a stated choice).** The photograph of
+  figure 92 gives a height of half a diameter (measured), as printed; its layer is
+  $d/6$ by its own legend and $d/3$ by that of figure 93. Preferred: $d/6$. Grade
+  lowered from A to B.
 * **Figures 87, 89 and 94:** printed values cross-check (Reynolds number from
   speed, length and water; normal Mach number).
 * **Figure 88/89** do not name the visualization technique.
 
 ## Chapter 5, Instability
 
-* **Figure 136:** 30 revolutions per second is impossible for an open pan
-  4 cm deep (17 m rise of the free surface); the 19.5 cm "diameter" equals the
-  19.5 cm outer radius of figure 137. Recorded as printed, marked as slips.
-* **Figure 137:** the unit of 0.50 per second is ambiguous.
+* **Figure 136 (reviewed 2026-12-01: resolved as open).** The rotation of 30
+  revolutions per second is impossible for an open pan 4 cm deep (17 m rise of
+  the free surface), and the 19.5 cm "diameter" equals the outer radius of figure
+  137. Tagged `printed, impossible` and `printed, doubtful`, with two derived
+  candidates (0.30 rev/s, 30 rev/min); only the cited monograph can decide.
+* **Figure 137 (reviewed 2026-12-01: open).** Unit of 0.50 per second: both candidates on
+  the page, none chosen.
 * **Figure 103** cites no work; the credit is to the photographers.
 * **Figures 112, 113, 115, 129:** the Reynolds number is not defined.
 
@@ -74,23 +87,28 @@ the normative record.
 
 ## Chapter 7, Free-surface flow
 
-* **Figure 193:** 60 m is given as 28 wavelengths; with the printed wavelength
-  (2.3 m) it is 26.
+* **Figure 193 (reviewed 2026-12-01: not an issue).** "Some 60 m" and 28 wavelengths of
+  2.3 m (64 m) agree within the rounding of the legend. The steepness is missing
+  and sets the growth, so the grade is lowered from A to C.
 * **Figures 194–195** give opposite directions of travel.
 * **Figure 201:** the printed 19½ degrees agrees with $\arcsin(1/3)$.
 
 ## Chapter 8, Natural convection
 
-* **Figure 206:** the printed Grashof number (30,000) fits the radius
-  (33,000), not the diameter (270,000): the length is not stated.
+* **Figure 206 (reviewed 2026-12-01: resolved).** The length of the Grashof number is
+  not stated; only the radius fits (30,000–38,000 against 240,000–300,000 for the
+  diameter). Tagged `printed, reading`; the page sets the case up from the
+  diameter and the temperature difference.
 * **Figure 204:** "uniformly heated" leaves open isothermal or uniform flux.
 * **Figure 213** labels read on the scan.
 
 ## Chapter 9, Subsonic flow
 
-* **Figure 221:** the Reynolds numbers of the two Mach numbers do not scale
-  with one cylinder and one pressure (1.35 million against an expected 0.16
-  million). Printed values kept; a slip for 135,000 is possible.
+* **Figure 221 (reviewed 2026-12-01: resolved by a stated choice).** 1.35 million does
+  not fit the same cylinder and state (143,000 expected) nor the shedding
+  frequency; 135,000 does. Tagged `printed, doubtful`; 135,000 is the stated choice
+  until the cited paper is checked. (The earlier 0.16 million of this digest
+  ignored the change of state with Mach number.)
 * **Figures 223–224:** Mach numbers 0.946 and 0.990 read from the full-page OCR
   and checked on the scan.
 
@@ -109,18 +127,20 @@ the normative record.
 
 ## Closing, whole book
 
-* **Grades:** A 93, B 63, C 52, D 21 over 229 pages, the three of the front
+* **Grades:** A 52, B 91, C 65, D 21 over 229 pages, the three of the front
   matter included. The C list is the acquisition list of the cited works.
 * **Checks of the printed values that failed,** recorded and not corrected:
   figures 30 (length of the Reynolds number), 92–93 (layer thickness), 136
-  (rotation), 206 (length of the Grashof number), 221 (Reynolds numbers), 227
-  (turning angle), 193 (wavelength count).
-* **Wording gate:** runs of seven words shared with the legends, at most two
-  per case, tolerated for technical phrases; six words and zero was the first
-  plan. The residual runs are listed in the night log.
-* **Not read on the scan:** legend numbers on which the two models and PP-OCR
-  agree (the pilot found none wrong in 112). Hand-check any case before
+  (rotation), 206 (length of the Grashof number), 221 (Reynolds numbers).
+* **Wording (reviewed 2026-12-01: resolved).** Measured over the whole book: no run of ten
+  or more words is shared with a legend. Runs of seven words were reworded; the
+  ones left are printed values. The earlier sentence that they were listed in the
+  night log was false: they were not.
+* **Not read on the scan (reviewed 2026-12-01: pending).** Chapter 10 was read blind (112
+  numbers, none wrong: below 2.7 per cent error by the rule of three). Outside it,
+  406 legend crops were read only where flagged or disputed. The owner asked for a
+  full reading of the rest, in a fresh session; the sheets and instructions are in
+  the local OCR folder (`fullread/`). Until then, hand-check any case before
   building on it.
-* **Grade A means inviscid or low-Reynolds specification.** It does not claim
-  that the free-stream disturbances, wall temperature or inlet profiles of a
-  transitional flow are known.
+* **Grade A** now means that every input the printed features depend on is printed
+  or only sets the scale (bundle law).

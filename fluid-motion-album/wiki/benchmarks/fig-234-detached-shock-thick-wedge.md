@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Detached bow shock on a thick wedge at $\mathrm{Ma}=2.5$
 
-Figure 234 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock waves*, page 141. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 234 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock waves*, page 141. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 The wedge is too blunt for an attached shock at this Mach number. The detached shock leaves a subsonic region on the face that ends at the shoulder, where an expansion makes the flow supersonic again.
 

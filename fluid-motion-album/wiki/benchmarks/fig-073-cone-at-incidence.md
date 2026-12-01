@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Cone at angle of attack in water
 
-Figure 73 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 41. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 73 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 41. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Colored fluid on the surface follows a thin separation layer over the lee side; the flow looks conical.
 

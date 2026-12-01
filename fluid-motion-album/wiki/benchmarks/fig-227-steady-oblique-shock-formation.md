@@ -24,12 +24,14 @@ A concave cylindrical surface in a supersonic stream sends out compression waves
 |---|---|---|---|
 | Mach number | 1.96 | $\mathrm{Ma}_1=1.96$ | printed |
 | Total turning | 22.5 degrees | $\theta=22.5^\circ$ | printed |
-| Largest turning by one attached oblique shock | — | $\theta_{\max}=22.27^\circ$ at $\mathrm{Ma}_1=1.96$, $\gamma=1.4$ (closed form of the $\theta$–$\beta$–$\mathrm{Ma}$ relation) | derived |
+| Wall layer: isentropic compression through the turning | — | Prandtl–Meyer angle $25.27^\circ$ at $1.96$, so $\mathrm{Ma}=1.17$ after $22.5^\circ$, pressure ratio $3.16$ ($\gamma=1.4$) | derived |
+| Outer shock at the same pressure ratio (weak branch) | — | $\beta=59.5^\circ$, $\theta=21.6^\circ$, $\mathrm{Ma}_2=1.05$ (reflected wave neglected) | derived |
+| Largest turning by one attached shock | — | $22.3^\circ$ at $1.96$: the outer shock is close to detachment | derived |
 | Radius, plate length, Reynolds number | — | — | missing |
 
 # Visualization
 
-Schlieren with the knife edge parallel to the free stream: compare with the transverse density gradient $\partial\rho/\partial y$.
+Schlieren, knife edge along the stream: compare with the transverse density gradient $\partial\rho/\partial y$.
 
 # Features to reproduce
 
@@ -39,7 +41,7 @@ Schlieren with the knife edge parallel to the free stream: compare with the tran
 
 # Gaps
 
-* **The printed turning exceeds the attached-shock limit.** A single oblique shock from the undisturbed stream cannot turn it by $22.5^\circ$ ($22.27^\circ$ at most, inviscid, $\gamma=1.4$); the 0.2 degree margin is within plausible rounding of Mach number and angle, so treat the outer shock as close to detachment.
+* The turning of $22.5^\circ$ is that of the surface. The wall layer can be turned through it isentropically; the outer shock, matched in pressure, turns about one degree less, and a weak reflected wave and a slip line from the focus take up the difference. Test of a computation: outer turning near $21.6^\circ$, slip line leaving the focus.
 * The radius over plate length can be measured from the photograph.
 
 # Citations

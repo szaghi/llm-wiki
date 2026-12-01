@@ -3,13 +3,13 @@ type: Benchmark
 title: "Convection in a rotating annulus, five waves"
 description: "Heated annulus at 0.50 per second: five-wave system with a 16-revolution fluctuation."
 status: established
-tags: [family-05-instability, grade-b, particles, rotating-convection]
+tags: [family-05-instability, grade-c, particles, rotating-convection]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Convection in a rotating annulus, five waves
 
-Figure 137 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 81. Reproducibility grade **B** (closable by a measurement or a stated choice).
+Figure 137 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 81. Reproducibility grade **C** (needs the cited work).
 
 A five-wave pattern, drifting slowly counterclockwise, pulsates by itself; two instants of the cycle.
 
@@ -23,7 +23,9 @@ A five-wave pattern, drifting slowly counterclockwise, pulsates by itself; two i
 |---|---|---|---|
 | Radii | 19.5 and 7.8 cm | $0.195$ m, $0.078$ m | printed |
 | Depth | 7 cm | $0.07$ m | printed |
-| Rotation | 0.50 sec⁻¹ | $0.50$ s⁻¹, rad or rev not stated | printed, reading |
+| Rotation | 0.50 sec⁻¹ | $0.50$ s⁻¹, unit not stated | printed |
+| Candidate: radians | — | $0.50$ rad/s | derived |
+| Candidate: revolutions | — | $3.14$ rad/s | derived |
 | Heating | 80 W, 15 W | $80$ W rim, $15$ W base ring, nominal | printed |
 | Period | 16 rev. | $16$ revolutions | printed |
 | Waves | five | $5$ | printed |

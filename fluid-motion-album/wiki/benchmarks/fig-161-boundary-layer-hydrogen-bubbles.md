@@ -3,13 +3,13 @@ type: Benchmark
 title: "Layers of a turbulent boundary layer"
 description: "Hydrogen-bubble wire at y+ = 2.7, 38, 101 and 407 over a flat plate: streaks to large scales."
 status: established
-tags: [family-06-turbulence, grade-b, hydrogen-bubbles, boundary-layer, turbulence]
+tags: [family-06-turbulence, grade-c, hydrogen-bubbles, boundary-layer, turbulence]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Layers of a turbulent boundary layer
 
-Figure 161 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 94. Reproducibility grade **B** (closable by a measurement or a stated choice).
+Figure 161 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 94. Reproducibility grade **C** (needs the cited work).
 
 Streaks at the wall, weaker farther out, gone in the logarithmic layer; larger and intermittent motion in the wake region.
 

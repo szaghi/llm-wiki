@@ -3,13 +3,13 @@ type: Benchmark
 title: "Turbulent separation over a block on a plate"
 description: "Step on a plate, tall against the laminar layer: closed recirculation ahead, plane flow."
 status: established
-tags: [family-03-separation, grade-c, bubbles, block, separation]
+tags: [family-03-separation, grade-d, bubbles, block, separation]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Turbulent separation over a block on a plate
 
-Figure 39 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 27. Reproducibility grade **C** (needs the cited work).
+Figure 39 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 27. Reproducibility grade **D** (qualitative only).
 
 A tall block with an essentially plane flow: the eddy ahead of it is closed, whereas the three-dimensional one of figure 92 drains around the sides.
 

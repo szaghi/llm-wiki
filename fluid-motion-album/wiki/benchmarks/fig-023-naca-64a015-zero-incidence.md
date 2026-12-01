@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # NACA 64A015 airfoil at zero incidence
 
-Figure 23 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar flow*, page 19. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 23 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar flow*, page 19. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Laminar flow past a symmetric profile with no visible separation, although a small one near the trailing edge would be expected.
 

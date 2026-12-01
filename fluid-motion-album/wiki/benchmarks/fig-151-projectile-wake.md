@@ -3,13 +3,13 @@ type: Benchmark
 title: "Turbulent wake of a projectile"
 description: "Shadowgraph of the sharp edge of the turbulent wake far behind a supersonic bullet."
 status: established
-tags: [family-06-turbulence, grade-d, shadowgraph, wake, turbulence]
+tags: [family-06-turbulence, grade-c, shadowgraph, wake, turbulence]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Turbulent wake of a projectile
 
-Figure 151 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 88. Reproducibility grade **D** (qualitative only).
+Figure 151 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 88. Reproducibility grade **C** (needs the cited work).
 
 Several hundred wake diameters behind the bullet, the irregular edge between turbulent and irrotational air is remarkably sharp.
 

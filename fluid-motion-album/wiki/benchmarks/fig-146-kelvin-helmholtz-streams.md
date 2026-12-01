@@ -3,13 +3,13 @@ type: Benchmark
 title: "Kelvin–Helmholtz instability of two streams"
 description: "Two water streams forced at the most unstable frequency and at half of it."
 status: established
-tags: [family-05-instability, grade-c, dye, mixing-layer, kelvin-helmholtz]
+tags: [family-05-instability, grade-d, dye, mixing-layer, kelvin-helmholtz]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Kelvin–Helmholtz instability of two streams
 
-Figure 146 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 85. Reproducibility grade **C** (needs the cited work).
+Figure 146 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 85. Reproducibility grade **D** (qualitative only).
 
 Laser-lit dye in the slow stream. Forcing at the most unstable frequency gives single rolls; at half of it, the subharmonic.
 

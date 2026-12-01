@@ -3,13 +3,13 @@ type: Benchmark
 title: "Vortices above a delta wing"
 description: "Thin delta wing of 15 degrees semi-vertex angle at 20 degrees and chord Reynolds number 20,000: conical vortex pair."
 status: established
-tags: [family-04-vortices, grade-a, dye, bubbles, wing, delta-wing, vortex]
+tags: [family-04-vortices, grade-b, dye, bubbles, wing, delta-wing, vortex]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Vortices above a delta wing
 
-Figures 90–91 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*, page 54. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 90–91 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*, page 54. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 A symmetric pair of leading-edge vortices, nearly conical over most of the wing; a section at the trailing edge shows them end-on.
 

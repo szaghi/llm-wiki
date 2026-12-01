@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Hemisphere-cylinder at Mach 1.96
 
-Figure 267 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 165. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 267 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 165. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 The boundary layer on the cylinder is visible; nothing separates at the junction with the sphere.
 

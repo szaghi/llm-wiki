@@ -3,13 +3,13 @@ type: Benchmark
 title: "Power-law bodies at Mach 8.8"
 description: "Bodies of revolution of exponents 3/4, 1/2, 1/3 and 1/10 at Mach 8.8 in air: bow waves."
 status: established
-tags: [family-11-supersonic-flow, grade-a, shadowgraph, hypersonic, bow-shock]
+tags: [family-11-supersonic-flow, grade-c, shadowgraph, hypersonic, bow-shock]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Power-law bodies at Mach 8.8
 
-Figure 273 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 168. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 273 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 168. Reproducibility grade **C** (needs the cited work).
 
 Bow waves of bodies whose radius grows as a power of the axial distance (1/2 is a paraboloid).
 

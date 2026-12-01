@@ -22,7 +22,7 @@ For a strong incident shock the reflected wave has a straight and a curved part;
 | Quantity | As printed | Value | Provenance |
 |---|---|---|---|
 | Shock speed | 2400 m/s | $2400$ m/s | printed |
-| Wedge angle | — | $28^\circ\pm1.5^\circ$ (low-resolution reading) | measured |
+| Wedge slope | — | $29.3^\circ\pm0.5^\circ$ to the normal of the rear face ($29.0^\circ$ to the page); line fits at full resolution | measured |
 | Shock Mach number | — | $7.05$ **if** the gas is air at 288.15 K ($a_1=340.3$ m/s), an assumption | derived |
 | Gas, initial state | — | — | missing |
 
@@ -39,6 +39,7 @@ Shadowgraph: compare $\nabla^2\rho$.
 # Gaps
 
 * Gas and pressure are missing; at this speed real-gas effects may matter.
+* The angle is measured on the photograph and assumes a rear face perpendicular to the base: check it in the cited report.
 
 # Citations
 

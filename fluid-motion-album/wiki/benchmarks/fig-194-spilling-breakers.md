@@ -35,7 +35,7 @@ Photograph of the free surface or interface itself: compare its shape (and its s
 
 # Gaps
 
-* The two legends give opposite directions of travel (right, left): the figures are different views. Steepness is missing.
+* The two legends give opposite directions of travel (right, left): the figures are different views. Steepness is missing and must be chosen (a stated choice, weakly supported).
 
 # Citations
 

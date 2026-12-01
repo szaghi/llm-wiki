@@ -3,13 +3,13 @@ type: Benchmark
 title: "Water jet about to break up"
 description: "6 mm water jet at 16 m/s in still air, far downstream: helical instability."
 status: established
-tags: [family-07-free-surface-flow, grade-a, photograph, jet, free-surface]
+tags: [family-07-free-surface-flow, grade-b, photograph, jet, free-surface]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Water jet about to break up
 
-Figure 179 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surface flow*, page 104. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 179 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surface flow*, page 104. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 At this Reynolds number the jet is destroyed by a helical instability far downstream, whereas slow jets break axisymmetrically (figure 122).
 

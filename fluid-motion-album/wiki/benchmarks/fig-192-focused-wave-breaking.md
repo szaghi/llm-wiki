@@ -37,7 +37,7 @@ Photograph of the free surface or interface itself: compare its shape (and its s
 
 # Gaps
 
-* Frequencies and amplitudes of the components are missing; the displayed times are equivalent full-scale times.
+* Frequencies and amplitudes of the components are missing, so a spectrum must be chosen (a stated choice, weakly supported) to reach the printed crest height; the displayed times are equivalent full-scale times.
 
 # Citations
 

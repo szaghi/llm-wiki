@@ -9,9 +9,9 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Detached bow wave on a 10 degree wedge
 
-Figure 256 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 158. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 256 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 158. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
-The bow wave stands off the wedge at this Mach number; it would attach above 1.4 and give the conical field of figure 228.
+The bow wave stands off the wedge at this Mach number; it would attach above 1.4, with a conical field as in figure 228.
 
 # Setup
 

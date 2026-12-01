@@ -3,19 +3,19 @@ type: Benchmark
 title: "Bubble collapsing near a wall"
 description: "Laser bubble of 1.1 mm radius, 4.5 mm from a wall, 75,000 frames per second; jet at the wall."
 status: established
-tags: [family-07-free-surface-flow, grade-a, photograph, bubble, cavitation]
+tags: [family-07-free-surface-flow, grade-b, photograph, bubble, cavitation]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Bubble collapsing near a wall
 
-Figures 188–189 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surface flow*, page 108–109. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 188–189 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surface flow*, page 108–109. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 The collapse ends in a jet from the top towards the wall, seen as a thin dark line; it carries the bottom of the bubble ahead as a spike.
 
 # Setup
 
-* Spherical bubble made by focused ruby-laser light in still water near a plane solid.
+* Spherical bubble made in still water by focused ruby-laser light, close to a flat solid.
 
 # Conditions
 

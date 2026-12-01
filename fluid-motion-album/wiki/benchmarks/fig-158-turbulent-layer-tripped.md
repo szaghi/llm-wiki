@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Tripped turbulent layer on a tunnel floor
 
-Figure 158 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 92. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 158 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 92. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Fog put in the laminar layer, which is then tripped, shows the pattern 5.8 m downstream.
 

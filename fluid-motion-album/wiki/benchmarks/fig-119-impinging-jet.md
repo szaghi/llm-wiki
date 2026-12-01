@@ -3,13 +3,13 @@ type: Benchmark
 title: "Laminar jet impinging on a plate"
 description: "Water jet at Reynolds number 4000 on a plate three diameters away: feedback on the shear layer."
 status: established
-tags: [family-05-instability, grade-a, dye, jet, impingement, instability]
+tags: [family-05-instability, grade-b, dye, jet, impingement, instability]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Laminar jet impinging on a plate
 
-Figure 119 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 71. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 119 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 71. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 The vortices that hit the plate feed back on the shear layer near the nozzle.
 

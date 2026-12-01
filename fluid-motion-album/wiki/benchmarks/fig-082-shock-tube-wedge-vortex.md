@@ -15,7 +15,7 @@ A weak shock sets the air in motion normal to a thin wedge; the spiral shed at i
 
 # Setup
 
-* Thin wedge in a shock tube, flow normal to it after the passage of a weak plane shock.
+* Thin wedge in a shock tube, flow normal to it, set moving by a weak plane shock that has gone by.
 
 # Conditions
 

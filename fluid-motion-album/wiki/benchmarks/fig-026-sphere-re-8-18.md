@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Rear of a sphere at $\mathrm{Re}=8.15$ and $17.9$
 
-Figures 26–27 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar flow*, page 21. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 26–27 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar flow*, page 21. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 A towed steel ball, photographed behind its equator at two speeds below the onset of separation.
 

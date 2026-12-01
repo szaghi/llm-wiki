@@ -3,13 +3,13 @@ type: Benchmark
 title: "Instability of a cigarette plume"
 description: "Plume in a slight draft: two trailing vortices linked by loops."
 status: established
-tags: [family-05-instability, grade-d, smoke, plume, instability]
+tags: [family-05-instability, grade-c, smoke, plume, instability]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Instability of a cigarette plume
 
-Figure 107 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 63. Reproducibility grade **D** (qualitative only).
+Figure 107 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 63. Reproducibility grade **C** (needs the cited work).
 
 A straight plume goes unstable; two trailing vortices appear, linked by a ladder of loops.
 

@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Axisymmetric flow past a Rankine ogive
 
-Figure 22 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar flow*, page 19. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 22 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar flow*, page 19. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 The axisymmetric counterpart of figure 2. The shape is gentle enough for the laminar layer to stay attached.
 

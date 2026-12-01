@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Spiral vortices on a spinning cone in a stream
 
-Figure 134 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 79. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 134 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 79. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Spiral vortices that become lacy as they develop along the cone.
 

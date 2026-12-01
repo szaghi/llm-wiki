@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Circular cylinder at $\mathrm{Re}=1.54$
 
-Figure 24 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar flow*, page 20. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 24 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar flow*, page 20. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Symmetry is lost but the flow has not separated; that starts at about Reynolds number 5.
 

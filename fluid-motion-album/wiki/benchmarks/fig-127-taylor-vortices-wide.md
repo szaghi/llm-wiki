@@ -3,13 +3,13 @@ type: Benchmark
 title: "Axisymmetric laminar Taylor vortices"
 description: "Inner cylinder at 9.1 times critical, radius ratio 0.727, impulsive start."
 status: established
-tags: [family-05-instability, grade-a, particles, taylor-couette, instability]
+tags: [family-05-instability, grade-b, particles, taylor-couette, instability]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Axisymmetric laminar Taylor vortices
 
-Figure 127 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 76. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 127 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 76. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 Machine oil between a fixed glass cylinder and a rotating metal one, end plates fixed. The sudden start makes narrower vortices than a smooth one would.
 

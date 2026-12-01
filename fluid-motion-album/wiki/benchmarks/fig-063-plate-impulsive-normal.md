@@ -3,13 +3,13 @@ type: Benchmark
 title: "Impulsively started plate normal to itself"
 description: "Plate moved normal to itself: vortex sheets at Re 88, standing eddies at Re 126, two-thirds power growth."
 status: established
-tags: [family-03-separation, grade-a, dye, particles, plate, impulsive-start]
+tags: [family-03-separation, grade-b, dye, particles, plate, impulsive-start]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Impulsively started plate normal to itself
 
-Figures 63–65 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 38. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 63–65 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 38. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 Dye shows the spiral sheet from each edge; aluminium dust shows the pair of standing eddies, whose length grows as the two-thirds power of time before the wake breaks into a street.
 

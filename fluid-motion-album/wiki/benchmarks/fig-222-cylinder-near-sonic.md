@@ -3,13 +3,13 @@ type: Benchmark
 title: "Cylinder at Mach 0.80 to 0.98"
 description: "Change from periodic shedding to a quasi-steady necked wake at Mach 0.80, 0.90, 0.95 and 0.98."
 status: established
-tags: [family-09-subsonic-flow, grade-b, shadowgraph, transonic, cylinder]
+tags: [family-09-subsonic-flow, grade-c, shadowgraph, transonic, cylinder]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Cylinder at Mach 0.80 to 0.98
 
-Figure 222 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *9. Subsonic flow*, page 131. Reproducibility grade **B** (closable by a measurement or a stated choice).
+Figure 222 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *9. Subsonic flow*, page 131. Reproducibility grade **C** (needs the cited work).
 
 As the stream nears sonic speed the shedding gives way to a necked wake that lasts into supersonic flow.
 

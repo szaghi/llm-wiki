@@ -3,13 +3,13 @@ type: Benchmark
 title: "Baroclinic waves in an annulus"
 description: "Annulus of 5 and 10 cm diameters, core 15 degrees warmer, 2.5 rad/s: four waves."
 status: established
-tags: [family-05-instability, grade-a, particles, rotating-convection, baroclinic]
+tags: [family-05-instability, grade-b, particles, rotating-convection, baroclinic]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Baroclinic waves in an annulus
 
-Figure 138 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 81. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 138 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 81. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 A negative radial temperature gradient and rotation give four baroclinic waves.
 

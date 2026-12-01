@@ -1,7 +1,7 @@
 ---
 type: Benchmark
 title: "Laval nozzle with wall disturbances"
-description: "Plane Laval nozzle with a disturbing cylinder in the throat and 0.3 mm wall grooves: Mach lines."
+description: "Laval nozzle (plane) with a cylinder in the throat and 0.3 mm wall grooves: Mach lines."
 status: established
 tags: [family-11-supersonic-flow, grade-c, interferogram, nozzle, supersonic]
 timestamp: 2026-12-01T00:00:00Z

@@ -22,7 +22,7 @@ The profile of figure 23 raised to 5 degrees. The laminar layer on the suction s
 | Quantity | As printed | Value | Provenance |
 |---|---|---|---|
 | Incidence | 5° | $5^\circ$ | printed |
-| Reynolds number | — | $7000$ (chord) if unchanged from figure 23; the legend does not say | derived |
+| Reynolds number | — | — | missing |
 
 # Visualization
 
@@ -34,7 +34,7 @@ Dye or coloured-fluid filaments: streaklines. They coincide with streamlines onl
 
 # Gaps
 
-* The Reynolds number is not printed for this picture.
+* The Reynolds number is not printed for this picture. Stated assumption: 7000 (chord), the value of figure 23, if the speed was unchanged.
 
 # Citations
 

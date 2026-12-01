@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Sphere at Mach 1.53
 
-Figure 266 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 164. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 266 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 164. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 The flow is subsonic behind the front part of the bow wave and over the surface to 45 degrees; near 90 the laminar layer separates through an oblique shock and turns turbulent, and the wake emits weak waves.
 

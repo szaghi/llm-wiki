@@ -22,10 +22,13 @@ A pulsed tellurium wire normal to the plate leaves a thin cloud which, moments l
 | Quantity | As printed | Value | Provenance |
 |---|---|---|---|
 | Stream speed | 9 cm/s | $0.09$ m/s | printed |
-| Reynolds number | 500 | $500$, said to be on the distance from the leading edge | printed |
+| Reynolds number | 500 | $500$ | printed |
+| Length of the Reynolds number | distance from the leading edge | inconsistent with the other values, see the check | printed, doubtful |
 | Displacement thickness | about 5 mm | $5\times10^{-3}$ m | printed |
 | Pulse | a few milliseconds | — | printed |
-| Consistency check | — | on the distance $x$, $\delta^*=1.72\,x/\sqrt{500}$ gives $x=65$ mm and $\nu=1.2\times10^{-5}$ m²/s, about twelve times that of water; on $\delta^*$, $u\delta^*/\nu=450$ with $\nu=10^{-6}$ m²/s | derived |
+| Check, distance as length | — | $\delta^*=1.72\,x/\sqrt{500}$ gives $x=65$ mm and $\nu=1.2\times10^{-5}$ m²/s, twelve times that of water | derived |
+| Check, displacement thickness as length | — | $U\delta^*/\nu=450$ with $\nu=10^{-6}$ m²/s | derived |
+| Consistent set | — | $\mathrm{Re}_{\delta^*}=450$–$500$, $\delta^*=5.0$–$5.6$ mm, $x=0.76$–$0.94$ m, $\mathrm{Re}_x=6.8$–$8.4\times10^4$ | derived |
 
 # Visualization
 
@@ -37,7 +40,7 @@ A time line: advect one line of passive markers released at the wire position fo
 
 # Gaps
 
-* **The printed definition is inconsistent.** Speed, thickness and Reynolds number agree for water only if the Reynolds number is based on the displacement thickness, not on the distance. Use $\mathrm{Re}_{\delta^*}\approx450$–$500$.
+* **The printed definition is inconsistent.** Speed, thickness and Reynolds number agree for water only if the length is the displacement thickness. Set the case up with $\mathrm{Re}_{\delta^*}=450$–$500$: a stated choice, the one reading that needs a single change to the legend.
 
 # Citations
 

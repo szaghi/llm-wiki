@@ -15,17 +15,19 @@ A laboratory atmosphere: thin jet streams among vortices of many sizes on the fr
 
 # Setup
 
-* Cylinder of water, rotating counterclockwise, heated at the rim and cooled at the centre.
+* Cylinder of water, rotating counterclockwise, with rim heating and central cooling.
 
 # Conditions
 
 | Quantity | As printed | Value | Provenance |
 |---|---|---|---|
 | Depth | 4 cm | $0.04$ m | printed |
-| Diameter | 19.5 cm | $0.195$ m (as printed) | printed |
-| Rotation | 30 revolutions per second | $188$ rad/s (as printed) | printed |
+| Diameter | 19.5 cm | $0.195$ m (as printed; figure 137 gives 19.5 cm as an outer radius) | printed, doubtful |
+| Rotation | 30 revolutions per second | $188$ rad/s (as printed) | printed, impossible |
 | Heating | 150 W | $150$ W nominal, at the rim wall | printed |
-| Free-surface rise at that rotation | — | $\omega^2R^2/2g\approx17$ m | derived |
+| Free-surface rise at that rotation | — | $\omega^2R^2/2g\approx17$ m with $R=9.75$ cm | derived |
+| Candidate 0.30 rev/s, surface rise | — | $1.7$ mm ($R=9.75$ cm), $6.9$ mm ($R=19.5$ cm) | derived |
+| Candidate 30 rev/min, surface rise | — | $4.8$ mm ($R=9.75$ cm), $19$ mm ($R=19.5$ cm) | derived |
 
 # Visualization
 
@@ -37,7 +39,7 @@ Suspended particles lit by a sheet of light over an exposure: short pathlines in
 
 # Gaps
 
-* **The printed rotation cannot be right:** the free surface would stand 17 m high in a pan 4 cm deep. The related figure 137 rotates at 0.50 per second, between cylinders whose outer *radius* is 19.5 cm: both values of figure 136 may be slips. Take them from the cited monograph.
+* **The printed rotation cannot be right:** the free surface would stand 17 m high in a pan 4 cm deep. The related figure 137 rotates at 0.50 per second, between cylinders whose outer *radius* is 19.5 cm: both values of figure 136 may be slips. The two candidates of the table are plausible and nothing in the book decides between them: take rotation and diameter from the cited monograph before any run.
 
 # Citations
 

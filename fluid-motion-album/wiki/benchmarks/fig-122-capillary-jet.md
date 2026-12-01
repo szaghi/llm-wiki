@@ -3,13 +3,13 @@ type: Benchmark
 title: "Capillary breakup of jets"
 description: "Water jets from a 4 mm tube forced at wavelengths 42, 12.5 and 4.6 diameters; and one rotating at 435 rpm."
 status: established
-tags: [family-05-instability, grade-a, photograph, jet, capillary-instability]
+tags: [family-05-instability, grade-b, photograph, jet, capillary-instability]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Capillary breakup of jets
 
-Figures 122–123 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 73. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 122–123 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 73. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 The last forcing wavelength is close to Rayleigh's fastest-growing one; the longer ones grow secondary swellings between the crests. Rotation amplifies the instability.
 

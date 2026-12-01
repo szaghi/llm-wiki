@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Sphere falling along a tube at $\mathrm{Re}=0.10$
 
-Figures 8–9 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 12. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 8–9 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 12. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 The same falling sphere photographed with the camera moving with it (relative motion) and fixed (absolute motion).
 
@@ -37,7 +37,7 @@ Suspended particles lit by a sheet of light over an exposure: short pathlines in
 
 # Gaps
 
-* The two legends name different fluids for what is presented as one experiment; only the Reynolds number and the geometry matter.
+* The legends name two fluids; they may be two runs. The case depends only on the Reynolds number and the diameter ratio.
 
 # Citations
 

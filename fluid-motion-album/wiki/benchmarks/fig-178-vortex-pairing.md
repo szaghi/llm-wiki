@@ -3,13 +3,13 @@ type: Benchmark
 title: "Vortex pairing"
 description: "Nitrogen at 10 m/s over helium–argon at 3.5 m/s, 8 atmospheres, Reynolds number 850,000: pairing in sequence."
 status: established
-tags: [family-06-turbulence, grade-a, shadowgraph, mixing-layer, turbulence]
+tags: [family-06-turbulence, grade-b, shadowgraph, mixing-layer, turbulence]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Vortex pairing
 
-Figure 178 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 103. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 178 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 103. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 Two vortices, separate at the top, pair in the third frame and are one at the bottom.
 

@@ -3,13 +3,13 @@ type: Benchmark
 title: "Taylor vortices in a narrow gap"
 description: "Radius ratio 0.896: axisymmetric at 1.16 times critical, wavy at 8.5, turbulent vortices at 1625."
 status: established
-tags: [family-05-instability, grade-a, particles, taylor-couette, instability]
+tags: [family-05-instability, grade-b, particles, taylor-couette, instability]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Taylor vortices in a narrow gap
 
-Figures 128, 131 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 76–77. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 128, 131 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 76–77. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 With a larger inner cylinder, axisymmetric cells just above critical; doubly periodic with six waves at 8.5; and, after a chaotic start, a regular turbulent pattern at 1625 within a minute.
 

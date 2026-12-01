@@ -3,13 +3,13 @@ type: Benchmark
 title: "Spherical-cap bubbles with skirts"
 description: "Bubbles of 50–100 cm³ in mineral oil above 40 cm/s and 200 centipoise: trailing gas skirts."
 status: established
-tags: [family-07-free-surface-flow, grade-b, photograph, bubble]
+tags: [family-07-free-surface-flow, grade-c, photograph, bubble]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Spherical-cap bubbles with skirts
 
-Figure 185 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surface flow*, page 107. Reproducibility grade **B** (closable by a measurement or a stated choice).
+Figure 185 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surface flow*, page 107. Reproducibility grade **C** (needs the cited work).
 
 A thin gas sheet trails from the rim, fully or in part, when speed and viscosity are large enough.
 

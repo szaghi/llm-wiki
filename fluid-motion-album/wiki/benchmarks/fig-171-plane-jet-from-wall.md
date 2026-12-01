@@ -15,7 +15,7 @@ The same jet as figure 169 once turbulent, but the wall changes the induced flow
 
 # Setup
 
-* Plane water jet from a long slit in a wall.
+* Plane water jet leaving a wall through a long slit.
 
 # Conditions
 

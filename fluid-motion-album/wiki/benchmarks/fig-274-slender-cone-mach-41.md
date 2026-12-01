@@ -3,13 +3,13 @@ type: Benchmark
 title: "Slender cone in helium at Mach 41"
 description: "Cone of 3 degrees in helium at Mach 41 and Reynolds number 560,000: strong interaction."
 status: established
-tags: [family-11-supersonic-flow, grade-a, glow-discharge, hypersonic, cone]
+tags: [family-11-supersonic-flow, grade-b, glow-discharge, hypersonic, cone]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Slender cone in helium at Mach 41
 
-Figure 274 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 168. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 274 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 168. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 Strong interaction: the layer reaches about 80 per cent of the way to the shock.
 

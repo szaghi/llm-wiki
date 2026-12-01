@@ -1,7 +1,7 @@
 ---
 type: Benchmark
 title: "Falco's typical eddy"
-description: "Oil-fog section of the lower two thirds of a turbulent layer with a vortex-ring-like eddy."
+description: "Oil-fog section through the inner two thirds of a turbulent layer, with a vortex-ring-like eddy."
 status: established
 tags: [family-06-turbulence, grade-d, smoke, boundary-layer, turbulence]
 timestamp: 2026-12-01T00:00:00Z

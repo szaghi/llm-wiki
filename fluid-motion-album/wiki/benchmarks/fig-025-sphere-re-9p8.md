@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Sphere at $\mathrm{Re}=9.8$
 
-Figure 25 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar flow*, page 20. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 25 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar flow*, page 20. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Very slow fluid at the rear makes the onset of separation hard to see.
 
@@ -34,7 +34,7 @@ Suspended particles lit by a sheet of light over an exposure: short pathlines in
 
 # Gaps
 
-* None beyond the disagreement on the onset recorded under figures 18–20.
+* None: the onset estimate (about 24) is in figures 26–27.
 
 # Citations
 

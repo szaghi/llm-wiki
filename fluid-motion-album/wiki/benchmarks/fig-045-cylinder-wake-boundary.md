@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Circular cylinder at $\mathrm{Re}=28.4$ and $41.0$, wake boundary
 
-Figures 45–46 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 30. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 45–46 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 30. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Only the boundary of the recirculating region shows. At 41.0, about the upper limit of steady flow, the far wake already oscillates and small gathers travel along the boundary.
 

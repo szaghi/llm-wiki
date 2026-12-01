@@ -3,13 +3,13 @@ type: Benchmark
 title: "Plate normal to the stream at $\\mathrm{Re}=0.334$"
 description: "Flow of glycerine normal to a plate at Reynolds number 0.334, almost symmetric, perhaps just separated."
 status: established
-tags: [family-01-creeping-flow, grade-a, particles, plate, stokes-flow]
+tags: [family-01-creeping-flow, grade-b, particles, plate, stokes-flow]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Plate normal to the stream at $\mathrm{Re}=0.334$
 
-Figure 7 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 11. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 7 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 11. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 Still nearly symmetric; whether a small separation exists behind the plate is left open by the author.
 

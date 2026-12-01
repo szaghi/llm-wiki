@@ -11,7 +11,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 Figure 265 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 163. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
-The wave from reattachment joins the wake wave to form the rear of an N-wave at great distance. The apparent squashing of the face is optical.
+The wave from reattachment joins the wake wave to form the rear of an N-wave at great distance. The face looks squashed: an optical effect.
 
 # Setup
 

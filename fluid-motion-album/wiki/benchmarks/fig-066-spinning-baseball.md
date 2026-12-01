@@ -3,13 +3,13 @@ type: Benchmark
 title: "Spinning baseball"
 description: "Smoke past a baseball at 77 ft/s spinning at 630 rpm: deflected wake."
 status: established
-tags: [family-03-separation, grade-c, smoke, sphere, rotation]
+tags: [family-03-separation, grade-b, smoke, sphere, rotation]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Spinning baseball
 
-Figure 66 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 39. Reproducibility grade **C** (needs the cited work).
+Figure 66 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 39. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 Smoke lines past a spinning ball whose wake is deflected.
 
@@ -35,7 +35,7 @@ Smoke: streaklines. Release passive tracers continuously at the smoke source; co
 
 # Gaps
 
-* Ball size, seam pattern and orientation are missing; the photograph itself is unpublished.
+* Ball size, seam pattern and orientation are missing; the photograph is unpublished and the cited book holds similar ones. A regulation ball is a stated choice.
 
 # Citations
 

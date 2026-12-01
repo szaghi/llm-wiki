@@ -9,13 +9,13 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Bubble in a Newtonian fluid
 
-Figure 182 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surface flow*, page 106. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 182 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surface flow*, page 106. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Nearly spherical, slightly stretched by the walls, with fore-and-aft symmetry.
 
 # Setup
 
-* Bubble on the axis of a vertical tube of silicone oil.
+* Bubble centred in a vertical tube of silicone oil.
 
 # Conditions
 

@@ -3,13 +3,13 @@ type: Benchmark
 title: "Flat-faced plate and cylinder at Mach 2.0"
 description: "Bow-shock stand-off of a plane and an axisymmetric flat-faced body at Mach 2.0, with corner separation."
 status: established
-tags: [family-11-supersonic-flow, grade-a, schlieren, supersonic, bow-shock]
+tags: [family-11-supersonic-flow, grade-b, schlieren, supersonic, bow-shock]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Flat-faced plate and cylinder at Mach 2.0
 
-Figures 262–263 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 162. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 262–263 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 162. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 The stand-off is roughly half as large for the axisymmetric body as for the plane one of the same cross section. Both separate at the corner and reattach through oblique shocks.
 

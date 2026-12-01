@@ -1,7 +1,7 @@
 ---
 type: Benchmark
 title: "Wave pattern of a ship"
-description: "Kelvin wedge of 19½ degrees behind a ship, effective origin one ship length ahead of the bow."
+description: "Kelvin wedge of 19½ degrees behind a ship, effective origin a ship length upstream of the bow."
 status: established
 tags: [family-07-free-surface-flow, grade-b, photograph, waves, ship]
 timestamp: 2026-12-01T00:00:00Z

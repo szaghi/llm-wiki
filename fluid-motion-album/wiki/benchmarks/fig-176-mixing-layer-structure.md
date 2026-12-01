@@ -3,13 +3,13 @@ type: Benchmark
 title: "Large-scale structure in a mixing layer"
 description: "Nitrogen at 1000 cm/s over helium–argon of the same density at 380 cm/s, 4 and 8 atmospheres."
 status: established
-tags: [family-06-turbulence, grade-a, shadowgraph, mixing-layer, turbulence]
+tags: [family-06-turbulence, grade-b, shadowgraph, mixing-layer, turbulence]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Large-scale structure in a mixing layer
 
-Figures 176–177 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 102. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 176–177 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 102. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 Simultaneous edge and plan views: spanwise rolls and, in plan, streamwise streaks of secondary vortex pairs whose spacing grows downstream. Doubling the pressure doubles the Reynolds number and adds small scales only.
 

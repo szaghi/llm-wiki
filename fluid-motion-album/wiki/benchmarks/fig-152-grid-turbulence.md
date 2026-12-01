@@ -3,13 +3,13 @@ type: Benchmark
 title: "Grid turbulence"
 description: "Smoke through a perforated plate at mesh Reynolds number 1500, and a finer grid with homogeneous decay."
 status: established
-tags: [family-06-turbulence, grade-a, smoke, grid, turbulence]
+tags: [family-06-turbulence, grade-b, smoke, grid, turbulence]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Grid turbulence
 
-Figures 152–153 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 89. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 152–153 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 89. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 Laminar shear layers behind the holes break down into turbulence; behind a finer grid the wakes merge quickly and the field decays nearly isotropically.
 

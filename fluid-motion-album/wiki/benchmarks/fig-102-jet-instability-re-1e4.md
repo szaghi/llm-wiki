@@ -3,13 +3,13 @@ type: Benchmark
 title: "Instability of an axisymmetric air jet"
 description: "Laminar air jet at Reynolds number 10,000: axisymmetric waves, vortex rings, abrupt turbulence."
 status: established
-tags: [family-05-instability, grade-a, smoke, jet, instability, transition]
+tags: [family-05-instability, grade-b, smoke, jet, instability, transition]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Instability of an axisymmetric air jet
 
-Figure 102 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 60. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 102 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 60. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 Smoke from a wire shows the edge of a jet oscillating, rolling into rings and breaking down.
 

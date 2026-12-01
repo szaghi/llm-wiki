@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Circle in slow shear near a wall
 
-Figure 17 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 16. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 17 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 16. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Next to a no-slip wall the cylinder carries large eddies, whereas the pair of figure 16 has only a symmetry plane between its members and stays attached.
 

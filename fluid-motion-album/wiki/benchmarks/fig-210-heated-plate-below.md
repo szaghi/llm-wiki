@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Convection under a heated plate
 
-Figure 210 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 123. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 210 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 123. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Isotherms averaged over 30 cm of depth under the left half of the plate, whose edge lies above a small dust-diffraction pattern.
 

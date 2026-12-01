@@ -3,13 +3,13 @@ type: Benchmark
 title: "Tollmien–Schlichting waves and transition on a plate"
 description: "Flat plate at Reynolds numbers 20,000 and 100,000, and 100,000 at 1 degree incidence: laminar, waves, transition."
 status: established
-tags: [family-05-instability, grade-a, dye, plate, transition]
+tags: [family-05-instability, grade-b, dye, plate, transition]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Tollmien–Schlichting waves and transition on a plate
 
-Figures 104–105 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 62. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 104–105 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 62. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 Laminar at 20,000; two-dimensional waves at 100,000; with one degree of incidence transition occurs on the plate.
 

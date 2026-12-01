@@ -3,13 +3,13 @@ type: Benchmark
 title: "Subsonic jet becoming turbulent"
 description: "Air jet of 5 cm diameter at 12 m/s: unstable interface, then turbulence."
 status: established
-tags: [family-06-turbulence, grade-a, jet, turbulence, transition]
+tags: [family-06-turbulence, grade-b, jet, turbulence, transition]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Subsonic jet becoming turbulent
 
-Figure 167 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 98. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 167 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 98. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 The laminar edge goes unstable as in figure 102 and the whole jet becomes turbulent.
 

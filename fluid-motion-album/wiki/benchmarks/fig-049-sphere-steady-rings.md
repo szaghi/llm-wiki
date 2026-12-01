@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Sphere, steady vortex ring: $\mathrm{Re}=25.5$ to $118$
 
-Figures 49–51, 53 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 32–33. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 49–51, 53 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 32–33. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 The ring appears near 25 and lengthens logarithmically with the Reynolds number; a cylinder's eddies lengthen linearly.
 

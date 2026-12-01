@@ -3,13 +3,13 @@ type: Benchmark
 title: "Impulsively started cylinder at $\\mathrm{Re}=1700$"
 description: "Impulsive start at Reynolds number 1700 at Ut/d = 1.92 (secondary vortices) and 4.05 (loss of symmetry)."
 status: established
-tags: [family-03-separation, grade-a, particles, cylinder, impulsive-start]
+tags: [family-03-separation, grade-b, particles, cylinder, impulsive-start]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Impulsively started cylinder at $\mathrm{Re}=1700$
 
-Figures 61–62 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 37. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 61–62 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 37. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 At $Ut/d=1.92$ a pair of small secondary vortices sits upstream of each main one; at $4.05$ the symmetry has gone and shedding begins.
 

@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Symmetric shocks on a wedge-plate at $\mathrm{Ma}=1.45$
 
-Figure 231 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock waves*, page 139. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 231 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock waves*, page 139. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 A shock tube serves as a short-duration wind tunnel: after the incident shock has passed, a steady supersonic stream flows past a plate with a wedge-shaped nose.
 

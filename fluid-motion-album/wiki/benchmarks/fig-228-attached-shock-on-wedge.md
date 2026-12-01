@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Attached oblique shocks on a wedge at $\mathrm{Ma}=1.96$
 
-Figure 228 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock waves*, page 138. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 228 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *10. Shock waves*, page 138. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Air at Mach 1.96 meets a sharp wedge whose lower face is parallel to the stream. The upper face makes a strong-looking attached shock; the lower one only a weak wave, produced by the laminar boundary layer.
 

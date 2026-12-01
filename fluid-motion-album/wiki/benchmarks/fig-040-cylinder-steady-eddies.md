@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Circular cylinder, steady eddies: $\mathrm{Re}=9.6$ to $30.2$
 
-Figures 40–42, 44 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 28–29. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 40–42, 44 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 28–29. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 A standing pair of eddies behind the cylinder. Eddy length is linear in the Reynolds number up to the instability above 40; the distance between the eddy cores grows more like the square root.
 

@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Hele-Shaw flow around a Rankine half-body
 
-Figure 2 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 9. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 2 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 9. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Fluid fed through an orifice into a stream of the same fluid in a Hele-Shaw cell forms the plane half-body of a point source in a uniform flow.
 

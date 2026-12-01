@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Turbulent boundary layer on a 3.3 m plate
 
-Figure 157 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 92. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 157 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *6. Turbulence*, page 92. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Smoke from a wire near the sharp leading edge shows how intermittent the outer layer is.
 

@@ -16,13 +16,13 @@ A plane shock passes a triangular wedge. Mach reflection on the faces is followe
 # Setup
 
 * Isosceles wedge, apex towards the shock, flat base.
-* Eight frames on page 146; an enlargement on page 147 at an instant between the fourth and the fifth.
+* Eight frames on page 146; an enlargement on page 147 taken between the fourth and the fifth frame.
 
 # Conditions
 
 | Quantity | As printed | Value | Provenance |
 |---|---|---|---|
-| Wedge total angle | — | $55^\circ\pm2^\circ$ (low-resolution reading of the enlargement) | measured |
+| Wedge total angle | — | $54.4^\circ\pm0.7^\circ$ (upper half $27.4^\circ$, lower $26.9^\circ$); line fits at full resolution on the enlargement | measured |
 | Shock Mach number, gas, wedge size, times | — | — | missing |
 
 # Visualization
@@ -37,7 +37,7 @@ Shadowgraph: compare $\nabla^2\rho$.
 
 # Gaps
 
-* The shock strength must come from the cited book.
+* The shock strength must come from the cited book, and the angle, measured on the photograph, should be checked there.
 
 # Citations
 

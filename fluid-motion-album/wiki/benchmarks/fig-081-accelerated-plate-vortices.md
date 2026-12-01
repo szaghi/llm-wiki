@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Vortices on an accelerated plate
 
-Figure 81 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*, page 48. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 81 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *4. Vortices*, page 48. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 A balsa-wood plate, moving vertically, draws benzene vapour into the vortex sheet from its edges, which the spark shadowgraphs show.
 

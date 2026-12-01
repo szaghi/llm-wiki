@@ -3,13 +3,13 @@ type: Benchmark
 title: "Spherical-cap bubble, laminar wake"
 description: "Bubble of 55 cm³ in mineral oil at Reynolds number 90: toroidal laminar vortex below."
 status: established
-tags: [family-07-free-surface-flow, grade-a, schlieren, bubble, wake]
+tags: [family-07-free-surface-flow, grade-c, schlieren, bubble, wake]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Spherical-cap bubble, laminar wake
 
-Figure 184 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surface flow*, page 106. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 184 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surface flow*, page 106. Reproducibility grade **C** (needs the cited work).
 
 Schlieren shows a laminar ring spiralling under the cap.
 

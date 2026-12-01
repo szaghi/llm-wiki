@@ -3,13 +3,13 @@ type: Benchmark
 title: "Sphere over a perforated plate"
 description: "9/16 inch sphere at Mach 3 over a plate with 1/16 inch holes 1/4 inch apart: acoustic waves below, vortex rings."
 status: established
-tags: [family-11-supersonic-flow, grade-a, shadowgraph, supersonic, sphere, acoustics]
+tags: [family-11-supersonic-flow, grade-b, shadowgraph, supersonic, sphere, acoustics]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Sphere over a perforated plate
 
-Figure 271 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 167. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 271 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 167. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 The bow wave pushes sound through the holes; below the plate the waves' envelope is a Mach cone, used to measure the Mach number. A vortex ring moves down at each hole and a second moves up.
 

@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Sphere at Mach 4.01
 
-Figure 269 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 166. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 269 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 166. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Separation just behind the equator with a weak shock; the waves form the N-wave heard as a double boom.
 

@@ -20,9 +20,12 @@ agnostic of every other repository (`DECISIONS.md` D12, D17).
 
 - **No photograph of the book enters the repository**, in any form: not the
   scan, a crop, a trace or a vectorization.
-- **No legend is copied.** Facts (geometry, conditions, technique) are
+- **No legend is copied**: no run of seven or more words shared with a legend,
+  printed values and credits excepted. Facts (geometry, conditions, technique) are
   restated in the page's fields; features are described in our own words.
-- **No drawings.** The case pages carry data only (user ruling, D34).
+- **Drawings.** The case pages carry none at present: two generated sets were
+  rejected in review (D34). A new kind of figure needs the owner's agreement.
+  Photographs and their traces stay out of the repository.
 
 ## Case pages
 
@@ -41,10 +44,12 @@ case pages.
   formula is on the page), `measured` (read off the photograph, with its
   uncertainty), `missing`; combinations are `printed and derived`, and
   `printed, reading` marks a value whose definition is the compiler's reading of
-  the legend. Nothing is filled in from memory. Conditions are
+  the legend. `printed, doubtful` and `printed, impossible` mark a printed
+  value that fails a check; it is never to be used in a run. Nothing is filled in from memory. Conditions are
   given as printed and then in SI. Van Dyke's convention that the Reynolds
   number is based on diameter applies only where the legend is silent.
-- **Grade** (tag `grade-a` … `grade-d`): **A** fully specified by the legend;
+- **Grade** (tag `grade-a` … `grade-d`): **A** every input that the printed
+  features depend on is printed, or only sets the scale;
   **B** closable by a measurement or a stated choice; **C** needs the cited
   work; **D** qualitative only, or not recoverable.
 

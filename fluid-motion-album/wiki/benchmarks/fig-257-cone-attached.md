@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Attached bow wave on a 22.5 degree cone
 
-Figure 257 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 159. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 257 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *11. Supersonic flow*, page 159. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Supersonic everywhere between wave and cone, so the field is conical.
 

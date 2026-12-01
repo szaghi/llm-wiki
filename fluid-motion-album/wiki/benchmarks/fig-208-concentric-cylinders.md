@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Convection between concentric cylinders
 
-Figures 208–209 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 122. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 208–209 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 122. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Smoke shows the streamlines, an interferogram the isotherms at nearly the same conditions. The fluid below the inner cylinder is almost still.
 

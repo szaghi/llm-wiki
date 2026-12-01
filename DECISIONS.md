@@ -789,7 +789,7 @@ full too.
 
 **Drawings (user rulings on the pilot, 2026-12-01):** two sets of generated
 drawings, setup schematics and then hand-placed flow drawings, were rejected in
-review and removed. The case pages carry data only. Traces of the photographs
+review and removed. The case pages carry data only for now. Traces of the photographs
 are kept locally, outside the repository. `tools/site_sync.py` can publish
 `wiki/figures/*.svg` next to the generated pages (the build of a bundle part has
 no public directory, D28); no bundle uses it yet.

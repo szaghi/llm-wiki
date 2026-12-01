@@ -3,13 +3,13 @@ type: Benchmark
 title: "Instability of a carbon dioxide jet"
 description: "Quarter-inch jet of carbon dioxide in air at 127 ft/s, Reynolds number about 30,000."
 status: established
-tags: [family-05-instability, grade-a, shadowgraph, jet, instability, transition]
+tags: [family-05-instability, grade-b, shadowgraph, jet, instability, transition]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Instability of a carbon dioxide jet
 
-Figure 117 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 70. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 117 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 70. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 Laminar at the nozzle; one diameter downstream instability sets in, then rings, then turbulence.
 

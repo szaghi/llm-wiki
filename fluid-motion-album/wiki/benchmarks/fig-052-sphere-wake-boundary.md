@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Sphere at $\mathrm{Re}=104$ and $202$, wake boundary
 
-Figures 52, 54 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 33. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 52, 54 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 33. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 At 104 the recirculating wake is a full diameter long and steady. The rear of the region begins to oscillate slowly near 130; at 202 the flow is still laminar.
 

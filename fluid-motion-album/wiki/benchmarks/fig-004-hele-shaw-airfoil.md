@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Hele-Shaw flow around a NACA 64A015 at 13 degrees
 
-Figure 4 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 10. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 4 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 10. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Without circulation the rear stagnation point lies on the upper side and the flow turns the trailing edge with, ideally, infinite speed.
 

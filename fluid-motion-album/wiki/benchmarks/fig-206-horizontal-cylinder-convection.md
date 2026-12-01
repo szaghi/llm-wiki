@@ -9,9 +9,9 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Free convection from a horizontal cylinder
 
-Figure 206 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 121. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 206 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 121. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
-The two layers meet at the top and start a steady laminar plume like that of figure 203.
+The two layers meet at the top, where a steady laminar plume begins, as in figure 203.
 
 # Setup
 
@@ -24,8 +24,10 @@ The two layers meet at the top and start a steady laminar plume like that of fig
 | Diameter | 6 cm | $0.06$ m | printed |
 | Length | 60 cm | $0.60$ m | printed |
 | Excess temperature | 9°C | $9$ K | printed |
-| Grashof number | 30,000 | $3\times10^4$ | printed |
-| Consistency | — | $g\beta_T\Delta T\,L^3/\nu^2=2.7\times10^5$ on the diameter, $3.3\times10^4$ on the radius (298 K air): the printed value goes with the **radius** | derived |
+| Ambient temperature | — | — | missing |
+| Grashof number | 30,000 | $3\times10^4$, read as based on the radius | printed, reading |
+| Check, length = diameter | — | $g\beta_T\Delta T\,L^3/\nu^2=3.0,\ 2.7,\ 2.4\times10^5$ for air at 290, 298, 305 K and 1 atm | derived |
+| Check, length = radius | — | $3.8,\ 3.3,\ 3.0\times10^4$ for the same temperatures | derived |
 
 # Visualization
 
@@ -37,7 +39,7 @@ Infinite-fringe interferogram: fringes are lines of constant density (of constan
 
 # Gaps
 
-* **The length in the Grashof number is not stated**; the printed numbers fit the radius, not the diameter.
+* **The length in the Grashof number is not stated**; only the radius fits the printed values. Set the case up from the diameter and the 9 K, which define it without the Grashof number, and never use the printed number with the diameter.
 
 # Citations
 

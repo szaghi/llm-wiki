@@ -3,13 +3,13 @@ type: Benchmark
 title: "Sphere at Mach 0.86"
 description: "Free-flight sphere at Mach 0.86 and Reynolds number 920,000: shock-induced separation ahead of the equator."
 status: established
-tags: [family-09-subsonic-flow, grade-a, shadowgraph, transonic, sphere]
+tags: [family-09-subsonic-flow, grade-b, shadowgraph, transonic, sphere]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Sphere at Mach 0.86
 
-Figure 220 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *9. Subsonic flow*, page 129. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 220 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *9. Subsonic flow*, page 129. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 The shock makes the layer separate ahead of the equator, unlike the low-speed case of figure 58.
 

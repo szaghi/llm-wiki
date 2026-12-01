@@ -3,13 +3,13 @@ type: Benchmark
 title: "Cooling of a cylinder in a channel stream"
 description: "Heated 1-inch cylinder in laminar channel flow of air at Reynolds number 120: isotherms and separated wake."
 status: established
-tags: [family-08-natural-convection, grade-b, interferogram, cylinder, convection]
+tags: [family-08-natural-convection, grade-c, interferogram, cylinder, convection]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Cooling of a cylinder in a channel stream
 
-Figure 202 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 118. Reproducibility grade **B** (closable by a measurement or a stated choice).
+Figure 202 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 118. Reproducibility grade **C** (needs the cited work).
 
 Isotherms around a heated cylinder across a fully developed laminar channel flow. Free convection makes the pattern asymmetric from top to bottom.
 

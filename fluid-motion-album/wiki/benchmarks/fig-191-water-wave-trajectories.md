@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Particle paths in water waves
 
-Figure 191 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surface flow*, page 110–111. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 191 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surface flow*, page 110–111. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Ellipses at zero reflection, circular at the surface and flat at the bottom; with reflection they flatten and tilt, until a pure standing wave makes the paths streamlines. Open loops show a slow drift.
 

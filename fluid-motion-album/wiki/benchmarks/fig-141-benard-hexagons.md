@@ -3,13 +3,13 @@ type: Benchmark
 title: "Bénard convection, hexagons"
 description: "Silicone oil layer 1 mm deep heated below, free surface: hexagonal cells magnified 25 times."
 status: established
-tags: [family-05-instability, grade-c, particles, marangoni, convection]
+tags: [family-05-instability, grade-b, particles, marangoni, convection]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Bénard convection, hexagons
 
-Figure 141 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 83. Reproducibility grade **C** (needs the cited work).
+Figure 141 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 83. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 Surface tension, more than buoyancy, drives the hexagons: fluid rises in the centre and sinks at the edges.
 
@@ -37,7 +37,7 @@ Suspended particles lit by a sheet of light over an exposure: short pathlines in
 
 # Gaps
 
-* Marangoni number is missing.
+* The Marangoni number is missing and no work is cited; choose it so that the printed transit time (centre to edge) comes out, which calibrates it.
 
 # Citations
 

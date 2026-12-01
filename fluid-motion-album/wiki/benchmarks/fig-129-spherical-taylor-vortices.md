@@ -3,13 +3,13 @@ type: Benchmark
 title: "Taylor vortices between spheres"
 description: "Concentric spheres, ratio 0.95, inner rotating at Reynolds number 7600: vortices near the equator."
 status: established
-tags: [family-05-instability, grade-a, particles, taylor-couette, spheres, instability]
+tags: [family-05-instability, grade-c, particles, taylor-couette, spheres, instability]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Taylor vortices between spheres
 
-Figure 129 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 77. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 129 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *5. Instability*, page 77. Reproducibility grade **C** (needs the cited work).
 
 Laminar vortices fill a band near the equator.
 

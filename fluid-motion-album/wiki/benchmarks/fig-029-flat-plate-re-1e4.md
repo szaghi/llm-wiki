@@ -11,7 +11,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 Figure 29 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *2. Laminar flow*, page 22. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
-The stream is barely disturbed by the laminar layer and wake, a few per cent of the plate length thick.
+The stream is barely disturbed by the laminar layer and wake, whose thickness is a small fraction of the plate length (some per cent).
 
 # Setup
 

@@ -3,13 +3,13 @@ type: Benchmark
 title: "Free convection from a vertical plate"
 description: "Uniformly heated vertical plate in air, Grashof number about five million at 0.1 m."
 status: established
-tags: [family-08-natural-convection, grade-a, interferogram, vertical-plate, natural-convection]
+tags: [family-08-natural-convection, grade-b, interferogram, vertical-plate, natural-convection]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Free convection from a vertical plate
 
-Figure 204 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 120. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 204 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *8. Natural convection*, page 120. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 Steady laminar layer with isotherms seen as fringes; the layer is thick at this Grashof number.
 

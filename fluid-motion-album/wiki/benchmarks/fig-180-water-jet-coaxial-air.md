@@ -3,13 +3,13 @@ type: Benchmark
 title: "Water jet, still air and coaxial air"
 description: "6 mm jet at 25 m/s in still air: waves, spray; at 27 m/s in coaxial air of 2, 11 and 22 m/s: helical mode suppressed."
 status: established
-tags: [family-07-free-surface-flow, grade-a, photograph, jet, free-surface]
+tags: [family-07-free-surface-flow, grade-b, photograph, jet, free-surface]
 timestamp: 2026-12-01T00:00:00Z
 ---
 
 # Water jet, still air and coaxial air
 
-Figures 180–181 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surface flow*, page 105. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figures 180–181 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *7. Free-surface flow*, page 105. Reproducibility grade **B** (closable by a measurement or a stated choice).
 
 Still air: axisymmetric waves in the first diameter grow into chaos and spray. Coaxial air leaves the near field alone, but suppresses the helical mode 238 diameters downstream.
 

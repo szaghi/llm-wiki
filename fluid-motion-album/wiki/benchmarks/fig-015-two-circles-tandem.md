@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Two circles in tandem
 
-Figure 15 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 16. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 15 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 16. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 The interaction of the pair separates the flow between them at any speed, although a single cylinder stays attached up to a Reynolds number of about 5.
 

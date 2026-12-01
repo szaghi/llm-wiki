@@ -1,7 +1,7 @@
 ---
 type: Benchmark
 title: "Wedge of dead air"
-description: "Mach 1.96 flow separating from a thin plate and reattaching at the corners of a thicker one."
+description: "Mach 1.96 flow leaves a thin plate and reattaches at the corners of a thicker one."
 status: established
 tags: [family-11-supersonic-flow, grade-b, schlieren, supersonic, separation]
 timestamp: 2026-12-01T00:00:00Z

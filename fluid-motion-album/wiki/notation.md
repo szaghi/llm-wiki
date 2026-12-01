@@ -56,7 +56,7 @@ Extend this registry, and log the extension, before writing a symbol it lacks.
 | $\mathrm{Ma}_s$ | Mach number of a moving shock, relative to the gas ahead |  |
 | $\mathrm{Re}$ | Reynolds number | the book's $R$, on the diameter unless the legend says otherwise |
 | $\mathrm{Fr}$ | Froude number $u/\sqrt{gh}$ |  |
-| $\mathrm{Re}_\theta$, $\mathrm{Re}_{\delta^*}$ | Reynolds numbers on the momentum and the displacement thickness | the subscript $\theta$ here is not the deflection of section 3 |
+| $\mathrm{Re}_x$, $\mathrm{Re}_\theta$, $\mathrm{Re}_{\delta^*}$ | Reynolds numbers on the distance $x$, the momentum and the displacement thickness | the subscript $\theta$ here is not the deflection of section 3 |
 | $\mathrm{Gr}$, $\mathrm{Pr}$ | Grashof number $g\beta_T\Delta T\,L^3/\nu^2$, Prandtl number | $L$ named on the page |
 | $\mathrm{We}$ | Weber number |  |
 

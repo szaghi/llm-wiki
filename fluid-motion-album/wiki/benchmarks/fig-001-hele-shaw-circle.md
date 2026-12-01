@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Hele-Shaw flow around a circle
 
-Figure 1 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 8. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 1 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *1. Creeping flow*, page 8. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 A thin viscous layer between close plates gives, in plan view, the streamlines of plane potential flow. Nothing separates, although the real flow around a bluff body would.
 

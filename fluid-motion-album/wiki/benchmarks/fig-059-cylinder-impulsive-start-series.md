@@ -9,7 +9,7 @@ timestamp: 2026-12-01T00:00:00Z
 
 # Impulsively started cylinder, $\mathrm{Re}=50$, $500$, $5000$
 
-Figure 59 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 36. Reproducibility grade **A** (fully specified by the legend, in units of its one length).
+Figure 59 of [Van Dyke (1982)](/sources/van-dyke-1982.md), family *3. Separation*, page 36. Reproducibility grade **A** (every input the printed features depend on is printed, or only sets the scale).
 
 Six frames labelled with Reynolds number and dimensionless time, in the frame of the cylinder.
 
