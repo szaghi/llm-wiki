@@ -87,6 +87,50 @@ specified, B closable, C needs the cited work, D qualitative only.
 * [Vortex loops from suction holes in a laminar layer](/benchmarks/fig-099-suction-hole-loops.md) — Row of suction holes under a laminar layer: at high suction, horseshoe loops detach periodically.
 * [Inertial waves on a bathtub vortex](/benchmarks/fig-101-bathtub-vortex.md) — Air-core vortex in a tank with tangential inflow: varicose core from inertial waves.
 
+## 5. Instability
+
+* [Instability of an axisymmetric air jet](/benchmarks/fig-102-jet-instability-re-1e4.md) — Laminar air jet at Reynolds number 10,000: axisymmetric waves, vortex rings, abrupt turbulence.
+* [Reynolds' dye experiment repeated](/benchmarks/fig-103-reynolds-dye-experiment.md) — Dye in the original Manchester apparatus: laminar, transitional and turbulent pipe flow.
+* [Tollmien–Schlichting waves and transition on a plate](/benchmarks/fig-104-plate-ts-waves.md) — Flat plate at Reynolds numbers 20,000 and 100,000, and 100,000 at 1 degree incidence: laminar, waves, transition.
+* [Breakdown of Tollmien–Schlichting waves](/benchmarks/fig-106-ts-waves-breakdown.md) — Waves at length Reynolds number 400,000 that turn three-dimensional, roll up and become turbulent.
+* [Instability of a cigarette plume](/benchmarks/fig-107-cigarette-plume.md) — Plume in a slight draft: two trailing vortices linked by loops.
+* [Thermals over a heated surface](/benchmarks/fig-108-thermals-heated-plate.md) — Periodic mushroom plumes over a heated plate at two heating rates.
+* [Turbulent spots](/benchmarks/fig-109-turbulent-spots.md) — Emmons spots: plan view at Reynolds number 200,000, a cross section, and outlines at three Reynolds numbers.
+* [Instability of a laminar vortex ring](/benchmarks/fig-112-vortex-ring-waves.md) — Rings in water at Reynolds numbers about 1500 (seven waves) and about 2000 (eight waves).
+* [Hexagonal smoke ring](/benchmarks/fig-113-hexagonal-smoke-ring.md) — Widnall instability of a smoke ring at Reynolds number about 1000: six-fold pattern.
+* [Ring with many waves](/benchmarks/fig-115-vortex-ring-re-40000.md) — Ring in air at Reynolds number about 40,000 from an 8 cm shock tube: many waves.
+* [Crow instability of a trailing vortex pair](/benchmarks/fig-116-crow-instability.md) — Vortex trails of a B-47 seen from below every 15 s: sinusoidal growth, linking, rings.
+* [Instability of a carbon dioxide jet](/benchmarks/fig-117-co2-jet-instability.md) — Quarter-inch jet of carbon dioxide in air at 127 ft/s, Reynolds number about 30,000.
+* [Round jet, natural and forced](/benchmarks/fig-118-round-jet-natural-forced.md) — Smoke jet at Reynolds number about 13,000, natural and with weak sound at its natural frequency.
+* [Laminar jet impinging on a plate](/benchmarks/fig-119-impinging-jet.md) — Water jet at Reynolds number 4000 on a plate three diameters away: feedback on the shear layer.
+* [Layer on an impulsively rotated cylinder](/benchmarks/fig-121-impulsively-rotated-cylinder.md) — 1 cm rod started spinning in still water at Reynolds number 109: ring vortices at 4.7 s.
+* [Capillary breakup of jets](/benchmarks/fig-122-capillary-jet.md) — Water jets from a 4 mm tube forced at wavelengths 42, 12.5 and 4.6 diameters; and one rotating at 435 rpm.
+* [Vortex breakdown in a tube](/benchmarks/fig-124-vortex-breakdown-tube.md) — Swirling water in a slightly diverging tube: double helix below about Reynolds number 2000, spiral in a bubble, axisymmetric bubble.
+* [Vortex breakdown over a delta wing](/benchmarks/fig-125-delta-wing-breakdown.md) — Equilateral delta wing at 20 degrees, Reynolds numbers 5000 and 10,000: breakdown moves upstream.
+* [Axisymmetric laminar Taylor vortices](/benchmarks/fig-127-taylor-vortices-wide.md) — Inner cylinder at 9.1 times critical, radius ratio 0.727, impulsive start.
+* [Taylor vortices in a narrow gap](/benchmarks/fig-128-taylor-vortices-narrow.md) — Radius ratio 0.896: axisymmetric at 1.16 times critical, wavy at 8.5, turbulent vortices at 1625.
+* [Taylor vortices between spheres](/benchmarks/fig-129-spherical-taylor-vortices.md) — Concentric spheres, ratio 0.95, inner rotating at Reynolds number 7600: vortices near the equator.
+* [Spiral turbulence](/benchmarks/fig-130-spiral-turbulence.md) — Counter-rotating cylinders at outer Re 10,000 and inner 4200: alternating laminar and turbulent spirals.
+* [Spiral vortices on a spinning disk](/benchmarks/fig-132-spinning-disk.md) — 40 cm disk at 1800 rpm in air: about 32 spiral vortices at transition.
+* [Spiral vortices on a spinning sphere](/benchmarks/fig-133-spinning-sphere.md) — 25 cm sphere at 1500 rpm in air: spirals in the transition region.
+* [Spiral vortices on a spinning cone in a stream](/benchmarks/fig-134-spinning-cone.md) — Cone of 15 degrees semi-vertex angle, 20 cm base, 700 rpm in 2.9 m/s air: lacy spirals.
+* [Waves and spirals on a spinning body](/benchmarks/fig-135-spinning-body-mixed-modes.md) — Spinning body at length Reynolds number about one million and spin ratio 0.61: two modes superposed.
+* [Convection in a rotating cylinder](/benchmarks/fig-136-rotating-dishpan.md) — Water 4 cm deep in a rotating pan heated at the rim with 150 W: jets and irregular vortices.
+* [Convection in a rotating annulus, five waves](/benchmarks/fig-137-rotating-annulus-fluctuation.md) — Heated annulus at 0.50 per second: five-wave system with a 16-revolution fluctuation.
+* [Baroclinic waves in an annulus](/benchmarks/fig-138-baroclinic-annulus.md) — Annulus of 5 and 10 cm diameters, core 15 degrees warmer, 2.5 rad/s: four waves.
+* [Convection rolls in a box](/benchmarks/fig-139-rayleigh-benard-box.md) — Silicone oil in a 10:4:1 box heated from below: uniform, non-uniform, and rotating.
+* [Circular convection cells](/benchmarks/fig-140-circular-convection-rolls.md) — Silicone oil under a cooled plate, heated at 2.9 times critical: circular rolls; and with a hotter rim.
+* [Bénard convection, hexagons](/benchmarks/fig-141-benard-hexagons.md) — Silicone oil layer 1 mm deep heated below, free surface: hexagonal cells magnified 25 times.
+* [Defects in a hexagonal Bénard pattern](/benchmarks/fig-142-benard-hexagon-defects.md) — Hexagons in oil of 0.5 cm²/s on a heated plate with a dent: diamond cells.
+* [Instabilities in a momentarily heated layer](/benchmarks/fig-143-heated-layer-instabilities.md) — Freon between plates heated from below for a moment: plume instability, boundary-layer instability, turbulence.
+* [Secondary instability on a concave wall](/benchmarks/fig-144-gortler-secondary.md) — Tollmien–Schlichting-type waves between Görtler vortices, seen by hydrogen bubbles.
+* [Kelvin–Helmholtz instability in a tilted tube](/benchmarks/fig-145-kelvin-helmholtz-tilted-tube.md) — Water over brine in a tube tilted six degrees: rolls after a few seconds.
+* [Kelvin–Helmholtz instability of two streams](/benchmarks/fig-146-kelvin-helmholtz-streams.md) — Two water streams forced at the most unstable frequency and at half of it.
+* [Waves on a thin liquid sheet](/benchmarks/fig-147-liquid-sheet-waves.md) — Thinning water sheet from a vibrated fan nozzle: exponential growth, complex waves, drops.
+* [Breakup of drops in an air stream](/benchmarks/fig-148-drop-breakup.md) — Water drops at 969, 1528 and 1622 microseconds, Weber number 32.5: umbrella breakup.
+* [Breakup of a vibrated liquid sheet](/benchmarks/fig-149-liquid-sheet-breakup.md) — Flat laminar water sheet from a nozzle oscillated axially at resonance.
+* [Cellular pattern in a rotating horizontal cylinder](/benchmarks/fig-150-rotating-horizontal-cylinder.md) — Partly filled horizontal cylinder: fingers at regular spacing that rise with the wall and fall back.
+
 ## 10. Shock waves
 
 * [Normal shock in a supersonic nozzle at $\mathrm{Ma}=1.5$](/benchmarks/fig-225-normal-shock-in-nozzle.md) — A normal shock in a nozzle at Mach 1.5, with weak oblique waves from tape strips on the walls ending at it.

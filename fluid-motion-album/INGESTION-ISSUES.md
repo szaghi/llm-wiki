@@ -54,3 +54,12 @@ the normative record.
 * **Figures 87, 89 and 94:** printed values cross-check (Reynolds number from
   speed, length and water; normal Mach number).
 * **Figure 88/89** do not name the visualization technique.
+
+## Chapter 5, Instability
+
+* **Figure 136:** 30 revolutions per second is impossible for an open pan
+  4 cm deep (17 m rise of the free surface); the 19.5 cm "diameter" equals the
+  19.5 cm outer radius of figure 137. Recorded as printed, marked as slips.
+* **Figure 137:** the unit of 0.50 per second is ambiguous.
+* **Figure 103** cites no work; the credit is to the photographers.
+* **Figures 112, 113, 115, 129:** the Reynolds number is not defined.

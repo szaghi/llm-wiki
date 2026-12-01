@@ -2,6 +2,8 @@
 
 ## 2026-12-01
 
+* **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), chapter 5**: instability.
+  * **Benchmarks (41):** the cases of figures 102–150, in the [benchmark index](/benchmarks/index.md).
 * **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), chapter 4**: vortices.
   * **Benchmarks (20):** the cases of figures 75–101, in the [benchmark index](/benchmarks/index.md).
 * **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), chapter 3**: separation.
