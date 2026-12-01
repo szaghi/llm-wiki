@@ -179,6 +179,24 @@ specified, B closable, C needs the cited work, D qualitative only.
 * [Bores on the River Severn](/benchmarks/fig-199-tidal-bores.md) — Turbulent bore over about 20 cm of water and undular bore in a river about 2 m deep.
 * [Wave pattern of a ship](/benchmarks/fig-201-ship-wave-pattern.md) — Kelvin wedge of 19½ degrees behind a ship, effective origin one ship length ahead of the bow.
 
+## 8. Natural convection
+
+* [Cooling of a cylinder in a channel stream](/benchmarks/fig-202-heated-cylinder-stream.md) — Heated 1-inch cylinder in laminar channel flow of air at Reynolds number 120: isotherms and separated wake.
+* [Plane plume from a heated wire](/benchmarks/fig-203-plume-wire.md) — Wire 6 inches long in air: fringes of 4.4 °C, width growing as the two-fifths power of height.
+* [Free convection from a vertical plate](/benchmarks/fig-204-vertical-plate-convection.md) — Uniformly heated vertical plate in air, Grashof number about five million at 0.1 m.
+* [Free convection from a vertical foil](/benchmarks/fig-205-vertical-foil-convection.md) — Electrically heated foil in nitrogen at 17 atmospheres: uniform flux, growth with the one-fifth power.
+* [Free convection from a horizontal cylinder](/benchmarks/fig-206-horizontal-cylinder-convection.md) — Cylinder of 6 cm, 9 °C above air, Grashof number 30,000: layers merging into a plume.
+* [Streamlines at the top of a heated cylinder](/benchmarks/fig-207-cylinder-plume-merging.md) — Particles in water show the layers from both sides meeting without visible separation.
+* [Convection between concentric cylinders](/benchmarks/fig-208-concentric-cylinders.md) — Outer diameter three times the inner, Grashof number 120,000; isotherms at ratio 3.14, 122,000.
+* [Convection under a heated plate](/benchmarks/fig-210-heated-plate-below.md) — Air under a 10 cm heated plate, Grashof number 3.3 million: 2.6 °C per fringe.
+* [Plumes of three heated cylinders](/benchmarks/fig-211-three-cylinders-plume.md) — Three horizontal heated cylinders in air, plume wrapping the layer of the next.
+* [Interaction of two plumes](/benchmarks/fig-212-two-plumes.md) — Plumes of two parallel heated wires (18 cm long, 7.2 cm apart) that merge.
+* [Impulsively heated vertical foil](/benchmarks/fig-213-impulsive-foil.md) — Foil 0.013 mm thick heated suddenly in air at 17 atmospheres, frames from 1/2 to 7 s.
+* [Instability in convection from a plate](/benchmarks/fig-214-vertical-plate-instability.md) — Ribbon in the layer on a foil in nitrogen at 16 atmospheres: 11.5 Hz damped, 3 Hz amplified.
+* [Instability of a plane plume](/benchmarks/fig-215-plume-instability.md) — Plume in air from a wire 6 inches long, forced at 3.6 Hz: amplified disturbances.
+* [Axisymmetric plume](/benchmarks/fig-216-axisymmetric-plume.md) — Steady laminar plume over a 0.5 mm diffusion flame in air.
+* [Starting plumes, Prandtl 21 and 7](/benchmarks/fig-217-starting-plumes.md) — Plumes of 1 cal/s in sodium carbonate solution and in 0.1 percent saline: spiral cap at Prandtl 21, none at 7.
+
 ## 10. Shock waves
 
 * [Normal shock in a supersonic nozzle at $\mathrm{Ma}=1.5$](/benchmarks/fig-225-normal-shock-in-nozzle.md) — A normal shock in a nozzle at Mach 1.5, with weak oblique waves from tape strips on the walls ending at it.

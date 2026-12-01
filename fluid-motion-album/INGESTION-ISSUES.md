@@ -78,3 +78,10 @@ the normative record.
   (2.3 m) it is 26.
 * **Figures 194–195** give opposite directions of travel.
 * **Figure 201:** the printed 19½ degrees agrees with $\arcsin(1/3)$.
+
+## Chapter 8, Natural convection
+
+* **Figure 206:** the printed Grashof number (30,000) fits the radius
+  (33,000), not the diameter (270,000): the length is not stated.
+* **Figure 204:** "uniformly heated" leaves open isothermal or uniform flux.
+* **Figure 213** labels read on the scan.
