@@ -133,6 +133,10 @@ def sync_bundle(bundle: Bundle, out: Path, root: Path = ROOT) -> dict:
         for m in PAGE_LINK.finditer(body):
             if m.group(1) != node_id:
                 edges.add(tuple(sorted((node_id, m.group(1)))))
+    # the bundle's own drawings travel with its pages: the build of a bundle part has no public directory
+    for svg in sorted((wiki / "figures").glob("*.svg")):
+        (dest / "figures").mkdir(exist_ok=True)
+        shutil.copyfile(svg, dest / "figures" / svg.name)
     bib = wiki / "bibliography.bib"
     if bib.is_file():
         public = out / "public" / "bundles" / bundle.slug

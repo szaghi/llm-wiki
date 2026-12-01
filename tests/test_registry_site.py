@@ -80,3 +80,21 @@ def test_overlaps_between_bundles(repo: Path) -> None:
     assert len(pair["sharedSources"]) == 1
     (concept,) = pair["sharedConcepts"]
     assert concept["samePage"] and "foo" in concept["names"]
+
+
+def test_site_sync_publishes_figures(repo: Path) -> None:
+    out = repo / "docs"
+    figures = repo / "mini" / "wiki" / "figures"
+    figures.mkdir()
+    (figures / "a.svg").write_text("<svg/>", encoding="utf-8")
+    page = repo / "mini" / "wiki" / "methods" / "foo.md"
+    page.write_text(page.read_text(encoding="utf-8") + "\n![Setup](/figures/a.svg)\n", encoding="utf-8")
+    assert site_sync.main(["site_sync.py", str(out)], root=repo) == 0
+    published = out / "bundles" / "mini" / "figures"
+    assert (published / "a.svg").read_text(encoding="utf-8") == "<svg/>"
+    text = (out / "bundles" / "mini" / "methods" / "foo.md").read_text(encoding="utf-8")
+    assert "![Setup](/bundles/mini/figures/a.svg)" in text
+    (figures / "a.svg").unlink()
+    page.write_text(page.read_text(encoding="utf-8").replace("![Setup](/figures/a.svg)", ""), encoding="utf-8")
+    assert site_sync.main(["site_sync.py", str(out)], root=repo) == 0
+    assert not published.exists()

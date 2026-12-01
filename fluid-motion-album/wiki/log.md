@@ -1,0 +1,10 @@
+# Directory Update Log
+
+## 2026-12-01
+
+* **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), chapter 10 (pilot)**:
+  Van Dyke (1982), *An Album of Fluid Motion*. Bundle scaffolded (D34).
+  * **Benchmarks (24):** the cases of figures 225–251, in the
+    [benchmark index](/benchmarks/index.md).
+  * **Bibliography:** the book's complete reference list, 126 works.
+  * **Deep lint** of the chapter's pages: numbers checked against the scan.

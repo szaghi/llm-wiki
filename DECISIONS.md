@@ -751,3 +751,45 @@ name's "structured" is the archive's, not a filter. The overlap with
 `curvilinear-metric-discretization` (metric identities, GCL) and with
 `overset-grid-methods` is left to the documentation site's computed
 overlaps; the bundle never links to another bundle (D12).
+
+## D34 — Album of fluid motion: a one-book exception (2026-12-01)
+
+**Decision (user):** Van Dyke's *An Album of Fluid Motion* (1982) is ingested
+as a catalogue of flow visualizations to be reproduced numerically, under
+rules of its own, in a bundle of its own (`fluid-motion-album`). The
+exception holds for this bundle only; the constitution is unchanged.
+
+**Copyright, the reason for the restrictions:** the book prints "Copyright ©
+1982 by Milton Van Dyke. All rights reserved." A US work published in
+1978–1989 with notice is protected for the author's life plus 70 years
+(Cornell copyright-term chart), and Van Dyke died in 2010. One notice covers
+the contributed photographs of a collective work (17 USC 404(a)). That copies
+circulate online is not a licence, and this repository is public. The bundle
+therefore takes facts, never the photographs or the wording of the legends.
+Automatic vectorization was tested (openvector) and rejected: on the one
+plate that completed, the trace reproduced the photograph. This is not legal
+advice.
+
+**What departs from the constitution:**
+- *Granularity:* a page per case (a figure, or figures sharing a setup); the
+  no-stubs rule is suspended for case pages.
+- *Atomicity:* one source is ingested in chapter chunks. The Source page
+  exists from the first chunk and states its coverage, so that "a Source page
+  exists" does not claim the book complete.
+- *Families:* the eleven chapters are tags and index sections, not
+  subfolders, because `tools/bundles.py` counts pages non-recursively.
+
+**Reading the scan:** it has no text layer. PaddleOCR-VL 1.6 and GLM-OCR,
+both local, read single-column crops located by PP-OCRv6; a number is
+accepted when both models and PP-OCR agree on it. Both models misread cut
+glyphs and share some errors, so the compiler reads every disagreement and
+every Greek symbol on the scan. The pilot (chapter 10) is read in full; a
+wrong number that passed the rule means that every later chapter is read in
+full too.
+
+**Drawings (user rulings on the pilot, 2026-12-01):** two sets of generated
+drawings, setup schematics and then hand-placed flow drawings, were rejected in
+review and removed. The case pages carry data only. Traces of the photographs
+are kept locally, outside the repository. `tools/site_sync.py` can publish
+`wiki/figures/*.svg` next to the generated pages (the build of a bundle part has
+no public directory, D28); no bundle uses it yet.

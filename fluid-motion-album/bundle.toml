@@ -1,0 +1,20 @@
+# Bundle card: the human-written part of the bundle registry (tools/bundles.py).
+# Counts and dates are derived from the wiki, never written here.
+title = "Album of fluid motion: a catalogue of flow visualizations"
+summary = "A catalogue of the flow visualizations of Van Dyke's An Album of Fluid Motion (1982), compiled for numerical reproduction: for each case the phenomenon, geometry, fluid, conditions as printed and in dimensionless form, visualization technique and its numerical counterpart, features to reproduce, and what the legend leaves unspecified. No photograph of the book is reproduced."
+# Layer-1 archive of the bundle's PDF (read-only), used by tools/worklist.sh
+corpus = "~/papers/mosaic/fluid-motion-album"
+keywords = [
+  "flow visualization",
+  "schlieren",
+  "shadowgraph",
+  "interferogram",
+  "streaklines",
+  "Van Dyke album",
+  "validation case",
+  "numerical schlieren",
+  "shock reflection",
+  "vortex shedding",
+  "instability",
+  "natural convection",
+]

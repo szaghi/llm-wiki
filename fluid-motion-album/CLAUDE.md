@@ -1,0 +1,56 @@
+# Bundle law — fluid-motion-album
+
+Domain: the flow visualizations collected in M. Van Dyke, *An Album of Fluid
+Motion* (Parabolic Press, 1982; the scan is the fourth printing, 1988),
+compiled as a catalogue of cases to reproduce numerically. The bundle holds
+one ingested book and is an exception to the ingestion rules, recorded in
+`DECISIONS.md` D34 and valid here only.
+
+It is a standalone second brain, independent of every other bundle and
+agnostic of every other repository (`DECISIONS.md` D12, D17).
+
+## Corpus
+
+- Archive: `~/papers/mosaic/fluid-motion-album/an-album-of-fluid-motion-van_dyke.pdf`
+  (read-only; Layer 1). An image-only scan: 177 pages, printed page = PDF page.
+- Text of the legends: local OCR output in `~/papers/mosaic/fluid-motion-album-ocr/`
+  (outside the repository: it holds the legends verbatim).
+
+## Copyright rules (binding)
+
+- **No photograph of the book enters the repository**, in any form: not the
+  scan, a crop, a trace or a vectorization.
+- **No legend is copied.** Facts (geometry, conditions, technique) are
+  restated in the page's fields; features are described in our own words.
+- **No drawings.** The case pages carry data only (user ruling, D34).
+
+## Case pages
+
+One `Benchmark` page per **case**: one figure, or several that share a
+setup, or a sequence. Every figure 1–279, and each unnumbered figure of the
+front matter, belongs to exactly one case page. File name `fig-NNN-<slug>.md`,
+NNN the case's first figure. Body sections, in order: the opening paragraph,
+`# Setup`, `# Conditions`, `# Visualization`, `# Features to reproduce`,
+`# Gaps`, `# Citations`. No-stub and granularity rules are suspended for
+case pages.
+
+- **Families** are the book's eleven chapters. The frontmatter tag
+  `family-NN-<name>` states the family, and `benchmarks/index.md` is
+  sectioned by family.
+- **Provenance** of every value: `printed` (legend or label), `derived` (the
+  formula is on the page), `measured` (read off the photograph, with its
+  uncertainty), `missing`. Nothing is filled in from memory. Conditions are
+  given as printed and then in SI. Van Dyke's convention that the Reynolds
+  number is based on diameter applies only where the legend is silent.
+- **Grade** (tag `grade-a` … `grade-d`): **A** fully specified by the legend;
+  **B** closable by a measurement or a stated choice; **C** needs the cited
+  work; **D** qualitative only, or not recoverable.
+
+## Bundle specifics
+
+- Ingestion is one source in chapter chunks (D26, D34). The Source page
+  states its coverage in `# Coverage` until all chapters are in.
+- Notation registry: [`wiki/notation.md`](wiki/notation.md).
+- Issues file: [`INGESTION-ISSUES.md`](INGESTION-ISSUES.md).
+- Lint: `python3 tools/lint_okf.py fluid-motion-album/wiki`; it must pass.
+- Commits: `docs(fluid-motion-album): ingest chapter N: <title>`.

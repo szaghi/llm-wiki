@@ -1,0 +1,23 @@
+# Ingestion issues — fluid-motion-album
+
+Reviewer's digest, by chapter. The `# Gaps` sections of the case pages stay
+the normative record.
+
+## Chapter 10, Shock waves (pilot, 2026-12-01)
+
+* **OCR gate.** All 49 legend crops were read on the scan before the OCR
+  output was opened. 112 numbers passed the acceptance rule (both models and
+  PP-OCR agree on the value) and none was wrong. Three crops were flagged:
+  143-00 (a power of ten), 151-00 and 151-01 (hand-lettered Mach numbers).
+* **Figure 227:** the printed turning of 22.5 degrees at Mach 1.96 exceeds
+  the attached-shock limit of 22.27 degrees ($\gamma=1.4$). Recorded as a gap,
+  not corrected.
+* **Figure 231** is $0.8^\circ$ below detachment, so it is sensitive to the
+  Mach number.
+* **Low-resolution readings** of two wedge angles (figures 238 and 241) are
+  marked `measured` with their uncertainty. Confirm them before a simulation.
+* **Human decisions.** Grade limits: 231, 234 and 228 are graded A for
+  inviscid flow, although no length or Reynolds number is printed. 248 is D:
+  its profile is not stated.
+* **Drawings.** Two sets were rejected in review and removed: the pages carry
+  data only.
