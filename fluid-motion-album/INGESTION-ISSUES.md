@@ -101,3 +101,8 @@ the normative record.
 * **Figures 257–258:** the angle of figure 257 is read as semi-vertex.
 * **Figures 252, 255** are qualitative; their models are unknown.
 * **Figure 276:** the printed Mach number agrees with the pressure ratio.
+
+## Front matter
+
+* The picture of 1893 mentioned in the frontispiece legend is not in the scan.
+* The pictures on pages 1 and 5 and on the back cover carry no legend.

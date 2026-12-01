@@ -2,6 +2,8 @@
 
 ## 2026-12-01
 
+* **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), front matter**: front matter.
+  * **Benchmarks (3):** the unnumbered figures, in the [benchmark index](/benchmarks/index.md).
 * **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), chapter 11**: supersonic flow.
   * **Benchmarks (27):** the cases of figures 252–279, in the [benchmark index](/benchmarks/index.md).
 * **Ingest [van-dyke-1982](/sources/van-dyke-1982.md), chapter 9**: subsonic flow.

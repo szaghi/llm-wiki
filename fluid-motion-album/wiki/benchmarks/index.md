@@ -3,6 +3,12 @@
 One page per case of the book, sectioned by its eleven families. Grades: A fully
 specified, B closable, C needs the cited work, D qualitative only.
 
+## Front matter
+
+* [Mach's photograph of a bullet, 1888](/benchmarks/front-mach-bullet-1888.md) — Schlieren of a brass bullet with its bow shock, Prague 1888.
+* [Kármán street at $\mathrm{Re}=300$](/benchmarks/front-karman-street-re-300.md) — Smoke filaments behind a cylinder at Reynolds number about 300, near the upper limit of stability.
+* [Cylinder through a supersonic turbulent layer](/benchmarks/front-cylinder-supersonic-turbulent-layer.md) — Cylinder of 3.8 cm by 10 cm on a tunnel window at Mach 2.50 in a 2.2 cm turbulent layer: bow shock, horseshoe vortices.
+
 ## 1. Creeping flow
 
 * [Hele-Shaw flow around a circle](/benchmarks/fig-001-hele-shaw-circle.md) — Plane potential-flow streamlines around a circle, obtained in a Hele-Shaw cell with a 1 mm gap.
