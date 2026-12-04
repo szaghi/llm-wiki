@@ -54,7 +54,8 @@ every page — then follow the reading guide.
    divergence by itself, so each MHD use pairs it with one of the above.
    The same holds for the hydrodynamic building blocks beneath them: the
    [Roe](/methods/roe-solver.md), [HLL](/methods/hll-solver.md) and
-   [HLLD](/methods/hlld-solver.md) Riemann solvers, the [CTU](/methods/corner-transport-upwind.md)
+   [HLLD](/methods/hlld-solver.md) Riemann solvers (with
+   [isothermal HLLD](/methods/isothermal-hlld-solver.md)), the [CTU](/methods/corner-transport-upwind.md)
    integrator, [SSP Runge–Kutta](/methods/ssp-runge-kutta.md) time
    stepping and the [TVD](/properties/total-variation-diminishing.md)
    property.

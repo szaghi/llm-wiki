@@ -38,6 +38,10 @@ other repository (see `DECISIONS.md` D12).
 
 ## Status
 
+**Mignone (2007) staged 2026-12-04:** isothermal HLLD, at the user's
+request (124 sources). New page methods/isothermal-hlld-solver. No
+contradiction opened. Deep lint: 1 ingestion since #11.
+
 **Frontier batch 4b staged 2026-10-13:** devore-1991, balsara-1998-b,
 orszag-tang-1979, kreiss-scherer-1974, berger-oliger-1984, miyoshi-kusano-2005
 (user downloads); 123 sources. New page methods/hlld-solver. One new Open

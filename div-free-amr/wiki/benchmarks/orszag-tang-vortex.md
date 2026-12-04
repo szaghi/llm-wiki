@@ -5,7 +5,7 @@ description: "Compressible 2D MHD vortex on a periodic box that steepens into in
 status: established
 aliases: [Orszag-Tang, OT vortex]
 tags: [benchmark, divergence-constraint, mhd, positivity]
-timestamp: 2026-10-13T00:00:00Z
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # Orszag–Tang vortex
@@ -79,6 +79,17 @@ CT update for Orszag–Tang among other problems (ApJ §4).
   gas-to-rms-magnetic pressure ratio 10/3, shown at $t = 3.0$. Being
   isothermal, it has no $\gamma$: an exception to the compressible
   parameters stated above.
+* **A second isothermal variant** ([Mignone (2007)](/sources/mignone-2007-b.md)
+  §4.4, eqs. 45–46), introduced because, Mignone states, Balsara's
+  set-up does not give the sound speed's value: sound speed 2, velocity $(-\sin y, \sin x)$ times the
+  sound speed, field $(-\sin y, \sin 2x)$ times the sound speed times
+  $\sqrt{3/5}$, unit density, periodic $[0, 2\pi]^2$, so the
+  thermal-to-magnetic pressure ratio is 10/3; shown at $t = 1.5$ and $3$.
+  With [isothermal HLLD](/methods/isothermal-hlld-solver.md) or Roe and
+  flux-CT, a central magnetic island ("O" point) forms by $t = 3$; HLL needs
+  at least twice the resolution to show it, and no solver shows it on
+  coarse enough grids. Mignone speculates the island is numerically induced
+  and leaves it open.
 
 *Compiler reading:* the forms have the same dimensionless parameters.
 Their times are in different units, so failure times quoted below are
@@ -193,3 +204,4 @@ and the face-based scheme summarized in
 19. [Orszag & Tang (1979)](/sources/orszag-tang-1979.md), §§2–4, eqs. 1–3, 7, Figs. 1, 7.
 20. [Balsara (1998)](/sources/balsara-1998-b.md), §6.2.1, eqs. 6.1–6.2, Figs. 7–8.
 21. [Miyoshi & Kusano (2005)](/sources/miyoshi-kusano-2005.md), §6.2, Tables 1–2.
+22. [Mignone (2007)](/sources/mignone-2007-b.md), §4.4, eqs. 45–46, Fig. 9.

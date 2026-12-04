@@ -5,7 +5,7 @@ description: "Four-intermediate-state HLL-type approximate Riemann solver for id
 status: established
 aliases: [HLLD, multi-state HLL solver]
 tags: [riemann-solver, godunov, mhd, shock-capturing, positivity, upwind-emf]
-timestamp: 2026-10-13T00:00:00Z
+timestamp: 2026-12-04T00:00:00Z
 ---
 
 # HLLD Riemann solver
@@ -82,6 +82,18 @@ resolves isolated discontinuities exactly, not slow shocks.
   (§§6–7). [Stone et al. (2008)](/sources/stone-2008.md) give the same
   ranking: "about as accurate as Roe and much faster".
 
+## Isothermal variant
+
+With an isothermal equation of state there is no entropy wave, and the same
+constant-fan assumption gives three intermediate states instead of four.
+[Mignone (2007)](/sources/mignone-2007-b.md) closes the otherwise
+overdetermined system with HLL-averaged density, normal momentum and their
+fluxes, and a fan velocity equal to the HLL mass flux over the HLL density;
+the Alfvén speeds take the form above with the fan density. See
+[isothermal HLLD Riemann solver](/methods/isothermal-hlld-solver.md). At
+$B_n = 0$ this variant, unlike HLLD, does not resolve the density jump of the
+tangential discontinuity.
+
 ## Divergence constraint
 
 In 1D the constraint is a constant $B_n$. Miyoshi & Kusano leave CT with
@@ -106,3 +118,4 @@ coupling:
 1. [Miyoshi & Kusano (2005)](/sources/miyoshi-kusano-2005.md), §§5–7, eqs. 38–67, 88–100, Tables 1–2.
 2. [Mignone & Del Zanna (2021)](/sources/mignone-2021.md), §§5–6, eqs. 44–45.
 3. [Stone et al. (2008)](/sources/stone-2008.md), §4.3.
+4. [Mignone (2007)](/sources/mignone-2007-b.md), §3.

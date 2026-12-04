@@ -1,5 +1,30 @@
 # Directory Update Log
 
+## 2026-12-04
+
+* **Ingested [Mignone (2007)](/sources/mignone-2007-b.md)** (isothermal HLLD),
+  at the user's request; 124 sources.
+  * **Corpus:** copied from `~/papers/re-download/mignone-2007.pdf` to
+    `~/papers/mosaic/div-free-amr/2007-JCP-Mignone-101016jjcp200701033.pdf`;
+    the download was left in place.
+  * **Created** [isothermal HLLD Riemann solver](/methods/isothermal-hlld-solver.md):
+    a substantive named contribution, with Mignone & Del Zanna (2021)
+    Appendix A as a second source agreeing on the fan velocity, fan density
+    and Alfvén speeds.
+  * **Updated** [HLLD Riemann solver](/methods/hlld-solver.md) (isothermal
+    variant section), [Orszag–Tang vortex](/benchmarks/orszag-tang-vortex.md)
+    (Mignone's isothermal set-up and the central magnetic island), the
+    methods and sources indexes and the root index.
+  * **Bibliography:** 16 cited works, all already present; `mignone-2007-b`
+    added to their `citedby`; `kim-1999` gains its title from this
+    reference list. Key `mignone-2007-b` kept (`mignone-2007` is PLUTO).
+  * **Printed slips recorded** on the Source page: eq. 39's minimum for the
+    right speed, the denominator locator "Eqs. (29)–(32)", the duplicated
+    reference number [2].
+  * No contradiction opened. Registry unchanged (signal speeds, fan states
+    and the isothermal sound speed stay in words, as for HLLD). Deep lint:
+    1 ingestion since #11.
+
 ## 2026-10-13
 
 * **Human rulings (fiat, 2026-10-13).** The AMR entry of
