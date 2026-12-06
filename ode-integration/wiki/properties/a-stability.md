@@ -5,7 +5,7 @@ description: "Linear stability classes of one-step and linear multistep methods:
 status: established
 aliases: [A-stable, L-stable, A(alpha)-stability, L(alpha)-stability, strong A-stability, strongly A-stable, B-stability, algebraic stability, unconditional linear stability, unconditionally stable, absolute stability, stability angle]
 tags: [stability, stiff, implicit, runge-kutta]
-timestamp: 2026-10-29T18:13:00Z
+timestamp: 2026-12-06T12:00:00Z
 ---
 
 # A-, L-, A(α)- and algebraic stability
@@ -310,6 +310,23 @@ with the matrix $(b_ia_{ij}+b_ja_{ji}-b_ib_j)$. The sources use it as follows:
   (§1.1). See [relaxation Runge–Kutta methods](/methods/relaxation-runge-kutta.md).
 * **No algebraically stable ESDIRK of stage order 2.** Kennedy & Carpenter (2003, §3) state,
   citing Spijker, that an ESDIRK cannot be algebraically stable once stage order 2 is allowed.
+* **Negative eigenvalues as a design measure for additive methods.**
+  [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) (§2.4, Eqs. (20)–(22)) use, after
+  Araújo et al., the symmetric $Ns\times Ns$ matrix of an $N$-additive method with blocks
+  $\mathcal M^{\{\mu,\nu\}}_{ij}=b^{\{\nu\}}_ia^{\{\mu\}}_{ij}+b^{\{\mu\}}_ja^{\{\nu\}}_{ji}-b^{\{\nu\}}_ib^{\{\mu\}}_j$
+  (page-local $\mathcal M$, the registry reserving $M$ for the mass matrix), and Yue et al.'s
+  internal algebraic-stability matrix of stage $i$ of the implicit part,
+  $(\mathcal M^{(i)}_{\mathrm{int}})_{jk}=a_{ij}a_{jk}+a_{ik}a_{kj}-a_{ij}a_{ik}$. With shared
+  $b$ the diagonal block $\mathcal M^{\{\mathrm I,\mathrm I\}}$ is the matrix above for the
+  implicit tableau *(compiler observation)*. Since their ESDIRKs cannot be algebraically
+  stable, they minimize the negative eigenvalues of $\mathcal M^{\{\mathrm I,\mathrm I\}}$,
+  $\mathcal M^{\{\mathrm I,\mathrm E\}}$ and $\mathcal M^{(i)}_{\mathrm{int}}$, calling it
+  "desirable" and "prudent", in place of maximizing absolute monotonicity. The tabulated
+  minima range from $-0.30$ (ESDIRK of ARK5(4)8L[2]SA$_2$) and $-0.38$ (ARK4(3)7L[2]SA$_1$)
+  through $-10.7$ (the 2003 fifth-order pair) to $-112.1$ for the SDIRK of Calvo et al.'s LIRK4
+  (Tables 5–7; the 2003 value is reproduced from the 2003 coefficients, *compiler check*). The
+  paper calls the 2019 SDIRKs "far less nonlinearly unstable" than LIRK4's (§6.1); a link from the
+  eigenvalues to measured behaviour is asserted, not tested.
 * Gauss–Legendre and Lobatto IIIC are B-stable (Farrell et al. (2021), §3.2);
   algebraic stability of collocation methods gives $L^2$-stability of the
   corresponding Padé schemes (Sun et al. (2022), §1).
@@ -376,6 +393,7 @@ with the matrix $(b_ia_{ij}+b_ja_{ji}-b_ib_j)$. The sources use it as follows:
 
 - [Dahlquist (1963)](/sources/dahlquist-1963.md) — §1, p. 29 (definition, motivation); §2 (Lemma 2.1, Thms. 2.1–2.2, RK4, pp. 30–33); note added in proof (p. 43).
 - [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md) — read as NASA/TM-2001-211038: §1 (BDF L($\alpha$)), §3 (algebraic stability of ESDIRK), §3.1.2 (Eqs. (29), (31), I-stability, additive L-stability), App. B.
+- [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) — §1, §2.4 (Eqs. (20)–(22)), §6.1, Tables 5–7.
 - [Ascher et al. (1997)](/sources/ascher-1997.md) — §2.4–2.8 (damping of the implicit DIRKs), §5 (Table 1).
 - [Ketcheson (2019)](/sources/ketcheson-2019.md) — arXiv v1: §1.1 (Eqs. (7)–(8), algebraic stability, explicit methods), §3.1 (E-polynomial).
 - [Farrell et al. (2021)](/sources/farrell-2021.md) — §2.1 (A-, L-, B-stability, Dahlquist barrier, heuristics), §3.2 (collocation families, Lobatto IIIC tableau), §4.3.

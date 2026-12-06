@@ -5,7 +5,7 @@ description: "Order reduction is the drop of the observed convergence rate of a 
 status: established
 aliases: [stiff order reduction, stiff order]
 tags: [order-reduction, stiff, runge-kutta, stage-order, dae]
-timestamp: 2026-10-29T18:13:00Z
+timestamp: 2026-12-06T12:00:00Z
 ---
 
 # Order reduction
@@ -134,6 +134,22 @@ IMEX ARK$_2$ methods". On their reacting-flow problem the algebraic variable sho
 reduction with little effect on the global $L_2$ error (§8.3b, Fig. 13). See
 [Kennedy–Carpenter ARK methods](/methods/kennedy-carpenter-ark-methods.md) and
 [IMEX linear multistep methods](/methods/imex-linear-multistep-methods.md).
+[Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) return to the question with twelve
+fourth- and fifth-order IMEX pairs on [Kaps' problem](/benchmarks/kaps-problem.md) and the
+Van der Pol oscillator. Citing Boscarino's error analysis of IMEX Runge–Kutta methods
+(Theorem 3.2), they "anticipate" global errors $h^4+\varepsilon h^2$ in the differential and
+$h^3+\varepsilon h$ in the algebraic variable for all of them (§5.2), the forms the 2003
+paper measured for its fourth- and fifth-order pairs, which places the fourth-order behaviour of
+the fifth-order pair within that analysis *(compiler observation)*. Their measurements: imposing
+$C(2)$ on the later stages of an SDIRK (stage order 1) raises the algebraic-variable rate on
+Kaps' problem from 2 (LIRK4) to 3 as $\varepsilon\to0$ (§6.1, Fig. 2); Boscarino's DAE
+condition on the implicit part ([differential-algebraic equations](/definitions/differential-algebraic-equation.md))
+may give a small gain in the algebraic variable at order 4 (Fig. 5), and the fifth-order pair
+that satisfies it improves clearly on the 2003 one, which the authors attribute jointly to the
+condition and to differences in internal and nonlinear stability (Figs. 8–10);
+Van der Pol "causes the most aggressive order reduction" of the algebraic variables (§6.2,
+Figs. 11–12). They name "the stage-order limitations of the ESDIRK and ERK methods" as the
+"fundamental obstacle" to better pairs (§7).
 [Ascher et al. (1997)](/sources/ascher-1997.md) (§1) state, citing Hairer & Wanner, that "the
 effective order of DIRK schemes drops to 1 for very stiff ODEs", so they do not expect their
 IMEX Runge–Kutta schemes to compete with SBDF when the stiff term dominates, and they recall the
@@ -289,6 +305,7 @@ DC4 show order 0 down to $h=7.5\times10^{-6}$ (Tables 6.1, 6.5, 6.6).
 | worst case 2 for ETD4RK, 3 for Krogstad and Strehmel–Weiner, 1 for Lawson on the midpoint rule; at most 2 for $\phi_1$-only Rosenbrock-type methods (exp4) | semilinear parabolic, stiff-order analysis, no tests | Hochbruck & Ostermann 2010, Exs. 2.19, 2.25, 2.32 |
 | effective order 1 for DIRK methods | very stiff ODEs (as recalled from Hairer–Wanner) | Ascher et al. 1997, §1 |
 | observed $h^3+\varepsilon h^2$ / $h^2+\varepsilon h$ (differential / algebraic) for ARK3(2)4L[2]SA, $h^4+\varepsilon h^2$ / $h^3+\varepsilon h$ for ARK4(3)6L[2]SA; worst at $\varepsilon\approx h$; none for SBDF | singularly perturbed ODEs (Kaps, Van der Pol, Pareschi–Russo) | Kennedy & Carpenter 2003, §8.3a, Table 15 |
+| anticipated $h^4+\varepsilon h^2$ / $h^3+\varepsilon h$ (differential / algebraic) for stiffly accurate fourth- and fifth-order IMEX pairs, after Boscarino; observed algebraic rate 2 for LIRK4, 3 with $C(2)$ on the later SDIRK stages | singularly perturbed ODEs (Kaps, Van der Pol) | Kennedy & Carpenter 2019, §5.2, §6.1, Fig. 2 |
 | no order reduction observed for φ-order 3–6 exponential methods; slight reduction for EXPRB_5s4 | semilinear parabolic and advection–diffusion–reaction | Dallerit & Tokman 2025, §7, Figs. 1–4 |
 | first order for all higher-order schemes with the implicit–explicit partition; second order with the nonlinear partition | gray radiation transport, coarse mesh | Buvoli & Southworth 2025, §7.2, Fig. 7.3b |
 | about one order gained per iterator sweep at small stiffness parameter; reduced rates for parameters in $[10^{-4},10^{-2}]$ with the semi-implicit splitting | Van der Pol, FIMEX-Radau with $K$ sweeps | Buvoli & Southworth 2023, §6.2, Fig. 6 |
@@ -392,6 +409,9 @@ in $L^2$ only, and three-stage Radau IIA keeps full accuracy in both $L^2$ and $
   semi-implicit splitting and on the DG tests (§6.2–6.3); the statement is a design argument,
   not a demonstrated property. In an additive method the stage order of the implicit part
   alone does not settle the coupling errors *(compiler remark, not in the sources)*.
+- Kennedy & Carpenter (2019, §5.2) anticipate $h^3+\varepsilon h$ in the algebraic variable for
+  "all 12 methods", but their stage-order-1 LIRK4 shows rate 2 (Fig. 2), which they present as
+  expected (§6.1); the prediction fits the stage-order-2 and the $C(2)$-on-later-stages pairs.
 - Weak stage order is a remedy for linear problems; on nonlinear problems it gives
   partial improvement (Burgers: order 3) or none (Van der Pol), as detailed on
   [weak stage order](/definitions/weak-stage-order.md).
@@ -444,6 +464,7 @@ problem-dependent), would decide it.
 - [Saupe et al. (2025)](/sources/saupe-2025.md) — §2.1–2.2; arXiv v2.
 - [Hochbruck & Ostermann (2010)](/sources/hochbruck-2010.md) — §1, p. 212 (stiffness, stiff order); §2.3 p. 226, Thm. 2.17, Ex. 2.19; §2.4 Thm. 2.22, Ex. 2.25; §2.7 Ex. 2.32 (worst-case stiff orders); version of record.
 - [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md) — §8.3a (Figs. 8–12, Table 15), §8.3b (Fig. 13); read as NASA/TM-2001-211038.
+- [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) — §5.2 (Boscarino prediction), §6.1 (Figs. 2, 5, 8), §6.2 (Figs. 11–12), §7.
 - [Ascher et al. (1997)](/sources/ascher-1997.md) — §1 (DIRK effective order for very stiff ODEs; inflow boundary data).
 - [Curtiss & Hirschfelder (1952)](/sources/curtiss-1952.md) — §3, Eqs. (16), (19) (asymptotic errors of forward interpolation).
 - [Buvoli & Southworth (2023)](/sources/buvoli-2023.md) — arXiv v2: §1, §6.2 (Fig. 6), §6.3.1 (Fig. 8), §6.3.2 (Fig. 9), §7; supplement Figs. SM2–SM4.

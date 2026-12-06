@@ -5,7 +5,7 @@ description: "A Runge–Kutta method has order p iff its elementary weights equa
 status: established
 aliases: [order conditions, Butcher order conditions, rooted-tree order conditions, equations of condition, simplifying assumptions, B(ξ), C(η), D(ζ)]
 tags: [runge-kutta, order-conditions]
-timestamp: 2026-10-29T18:13:00Z
+timestamp: 2026-12-06T12:00:00Z
 ---
 
 # Runge–Kutta order conditions and simplifying assumptions
@@ -239,7 +239,10 @@ $\mathcal E_6$ with the opposite sign, so the two norms coincide, and Biswas et 
 *(compiler check, not in the sources)*.
 Kennedy & Carpenter (2003, §2.1.3, Eqs. (7)–(10)) call the same quantity $A^{(q+1)}$ (from
 Kennedy–Carpenter–Lewis) and extend it to additive methods by summing over all colorings
-of each tree. Zeroing single error terms buys order on subclasses: Dormand & Prince
+of each tree; the registry writes it $\mathcal A^{(p+1)}$ ([notation](/notation.md)).
+[Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) (§2.3, Eq. (10)) split it into the
+explicit, implicit and coupling contributions (page-local $\mathcal A_{\mathrm E}$,
+$\mathcal A_{\mathrm I}$, $\mathcal A_{\mathrm C}$) and tabulate each for their pairs. Zeroing single error terms buys order on subclasses: Dormand & Prince
 (p. 22) note that a vanishing bushy order-6 coefficient makes the fifth-order formula
 sixth order on quadrature problems $y'=f(t)$, and a vanishing tall-tree coefficient makes
 it sixth order on $y'=Ly+g$ with constant $L$, $g$.
@@ -314,6 +317,16 @@ order-3 starter and finisher (§2.3.2); see
   ($\gamma$ the diagonal entry), so the column assumption can be imposed on one tableau
   only, and with stiff accuracy ($c_s=1$) only on the explicit one (§3.1.1, Eq. (25)); see
   [Kennedy–Carpenter ARK methods](/methods/kennedy-carpenter-ark-methods.md).
+  Kennedy & Carpenter (2019, §2.2, Tables 2–4) restate the coupling counts with cumulative
+  totals 2, 15, 78, 350 at orders 4–7, and write the 17 order conditions to order 5 of each
+  tableau and the coupling conditions through the stage-order residuals $\tau^{(k)}$ of each
+  tableau ($C(\eta)$ makes $\tau^{(k)}=0$ for $k\le\eta$). Imposing $C(2)$ on implicit stages
+  $2,\dots,s$ and on explicit stages $3,\dots,s$, with $b_2=0$ to remove the one explicit
+  residual that cannot vanish, leaves at order 4 the quadrature conditions,
+  $b^\top\tau^{(3)}=0$ for each tableau and $(b^\top A^{\mathrm E})_2=(b^\top A^{\mathrm I})_2=0$,
+  through which alone the second-stage explicit residual enters, coupling included (Eqs. (27),
+  (30), Tables 3–4). They call this an "incomplete specification" of $C(2)$ and their tests on
+  SDIRK-based pairs favour it (§6.1).
 * **Partitioned methods with shared weights and abscissae.** When every
   partition $r$ uses its own matrix $A^{\{r\}}$ but all share $b$ and $c$, the
   conditions up to order 3 reduce to the classical ones, with
@@ -417,6 +430,7 @@ BSeries.jl ([BSeries.jl](/software/bseries-jl.md); Ketcheson & Ranocha (2023),
 - [Butcher (1964)](/sources/butcher-1964.md) — §1 (Eqs. (1)–(3), Table 1), §2 (statements $A$–$E$, Theorems 1–7), §3 (Theorems 8–10), §4 (error coefficients).
 - [Dormand & Prince (1980)](/sources/dormand-1980.md) — §1, Table 1 (conditions to order 6), §2 (Eqs. (2.2)–(2.6)), §3 (Eq. (3.1), error norms, quadrature and linear cases).
 - [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md) — §2.1.1–2.1.4 (Eqs. (5)–(13), Tables 1–4), §3.1.1 (Eq. (25)), App. A; read as NASA/TM-2001-211038.
+- [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) — §2.2 (Eq. (8), Tables 2–4), §2.3 (Eq. (10)), §6.1.
 - [Ketcheson (2019)](/sources/ketcheson-2019.md) — §2.1 (Eqs. (14), (17), Theorem 6); read as arXiv:1905.09847v1.
 - [Shu & Osher (1988)](/sources/shu-1988.md) — §II, pp. 9, 12 (recalled order–stage relation, condition count); read as ICASE Report 87-33.
 - [Buvoli & Southworth (2025)](/sources/buvoli-2025.md) — §4.1 (Def. 4.1, Eqs. (4.3)–(4.5)), Props. 4.3–4.4 and App. A, Table 4.3, Eqs. (4.13)–(4.15).

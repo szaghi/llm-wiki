@@ -5,7 +5,7 @@ description: "Additive Runge–Kutta methods integrate y' = fE + fI with an expl
 status: established
 aliases: [IMEX, ImEx, IMEX-RK, ImEx-ARK, ARK, additive Runge–Kutta, implicit-explicit Runge–Kutta, type I IMEX, type II IMEX, type CK, type ARS, globally stiffly accurate IMEX, AIMEX, accelerated IMEX, IMEX3,2]
 tags: [imex, runge-kutta, stiff, implicit, explicit, asymptotic-preserving]
-timestamp: 2026-10-29T18:13:00Z
+timestamp: 2026-12-06T12:00:00Z
 ---
 
 # IMEX and additive Runge–Kutta methods
@@ -258,6 +258,11 @@ coupling error only to first order; with one of the two, to second order; with b
 number of third-order methods with the same number of stages couple without coupling error.
 With both simplifications a 2-additive method has 2, 13, 63 and 272 coupling conditions at
 orders 4, 5, 6 and 7 (Table 4), in agreement with the two order-4 coupling conditions above.
+[Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) (§2.2) repeat the counts, with cumulative
+totals 2, 15, 78, 350 and none at order 3 or below, and simplify the order and coupling
+conditions to order 5 by imposing $C(2)$ on all implicit stages after the first and on all
+explicit stages after the second, with $b_2=0$ to cancel the one explicit residual that cannot
+vanish (Tables 2–4).
 An $N$-additive method has at most $Ns(s+1)$ independent coefficients (§2.1.2).
 
 ## Named methods in the sources
@@ -267,7 +272,9 @@ An $N$-additive method has at most $Ns(s+1)$ independent coefficients (§2.1.2).
   and ARK4(3)7L[2]SA1 (Reynolds et al. 2023, §2.2). The first three are constructed in
   Kennedy & Carpenter (2003, §4–6, App. D), with shared $b$, $\hat b$, $c$, an L-stable,
   stiffly accurate, stage-order-2 ESDIRK and error-free coupling to full order; ARK4(3)7L[2]SA1
-  is not in that paper. Coefficients, design conditions and tests are on
+  is not in that paper but in [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) (§3.2.3),
+  which also gives the fifth-order ARK5(4)8L[2]SA$_2$ and seven further fourth- and fifth-order
+  pairs of the class. Coefficients, design conditions and tests are on
   [Kennedy–Carpenter ARK methods](/methods/kennedy-carpenter-ark-methods.md). The ESDIRK part of
   ARK5(4)8L[2]SA is ARKODE's default fifth-order DIRK, used for reference
   solutions. ARK3(2)4L[2]SA, with diagonal $\gamma=\frac{1767732205903}{4055673282236}\approx0.4358665215$
@@ -279,7 +286,24 @@ An $N$-additive method has at most $Ns(s+1)$ independent coefficients (§2.1.2).
   $\gamma$, $c=(0,2\gamma,\frac35,1)$ and $a^{\mathrm I}_{32}=-\frac{640167445237}{6845629431997}$,
   with the minus sign (see Qualifications). Orlando et al. also use a seven-stage type-II
   fourth-order Kennedy–Carpenter (2019) pair with $\gamma=\frac{247}{2000}$, their
-  IMEX-RK(6,6,4) (Table 23).
+  IMEX-RK(6,6,4) (Table 23); Kennedy & Carpenter (2019) print the diagonal of ARK4(3)7L[2]SA$_1$
+  as $\frac{1235}{10000}=\frac{247}{2000}$ (the identification by diagonal and stage count is a
+  *compiler check, not in the sources*).
+- **Fourth- and fifth-order pairs surveyed by Kennedy & Carpenter (2019, §3.1, §4.1).** Most
+  published fourth-order pairs have six or seven stages with $b^{\mathrm E}=b^{\mathrm I}$,
+  $c^{\mathrm E}=c^{\mathrm I}$, and only three papers give an embedded method. Pairs whose
+  implicit part has some $a^{\mathrm I}_{ii}=0$, $i\ge2$ (Cooper–Sayfy, Sayfy–Aburub,
+  Sayfy–Al-Refai, six of Liu–Zou's) "may be expected to behave poorly when encountering
+  significant stiffness"; Lindblad et al.'s IERK45 and SIRK45 share $b$ but not $c$, which
+  brings 21 coupling conditions at orders 3–4; Izzo–Jackiewicz's eight-stage pairs have stage
+  order 1 and A- or A($\alpha$)-stable implicit parts. Calvo et al.'s LIRK4 (zero-padded SDIRK4,
+  $\gamma=\frac14$, $\mathcal A^{(5)}=0.03919$, no embedding), Liu–Zou's RK.4.A.1/2
+  ($a^{\mathrm I}_{ii}=\frac12$), Cavaglieri–Bewley's low-storage six-stage pair
+  ($\mathcal A^{(5)}=0.01572$, EDIRK diagonal 0.125–0.624) and the 2003 ARK4(3)6L[2]SA have
+  "no obvious significant shortcomings". The 2003 ARK5(4)8L[2]SA was then the only published
+  fifth-order pair. The 2019 design rules (internally L-stable ESDIRK stages, small $\gamma$,
+  Boscarino's DAE condition, $C(2)$ on the explicit part except stage 2) and the resulting pairs
+  are on [Kennedy–Carpenter ARK methods](/methods/kennedy-carpenter-ark-methods.md).
 - **ARS(3,4,3)** of Ascher, Ruuth & Spiteri, printed to 40 digits by Chinomona &
   Reynolds (2021, §4.1): with $\gamma_{\mathrm{ARS}}=0.4358665215\ldots$ and
   $\alpha_{\mathrm{ARS}}=0.5529291480\ldots$ (page-local names; the source writes $\eta$,
@@ -557,7 +581,12 @@ conditions that make the ESDIRK L-stable, one coupling coefficient of the numera
 "Several of the methods given by Ascher et al. and Griepentrog do not account for this and
 consequently have $R(z^{[E]},-\infty)$ depending linearly on $z^{[E]}$" (§3.1.2); App. B
 lists $R(z_{\mathrm E},-\infty)=-0.732(1+z_{\mathrm E})$ for Ascher (2,3,3) and
-$0.106z_{\mathrm E}$ for Ascher (3,4,3). Ascher et al. (1997) do not claim L-stability of the
+$0.106z_{\mathrm E}$ for Ascher (3,4,3). Kennedy & Carpenter (2019, §2.4, Eqs. (14)–(17)) write the same function as
+$R=1+\bigl(\sum_\nu z^{\{\nu\}}b^\top\bigr)R_{\mathrm{int}}$ with the vector of internal
+(stage) amplification factors $R_{\mathrm{int}}=\bigl(I-\sum_\nu z^{\{\nu\}}A^{\{\nu\}}\bigr)^{-1}\mathbf 1$
+(page-local; $z^{\{\nu\}}$ the scaled eigenvalue of part $\nu$), note that it assumes the $N$ Jacobians simultaneously diagonalizable, "a more
+severe assumption" than in the one-part analysis, and impose $\mathsf p_{s-1,1}=0$ in every new
+pair. Ascher et al. (1997) do not claim L-stability of the
 pairs: they call the DIRK parts of (2,3,2), (2,2,2), (3,4,3), (4,4,3) L-stable and rate the
 pairs by the test equation above. Details on
 [Kennedy–Carpenter ARK methods](/methods/kennedy-carpenter-ark-methods.md).
@@ -706,7 +735,11 @@ $\varepsilon\to0$ limit at fixed $h$ is a consistent scheme for the limit system
   Fig. 1). Kennedy & Carpenter (2003, §8.3a, Figs. 8–12, Table 15) observe it for every
   additive pair of classical order above 2 on Kaps', Van der Pol and Pareschi–Russo
   problems, worst at $\varepsilon\approx h$, and not for the IMEX-BDF schemes; stage order 2
-  of the implicit part does not raise the order of the differential variables. Ascher et al.
+  of the implicit part does not raise the order of the differential variables. Kennedy &
+  Carpenter (2019, §5.2) anticipate from Boscarino's analysis $h^4+\varepsilon h^2$ and
+  $h^3+\varepsilon h$ in the differential and algebraic variables for their fourth- and
+  fifth-order pairs and find Van der Pol more aggressive than
+  [Kaps' problem](/benchmarks/kaps-problem.md) (§6.2). Ascher et al.
   (1997, §1) do not expect their pairs to compete with SBDF when the implicit term is dominant
   and very stiff, since "the effective order of DIRK schemes drops to 1 for very stiff ODEs".
   Orlando & Bonaventura (2025, §5.1, Table 5) attribute part of a loss of the
@@ -830,6 +863,7 @@ $\varepsilon\to0$ limit at fixed $h$ is a consistent scheme for the limit system
 
 - [Ascher et al. (1997)](/sources/ascher-1997.md) — §1 (Eq. (1.3)), §2 (Eqs. (2.1)–(2.4), p. 155 naming), §2.1–2.8 (pairs (1,1,1) to (4,4,3), Example 2), §3 (Eqs. (3.1)–(3.2), Figs. 1–2), §4.1 (Figs. 3–5), §5 (Table 1).
 - [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md) — NASA/TM-2001-211038: §1, §2.1 (Eqs. (2)–(6)), §2.1.2 (Tables 1–4), §2.1.5, §3 (naming), §3.1.2 (Eqs. (26)–(31)), §4–6, §8.1 (Tables 8–13), §8.2–8.3 (Figs. 8–12, Table 15), §9, App. B, App. D.
+- [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) — §2.2 (Tables 2–4), §2.4 (Eqs. (14)–(17)), §3.1, §3.2.3, §4.1, §5.2, §6.2.
 - [Reynolds et al. (2023)](/sources/reynolds-2023.md) — §2.2 (eqs. 5–7), §3.4, §5.1.2 (Table 1), §5.2 (Fig. 3).
 - [Gardner et al. (2022)](/sources/gardner-2022.md) — §2.3, §2.5, §6.1 (Fig. 3).
 - [Chinomona & Reynolds (2021)](/sources/chinomona-2021.md) — §2.1, §4.1 (ARS(3,4,3)).

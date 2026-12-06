@@ -5,7 +5,7 @@ description: "An embedded pair adds a second weight vector to a Runge–Kutta ta
 status: established
 aliases: [embedded pair, embedded method, Runge–Kutta pair, p(p-hat) pair, FSAL, first same as last, local extrapolation, null rule, nested Runge–Kutta methods]
 tags: [runge-kutta, step-size-control, explicit, ssp, embedded-pair]
-timestamp: 2026-10-29T18:13:00Z
+timestamp: 2026-12-06T12:00:00Z
 ---
 
 # Embedded Runge–Kutta pairs and the FSAL property
@@ -219,6 +219,12 @@ The sources agree that a usable embedding needs more than order $\hat p$:
   largest coefficient magnitude $D$ "usually kept less than 20" ($A$, $B$, $C$, $D$, $E$, $\tau$
   page-local here, as on that paper's Source page). Their App. C lists these for the embedded
   methods of their [ARK pairs](/methods/kennedy-carpenter-ark-methods.md).
+  [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) (§2.3, Eqs. (10)–(12)) restate the same
+  measures, split the principal error norm into explicit, implicit and coupling parts, keep
+  $B$, $C$, $E$ "ideally ... of order unity" and $D$ "usually ... less than 5" (see
+  Contradictions), and apply all embeddings "in local extrapolation mode". Their
+  ARK4(3)7L[2]SA$_1$ accepts $B=11.5$, $E=12.1$ with $\hat{\mathcal A}^{(4)}=0.000286$
+  (Table 5).
 - **Stability of the estimator.** Dormand & Prince (1980, pp. 22–24) already ask that "the
   region of absolute stability should be enlarged for both formulae". They answer Alt's
   argument that "high stability for the lower order formula is unnecessary when local
@@ -230,7 +236,13 @@ The sources agree that a usable embedding needs more than order $\hat p$:
   Kennedy–Carpenter–Lewis 2R pairs partly to embedded regions smaller than the main one in
   places (§5.5.4, Fig. 5). Fekete et al. likewise favour embeddings with large stability regions
   (e.g. $\hat b=\tfrac14\mathbf 1$ for SSPRK(4,3), "significantly larger stability region",
-  §2.2).
+  §2.2). In the IMEX pairs of Kennedy & Carpenter (2019) the embedded explicit region of
+  ARK5(4)8L[2]SA$_2$ "fully engulfs" the main one (§6, Fig. 1), while the embedding of
+  ARK4(3)6L[2]SA$_4$ has a near-zero imaginary-axis limit, which "could compromise the error
+  estimate and, hence, the step size controller" and counts against that pair (§6.1, Table 5).
+  For an implicit part the embedded damping $\hat R(z_{\mathrm E},-\infty)$ is kept nonzero
+  on purpose, $\frac14$ for ARK5(4)8L[2]SA$_2$, "to avoid having the main and embedded methods
+  collide" (Eq. (47)).
 - **Stability interval of the estimator is not efficiency.** Belardo et al. (2026) select
   embeddings by the real stability interval of the embedded formula, but their own test on the
   Bogacki–Shampine family shows the limit of that criterion: on a stiff scalar problem the
@@ -455,6 +467,15 @@ uses a stiffly accurate, A-stable 7-stage embedded method of order 4 (§3, Fig. 
   Courant numbers). In the example
   tableau (Eq. (21)) the printed $\hat b_1$ omits $\hat b_6$.
 
+## Contradictions
+
+**Bound on the largest coefficient $D$.** *Open.* Kennedy & Carpenter (2003, §2.1.3) write that
+$D$ is "usually kept less than 20"; Kennedy & Carpenter (2019, §2.3), in the same definitions and
+"based on experience with $p=\hat p+1$ ERK pairs", write "usually kept less than 5". Both are
+rules of thumb of the same authors; neither paper says the bound changed. Their own pairs
+straddle the lower value: $D=7.36$ for ARK4(3)7L[2]SA$_1$, 14.7 for the 2003 fifth-order pair,
+10.3 for ARK5(3)7L[2]SA$_1$ (2019, Tables 5, 7).
+
 # Citations
 
 - [Fekete et al. (2022)](/sources/fekete-2022.md) — §1–2 (Eqs. (8)–(14), Remarks 1–2), §2.1–2.3 (embedded families), §3.1 (baseline pairs, work measure), §3.2.2, §4.
@@ -476,4 +497,5 @@ uses a stiffly accurate, A-stable 7-stage embedded method of order 4 (§3, Fig. 
 - [Pan et al. (2022)](/sources/pan-2022.md) — §2.1.2 (Eqs. (10)–(15)), §2.4, App. A (Tables A1–A4).
 - [Dormand & Prince (1980)](/sources/dormand-1980.md) — §1 (Eq. (1.6), local extrapolation, Fehlberg's choice), §2 (Eq. (2.1), seventh stage, one-parameter embedding), pp. 22–24 (quadrature failure, stability of both formulas), §3, §5.
 - [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md) — §2.1.3 (Eqs. (7)–(11)), Eq. (46), App. C; read as NASA/TM-2001-211038.
+- [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) — §2.3 (Eqs. (10)–(12)), §4.3 (Eq. (47)), §6 (Fig. 1), §6.1, Tables 5, 7.
 - [Ketcheson (2019)](/sources/ketcheson-2019.md) — §5 (estimators under relaxation); read as arXiv:1905.09847v1.

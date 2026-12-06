@@ -5,7 +5,7 @@ description: "How the nonlinear and linear systems of implicit Runge–Kutta sta
 status: established
 aliases: [stage solver, Newton iteration for implicit stages, simplified Newton, modified Newton, IRK preconditioning, stage-parallel preconditioner, implicit predictors, stage-parallel IRK, SPIRK, monolithic multigrid for IRK, Vanka relaxation, Picard iteration for stages, static condensation, frozen-coefficient predictor, block back substitution, extended block-Jacobi preconditioner, BJext, Jacobian-free Newton–Krylov, JFNK, matrix-free Newton–Krylov, inexact SDC, Jacobi iteration for Patankar systems, dual time stepping, pseudo-time stepping, pseudo-transient iteration, Rana preconditioner, IA splitting, Butcher transformed stage variables, stage-value formulation]
 tags: [implicit, linear-algebra, stiff, runge-kutta, software, parallel]
-timestamp: 2026-10-29T18:13:00Z
+timestamp: 2026-12-06T12:00:00Z
 ---
 
 # Solving the stage equations of implicit Runge–Kutta methods
@@ -94,7 +94,17 @@ methods are "rarely used" for large PDE problems (Southworth et al. §1;
   the matrix $I-h\gamma\,\partial f^{\mathrm I}/\partial y$ evaluated at an earlier iterate;
   the iteration stops when the residual or the displacement falls below $c\epsilon$, with
   $\epsilon$ the integration tolerance and $c\approx0.005$ (page-local $c$, $\epsilon$). For large
-  systems they point to inexact Newton methods.
+  systems they point to inexact Newton methods. [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md)
+  (§2.6, Eqs. (24)–(26)) write the same modified Newton iteration for small systems solved
+  directly and turn it into a design criterion: with the iteration matrix $I-h\gamma J$ held
+  fixed, a smaller diagonal $\gamma$ permits a larger step, and since IMEX additive pairs "are
+  required to take larger step sizes to be competitive with multistep IMEX methods, small values
+  of $\gamma$ are critical to facilitate iterative convergence". They estimate the implicit work
+  per step by $\gamma s_I$, $s_I$ the number of implicit stages: 1.25 for their 2003
+  ARK4(3)6L[2]SA and 0.741 for the seven-stage ARK4(3)7L[2]SA$_1$, whose extra stage the smaller
+  diagonal ($0.1235$) is meant to pay for (abstract, §3.2.4); see
+  [Kennedy–Carpenter ARK methods](/methods/kennedy-carpenter-ark-methods.md). They add no
+  stage-value predictors to the new pairs (§1).
 - **Newton even for linear stages.** [Zeifang & Schütz (2022)](/sources/zeifang-2022.md) use
   Newton's method on linear problems too, citing Higham for its beneficial effect on the
   achieved accuracy (§3.2.1, not shown). Their corrector stages start so close to the solution
@@ -765,6 +775,7 @@ form $M-ha_{ii}J$ (Reynolds et al. §3.4.3).
 - [Butcher (1964)](/sources/butcher-1964.md) — §5 (p. 62), Appendix (Eq. (13), Thm. 14).
 - [Dahlquist (1963)](/sources/dahlquist-1963.md) — p. 38 (Lemmas 3.2–3.3, remark on fixed-point iteration), pp. 42–43 (iterated trapezoidal rule, remark credited to H. Keller).
 - [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md) — NASA/TM-2001-211038: §3.2.1–3.2.2 (Eqs. (34)–(38)), §5 (Tables 5–7), §8.5 (Table 16).
+- [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) — abstract, §1, §2.6 (Eqs. (24)–(26)), §3.2.4.
 - [Ascher et al. (1997)](/sources/ascher-1997.md) — §2 (SDIRK stage operator), §5 (Table 1).
 - [Gardner et al. (2022)](/sources/gardner-2022.md) — §2.5, §5 (Eqs. (2)–(3), Table 5), §6 (Table 6), §6.1 (Fig. 3).
 - [Munch et al. (2024)](/sources/munch-2024.md) — §1–7 (Eqs. (1)–(11), Table 2, Figs. 5–18).

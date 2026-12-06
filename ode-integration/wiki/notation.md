@@ -4,7 +4,7 @@ title: "Notation registry"
 description: "Normative symbol registry — every concept page writes mathematics in this notation, never in paper-native symbols."
 status: established
 tags: [notation, meta]
-timestamp: 2026-10-29T18:00:00Z
+timestamp: 2026-12-06T12:00:00Z
 ---
 
 # Notation registry
@@ -64,6 +64,7 @@ never a node count or a multirate ratio.
 | $\mathcal K_m=\operatorname{span}\{\tau^{(k)},A\tau^{(k)},\dots\}$ | Krylov space of the stage-order residuals of weak-stage-order theory | Biswas et al. write $K_m$ |
 | $\mathcal Y$ | smallest $A^\top$-invariant subspace containing $b$ | Biswas et al. write $Y$, which clashes with the stage values |
 | $n_c$ | number of distinct abscissae $c_i$ | |
+| $\mathcal A^{(p+1)}$ | principal error norm: the 2-norm of the order-$(p+1)$ truncation coefficients $(\Phi(\tau)-1/\gamma(\tau))/\sigma(\tau)$ over all trees with $\lvert\tau\rvert=p+1$ (over all colourings for an additive method); $\hat{\mathcal A}^{(\hat p+1)}$ that of the embedded method | Kennedy–Carpenter–Lewis measure; sources write $A^{(p+1)}$, which clashes with the Butcher matrix |
 | $\mathcal C$ | SSP coefficient | $\mathcal C_{\mathrm{eff}}=\mathcal C/s$ effective SSP coefficient |
 | $h_{\mathrm{FE}}$ | forward-Euler step bound of the strong-stability hypothesis | sources' $\Delta t_{\mathrm{FE}}$ |
 | $\eta_{\mathrm c}$ | coercivity constant of a linear operator, $\eta_{\mathrm c}=\inf_{\lVert v\rVert=1}-\operatorname{Re}\langle Lv,v\rangle/\lVert Lv\rVert^2$; forward Euler is contractive iff $h\le2\eta_{\mathrm c}$ | Gottlieb et al. (2001) write it without subscript; distinct from the entropy $\eta$ |
@@ -78,6 +79,7 @@ never a node count or a multirate ratio.
 | $R(z)$ | stability function, $R(z)=1+zb^\top(I-zA)^{-1}\mathbf 1$ | rational for implicit methods |
 | $P(z)$ | stability polynomial of an explicit method | $P(z)=\sum_{j=0}^s\theta_jz^j$ with $\theta_j=1/j!$ for $j\le p$ |
 | $\mathcal S=\{z\in\mathbb C:\lvert R(z)\rvert\le1\}$ | region of absolute stability | |
+| $R^{(i)}_{\mathrm{int}}(z)$ | internal stability function of stage $i$ of an implicit tableau: $Y_i=R^{(i)}_{\mathrm{int}}(z)\,y_n$ on $y'=\lambda y$, the $i$-th component of $(I-zA)^{-1}\mathbf 1$ | its value at $z\to-\infty$ is the stage's damping of infinitely stiff modes; distinct from the internal stability polynomials of explicit methods |
 
 ## 4. Trees and B-series
 

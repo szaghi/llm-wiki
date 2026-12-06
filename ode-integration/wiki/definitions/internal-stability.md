@@ -5,7 +5,7 @@ description: "Internal stability is the stability of perturbations introduced at
 status: established
 aliases: [internal stability polynomials, internal amplification factor, maximum internal amplification factor, round-off propagation within a step, stage-wise stability]
 tags: [stability, explicit, runge-kutta, round-off]
-timestamp: 2026-10-29T18:13:00Z
+timestamp: 2026-12-06T12:00:00Z
 ---
 
 # Internal stability of explicit Runge–Kutta methods
@@ -90,6 +90,24 @@ amplification of stage $n$ for infinitely stiff components:
   in the methods of Ascher et al. and Calvo et al. do not leak stiffness badly" (§8.1); see [IMEX Runge–Kutta methods](/methods/imex-runge-kutta.md).
 - A zero first column of the implicit tableau means that the initial value of an algebraic
   variable is not propagated through the stages, which helps on Kreiss's problem (§3.1.2).
+- [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) make the stage values a design target:
+  "as the internal stability of the implicit method largely determines whether an IMEX-ARK$_2$
+  will exhibit stiffness leakage", their ESDIRKs are built with
+  $R^{(i)}_{\mathrm{int}}(-\infty)=0$ on "as many stages as is possible", which "typically"
+  also makes the additive pair's stage amplification vanish there (§2.4, §3.2.2; Eq. (14) gives
+  the additive vector $(I-z_{\mathrm E}A^{\mathrm E}-z_{\mathrm I}A^{\mathrm I})^{-1}\mathbf 1$).
+  Stage 2 of an ESDIRK with row $(\gamma,\gamma)$ keeps $-1$, and vanishing at stage 3 forces
+  $c_3=(2\pm\sqrt2)\gamma$ (§3.2.4). Their ARK4(3)7L[2]SA$_1$ and ARK5(4)8L[2]SA$_2$ have
+  $R^{(i)}_{\mathrm{int}}(-\infty)=0$ for every $i\ge3$; the 2003 pairs, renamed
+  ARK4(3)6L[2]SA$_1$ and ARK5(4)8L[2]SA$_1$, keep the values above, and the 2019 tables add
+  whether each stage is I-stable: stage 3 of ARK5(4)8L[2]SA$_1$ is not (Tables 5, 7; values on
+  [Kennedy–Carpenter ARK methods](/methods/kennedy-carpenter-ark-methods.md)).
+- **Vanishing at infinity is not internal I-stability.** Their SDIRK-based ARK4(3)6L[1]SA pairs
+  have $R^{(i)}_{\mathrm{int}}(-\infty)=0$ at every stage but are not I-stable at stage 4, while
+  Calvo et al.'s LIRK4 is I-stable at every stage; the authors expect the defect to show "with
+  nonequilibrium initial conditions" (§3.3, §6.1, Table 6). With two free ESDIRK parameters in a
+  six-stage pair, internal L-stability of stages 3–5 competes with a small $\gamma$ and
+  Boscarino's DAE condition, and on Kaps' problem the DAE condition "may add more value" (§6.1).
 
 ## Amplification factor and the round-off test
 
@@ -213,4 +231,5 @@ three-stage methods remains a hypothesis of that source *(compiler remark, not i
 - [Roberts et al. (2021)](/sources/roberts-2021.md) — §3.4 (stage-value internal stability function, contrast).
 - [Hedayati Nasab et al. (2021)](/sources/hedayatinasab-2021.md) — internal stability not analysed for 16-stage methods.
 - [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md) — NASA/TM-2001-211038: §3.1.2 (Eq. (30)), §8.1 (Tables 9–10, 12).
+- [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) — §2.4 (Eqs. (14), (17)), §3.2.2–3.2.4, §3.3, §6.1, Tables 5–7.
 - [Kemm (2024)](/sources/kemm-2024.md) — §1, §3.1, §4.1, §4.4, §5, Figs. 4–5, 12 ("unstable first stage value" thesis).

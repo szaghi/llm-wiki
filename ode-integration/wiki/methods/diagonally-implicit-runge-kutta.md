@@ -5,7 +5,7 @@ description: "Runge–Kutta methods with lower-triangular Butcher matrix, so eac
 status: established
 aliases: [DIRK, SDIRK, ESDIRK, EDIRK, GEDIRK, singly diagonally implicit Runge–Kutta]
 tags: [runge-kutta, implicit, stiff, stage-order, linear-algebra]
-timestamp: 2026-10-29T18:13:00Z
+timestamp: 2026-12-06T12:00:00Z
 ---
 
 # Diagonally implicit Runge–Kutta methods (DIRK, SDIRK, ESDIRK)
@@ -52,6 +52,12 @@ family). The sources use:
   L-stability, stiff accuracy, and a stage-order of two", and note that SDIRKs have zero
   internal amplification at infinity at every stage while ESDIRKs generally do not (§3.1.2,
   Eq. (30); see [internal stability](/definitions/internal-stability.md)).
+  [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) (§1), citing their DIRK review, call
+  ESDIRKs "best" and state the design rules they follow for stage order 2: all possible stages
+  internally L-stable, only the simplifying assumption $C(2)$, $\gamma$ and the eigenvalues of
+  the algebraic-stability matrix minimized. Small $\gamma$ is "critical to facilitate iterative
+  convergence", since $h\gamma$ enters the Newton matrix; $\gamma s_I$, with $s_I$ the number of
+  implicit stages, estimates the implicit work (§2.6, §3.2.4).
 - **GEDIRK** (generalized EDIRK, introduced by Biswas et al. 2024, Def. 2.1): a
   DIRK in which the first stage with $c_\ell=0$ has $a_{\ell\ell}=0$. Explicit
   methods are GEDIRKs.
@@ -76,6 +82,14 @@ family). The sources use:
   the only L-stable root gives $c_2=2\gamma\approx1.1456$ and a minimum principal error norm
   of 0.03855, "approximately 15 times greater than SDIRK4". For six stages, I-stability
   requires $0.24799\le\gamma\le0.67604$ (Kennedy & Carpenter 2003, §5, Eqs. (50)–(51)).
+  Kennedy & Carpenter (2019, §3.2.2, §3.3) give the same interval, to 25 digits
+  ($0.2479946362\ldots\le\gamma\le0.6760423932\ldots$), as the condition for an L-stable
+  stiffly accurate implicit part, and for seven-stage fifth-order ESDIRKs
+  $0.1839146536\ldots\le\gamma\le0.3341423670\ldots$ (§4.2, Eq. (40)), matching the 2003
+  interval $0.18391\le\gamma\le0.33414$. Internal L-stability of stage 3 forces
+  $c_3=(2\pm\sqrt2)\gamma$, and internal I-stability of stage 4 bounds $c_4$ between
+  $\gamma(3\pm\sqrt{3+2\sqrt3})$ (§3.2.4). A useful eight-stage fourth-order ESDIRK of an
+  additive pair with $\gamma<0.1059$ was not found (§3.2.4).
 - **Classical order.** $p\le s+1$ (Biswas et al. 2023, §4, recalling Hairer–Wanner
   Thm. IV.4.18), the $q_{\mathrm w}=0$ case of the DIRK
   [weak-stage-order barrier](/results/weak-stage-order-barriers.md); the bound
@@ -123,6 +137,9 @@ Table 24, A-stable, not stiffly accurate) as reference cases that lose order.
 | ESDIRK of Kennedy–Carpenter's third-order additive pair (ARK3(2)4L[2]SA) | $c=(0,2\gamma,\tfrac35,1)$, $\gamma=\tfrac{1767732205903}{4055673282236}\approx0.4358665215$, rows $(\gamma,\gamma)$, $(\tfrac{2746238789719}{10658868560708},-\tfrac{640167445237}{6845629431997},\gamma)$, last row $b$ | order 3, stiffly accurate, $R(\infty)=0$; L-stable, stage order 2 (Kennedy & Carpenter) | [Orlando & Bonaventura 2025](/sources/orlando-2025.md), Table 1; Orlando et al. 2025b, Table 21; [Kennedy & Carpenter 2003](/sources/kennedy-2003.md), §4, App. D |
 | ESDIRK of ARK4(3)6L[2]SA | six stages, $\gamma=\tfrac14$, $c=(0,\tfrac12,\tfrac{83}{250},\tfrac{31}{50},\tfrac{17}{20},1)$, $b_2=0$ | order 4, L-stable, stiffly accurate, stage order 2 | Kennedy & Carpenter 2003, §5, App. D |
 | ESDIRK of ARK5(4)8L[2]SA | eight stages, $\gamma=\tfrac{41}{200}$, $c_2=\tfrac{41}{100}$, $a_{i2}=0$ for $i\ge4$, $b_2=b_3=0$; $C(3)$ holds from stage 3 on | order 5, L-stable, stiffly accurate, stage order 2; ARKODE's default fifth-order DIRK ([Reynolds et al. 2023](/sources/reynolds-2023.md), §2.2) | Kennedy & Carpenter 2003, §6, App. D |
+| ESDIRK of ARK4(3)7L[2]SA$_1$ | seven stages, $\gamma=\tfrac{1235}{10000}$, $c=(0,2\gamma,(2+\sqrt2)\gamma,\tfrac{67}{200},\tfrac3{40},\tfrac7{10},1)$, $a_{i1}=a_{i2}$, $b_1=b_2=0$ | order 4, L-stable, stiffly accurate, stage order 2, $R^{(i)}_{\mathrm{int}}(-\infty)=0$ for $i\ge3$, Boscarino's DAE condition | [Kennedy & Carpenter 2019](/sources/kennedy-2019.md), §3.2.3, Table 8 |
+| ESDIRK of ARK5(4)8L[2]SA$_2$ | eight stages, $\gamma=\tfrac29$, $c_2=2\gamma$, $c_3=(2+\sqrt2)\gamma$, $c_6=\tfrac{18}{25}$, $c_7=\tfrac{191}{200}$, $a_{i1}=a_{i2}$, $b_1=b_2=0$ | order 5, L-stable, stiffly accurate, stage order 2, $R^{(i)}_{\mathrm{int}}(-\infty)=0$ for $i\ge3$, Boscarino's DAE condition | Kennedy & Carpenter 2019, §4.3, Table 8 |
+| zero-padded SDIRK of ARK4(3)6L[1]SA$_{1,2,3}$ | six stages, $a_{i1}=0$, $\gamma=\tfrac14$, $c=(0,\tfrac14,\tfrac{2+\sqrt2}4,\tfrac{13-8\sqrt2}{41},\tfrac{41-9\sqrt2}{49},1)$, $b=(0,0,\tfrac{-4(-74+273\sqrt2)}{5253},\tfrac{19187-5031\sqrt2}{55284},\tfrac{116092+100113\sqrt2}{334956},\tfrac14)$ | order 4, L-stable, stiffly accurate, $C(2)$ on stages 3–5 (stage order 1), $R^{(i)}_{\mathrm{int}}(-\infty)=0$ at every stage, not I-stable at stage 4 | Kennedy & Carpenter 2019, §3.3, Eq. (38), Table 6 |
 | four-stage SDIRK of ARS(4,4,3) | $\gamma=\tfrac12$, $c=(\tfrac12,\tfrac23,\tfrac12,1)$, rows $(\tfrac12)$, $(\tfrac16,\tfrac12)$, $(-\tfrac12,\tfrac12,\tfrac12)$, $(\tfrac32,-\tfrac32,\tfrac12,\tfrac12)$, $b$ = last row | order 3, L-stable, stiffly accurate | Ascher et al. 1997, §2.8 |
 | SDIRK21 (Kennedy–Carpenter) | $\gamma=1-\tfrac1{\sqrt2}$, $c=(\gamma,1)$, $A=\begin{pmatrix}\gamma&0\\\tfrac1{\sqrt2}&\gamma\end{pmatrix}$, $b=(\tfrac1{\sqrt2},\gamma)$, $\hat b=(\tfrac23,\tfrac13)$ | order 2(1), L-stable, stiffly accurate; all coefficients nonnegative | [Nurkhametova et al. 2026](/sources/nurkhametova-2026.md), §4.2.1 |
 | SDIRK32 (Kennedy–Carpenter) | $\gamma=\tfrac9{40}$, $c=(\tfrac9{40},\tfrac7{13},\tfrac{11}{15},1)$, $b$ = last row $(\tfrac{4032}{9943},\tfrac{6929}{15485},-\tfrac{723}{9272},\tfrac9{40})$, $a_{31}<0$ | order 3(2), L-stable, stiffly accurate | Nurkhametova et al. 2026, §4.2.2 |
@@ -373,4 +390,5 @@ index); see [implicit stage solvers](/methods/implicit-stage-solvers.md).
 - [Butcher (1964)](/sources/butcher-1964.md) — §1 (pp. 50–52, classes, Table 1, semi-explicit example).
 - [Ascher et al. (1997)](/sources/ascher-1997.md) — §1, §2 (padding, SDIRK stage operator), §2.4–2.5, §2.7–2.8.
 - [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md) — NASA/TM-2001-211038: §3, §3.1.1, §3.1.2 (Eq. (30)), §4–6 (Eqs. (50)–(51)), App. D.
+- [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) — §1, §2.6, §3.2.2–3.2.4 (Eqs. (30), (35)), §3.3 (Eq. (38), Table 6), §4.2 (Eq. (40)), §4.3, App. A (Table 8).
 - [Reynolds et al. (2023)](/sources/reynolds-2023.md) — §2.2.

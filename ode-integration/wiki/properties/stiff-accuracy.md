@@ -5,7 +5,7 @@ description: "A Runge–Kutta method is stiffly accurate when the last row of A 
 status: established
 aliases: [stiffly accurate, SA, stiffly accurate form, globally stiffly accurate, GSA, implicitly stiffly accurate, ISA]
 tags: [stiff, runge-kutta, stability, dae, asymptotic-preserving]
-timestamp: 2026-10-29T18:13:00Z
+timestamp: 2026-12-06T12:00:00Z
 ---
 
 # Stiff accuracy
@@ -69,7 +69,8 @@ Kennedy & Carpenter (2003, §3.1.2) state the same mechanism in terms of the sta
 function $R=P/Q$ of an ESDIRK, with $Q=(1-\gamma z)^{s-1}$: L-stability needs the coefficients
 of $z^s$ and $z^{s-1}$ in $P$ to vanish; stiff accuracy makes the first vanish, and a zero
 first row of $A$ the second. For their additive pairs a third, coupling coefficient must also
-vanish (see [Kennedy–Carpenter ARK methods](/methods/kennedy-carpenter-ark-methods.md)).
+vanish (see [Kennedy–Carpenter ARK methods](/methods/kennedy-carpenter-ark-methods.md));
+Kennedy & Carpenter (2019, Eq. (17)) restate the three conditions for their later pairs.
 They add that stiff accuracy, "when combined with I-stability, generally tolerates stiffness
 better than non-stiffly accurate L-stable methods" (§3). The same expression is the
 "condition (A)" of [Hu & Shu (2025)](/sources/hu-2025.md): the null vector of $A$ has zero
@@ -165,12 +166,20 @@ different purposes:
   implicit stage (Boscheri & Thomann 2024, §3.3). Boscheri & Thomann call their LSDIRK2
   pair stiffly accurate, but its explicit last row differs from $b$, so it is ISA and not
   GSA. Orlando et al. (2025b, Def. 3.2) define an IMEX pair as stiffly accurate when its
-  implicit part is, and use only such pairs.
+  implicit part is, and use only such pairs. [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md)
+  (§2.1) make every implicit part stiffly accurate but do not impose $a^{\mathrm E}_{sj}=b_j$ on
+  the explicit part "because it is so expensive in terms of design flexibility" (citing
+  Boscarino–Pareschi), so their pairs are ISA and not GSA *(compiler observation from the
+  definitions above)*; they add that "distinguishing between L-stable methods that are or are not
+  stiffly accurate is important", hence the SA label in their names.
 * **Algebraic variables.** Kennedy & Carpenter (2003, §8.3, after Hairer et al.) recall
   the global error $c_1h^{p}+c_2\varepsilon h^{q+1}$ of an SDIRK of order $p$ and stage order
   $q$ on singular-perturbation problems for the differential variables, independently of stiff
   accuracy; for the algebraic variables it is $h^{q+1}$ (with $c_2=0$) for methods that are not
-  stiffly accurate and $h^{p}+\varepsilon h^{q}$ for stiffly accurate ones.
+  stiffly accurate and $h^{p}+\varepsilon h^{q}$ for stiffly accurate ones. For their stiffly
+  accurate fourth- and fifth-order IMEX pairs Kennedy & Carpenter (2019, §5.2) anticipate
+  $h^4+\varepsilon h^2$ and $h^3+\varepsilon h$ in the differential and algebraic variables,
+  after Boscarino's analysis ([order reduction](/definitions/order-reduction.md)).
 * **Accuracy.** Orlando & Bonaventura (2025, §3.1) link asymptotic accuracy to L-stability
   and obtain L-stability through stiff accuracy (type I and ARS) or through the extra
   condition above (type II).
@@ -233,3 +242,4 @@ include [stage order](/definitions/stage-order.md) 2 on the stages after the sec
 - [Kirby & MacLachlan (2025)](/sources/kirby-2025.md) — §2.1–2.2 (step value matches stage-value boundary data; mass-matrix solve skipped).
 - [Ascher et al. (1997)](/sources/ascher-1997.md) — §2 (Eqs. (2.3)–(2.4)), §3 (Fig. 1).
 - [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md) — NASA/TM-2001-211038: §3, §3.1.2 (Eqs. (28), (31)), §8.3, App. D.
+- [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) — §2.1, §2.4 (Eq. (17)), §5.2.

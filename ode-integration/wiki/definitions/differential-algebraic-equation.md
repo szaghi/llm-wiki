@@ -5,7 +5,7 @@ description: "A differential-algebraic equation couples differential equations w
 status: established
 aliases: [DAE, index-1 DAE, index-2 DAE, semi-explicit DAE, implicit ODE, singular mass matrix]
 tags: [dae, stiff, implicit, order-reduction, software]
-timestamp: 2026-10-29T18:00:00Z
+timestamp: 2026-12-06T12:00:00Z
 ---
 
 # Differential-algebraic equations and their Runge–Kutta treatment
@@ -157,8 +157,8 @@ the reference drag and lift of the cylinder benchmark (§4.4.1).
 ## Singularly perturbed problems and their index-1 limit
 
 [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md) test additive (IMEX) Runge–Kutta
-methods on singularly perturbed problems whose limit $\varepsilon\to0$ is an index-1 DAE. Kaps'
-problem (§7.1, Eq. (60), from Dekker–Verwer),
+methods on singularly perturbed problems whose limit $\varepsilon\to0$ is an index-1 DAE.
+[Kaps' problem](/benchmarks/kaps-problem.md) (§7.1, Eq. (60), from Dekker–Verwer),
 
 $$\varepsilon y_1'=-(1+2\varepsilon)y_1+y_2^2,\qquad y_2'=y_1-y_2-y_2^2,\qquad y_1(0)=y_2(0)=1,$$
 
@@ -179,6 +179,26 @@ reacting-flow problem the algebraic species shows similar order reduction but th
 is barely affected, the variable being weakly coupled (§8.3b, Fig. 13). They also note that an
 implicit tableau with a zero first column does not propagate the initial value of an
 algebraic variable through the stages, which helps on Kreiss's problem (§3.1.2).
+
+[Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) use the same two singularly perturbed
+problems (§5): in Kaps' problem $y_1$, in the Van der Pol oscillator $y_2$ is the "emergent"
+algebraic variable of the index-1 limit. To improve that variable they impose on the implicit
+part an order condition "derived from the analysis of differential-algebraic equations", after
+Boscarino and Russo (§1, Eq. (9)): with $\tilde A$ the lower-right $(s-1)\times(s-1)$ block of
+the ESDIRK matrix (invertible although $A^{\mathrm I}$ is not) and $\tilde b=(b_2,\dots,b_s)$
+(page-local),
+
+$$\bigl(\tilde b^\top\tilde A^{-2}\bigr)_1=0,$$
+
+the first component of the row vector, which they call $\tau_{\mathrm{DAE}}=0$. For a stiffly
+accurate ESDIRK $\tilde b^\top$ is the last row of $\tilde A$, so the condition says that the
+$(s-1,1)$ entry of $\tilde A^{-1}$ vanishes *(compiler observation, not in the source)*. The
+2003 pairs have $\tau_{\mathrm{DAE}}=-1.286$ (order 4) and $13.7$ (order 5); the recommended
+2019 pairs satisfy it (Tables 5, 7). With two free ESDIRK parameters at six stages it competes
+with a small diagonal and internal L-stability (§3.2.2); its effect on the algebraic variable
+is small at order 4 and, combined with other changes, clear at order 5 (§6.1); see
+[order reduction](/definitions/order-reduction.md) and
+[Kennedy–Carpenter ARK methods](/methods/kennedy-carpenter-ark-methods.md).
 
 ## Rosenbrock methods for DAEs
 
@@ -250,3 +270,4 @@ linear solve per step replaces the nonlinear solve of BDF.
 - [Glandon et al. (2022)](/sources/glandon-2022.md) — Remark 5.10, Eqs. (5.8)–(5.9).
 - [Kirby & MacLachlan (2025)](/sources/kirby-2025.md) — §2 (Eqs. (2.11)–(2.14), p. 17:5), §2.1 (Eqs. (2.15)–(2.17)), §4.2 (Figs. 7, 9–10, p. 17:19).
 - [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md) — NASA/TM-2001-211038: §3.1.2, §7.1–7.3 (Eq. (60)), §8.3 (Table 15, Fig. 13).
+- [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) — §1, §2.1 (Eq. (7)), §2.2 (Eq. (9)), §3.2.2, §5.1–5.2 (Eqs. (53)–(57)), §6.1, Tables 5, 7.

@@ -5,7 +5,7 @@ description: "ARKODE, the SUNDIALS package for one-step methods: a shared time-l
 status: established
 aliases: [ARKode, ERKStep, ARKStep, MRIStep]
 tags: [software, imex, multirate, step-size-control, runge-kutta]
-timestamp: 2026-10-29T18:00:00Z
+timestamp: 2026-12-06T12:00:00Z
 ---
 
 # ARKODE
@@ -60,7 +60,9 @@ DIRK tables of orders 2–5 with embeddings 1–4. The first three IMEX tables a
 constructed by [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md) (§4–6, App. D) for
 convection–diffusion–reaction problems, each an explicit method coupled to an L-stable,
 stiffly accurate ESDIRK of stage order 2 with shared weights and abscissae; see
-[Kennedy–Carpenter ARK methods](/methods/kennedy-carpenter-ark-methods.md).
+[Kennedy–Carpenter ARK methods](/methods/kennedy-carpenter-ark-methods.md). ARK4(3)7L[2]SA1 is
+the seven-stage fourth-order pair of [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md)
+(§3.2.3, App. A), with diagonal $0.1235$ and internally L-stable implicit stages.
 ARKStep also offers a
 "linear" flag (`ARKStepSetLinear`) that performs a single Newton
 iteration per implicit stage when $f^{\mathrm I}$ is linear in $y$, and a
@@ -223,5 +225,6 @@ LLNL Quartz node with Intel Xeon E5-2695 v4 CPUs) unless stated
 - [Chinomona and Reynolds (2021)](/sources/chinomona-2021.md) — §5.2 (ARKODE-based Brusselator experiments).
 - [Bleecke & Ranocha (2026)](/sources/bleecke-2026.md) — §1, footnote 1 (relaxation in recent ARKODE versions).
 - [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md) — NASA/TM-2001-211038: §4–6, App. D (origin of the ARK3(2)4L[2]SA, ARK4(3)6L[2]SA, ARK5(4)8L[2]SA tables).
+- [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) — §3.2.3, App. A (origin of the ARK4(3)7L[2]SA1 table).
 - [Loffeld et al. (2024)](/sources/loffeld-2024.md) — §4 (MRIStep, N_Vector wrappers, solvers), §5–6 (Tables 2–9, Fig. 5).
 - [Fish & Reynolds (2023)](/sources/fish-2023.md) — §1, §5 (multirate controllers, separate code).

@@ -6,6 +6,92 @@ named page), printed inconsistencies, identity and metadata problems,
 bundle-fit suggestions, and questions left to the human. Not part of the
 OKF wiki; maintained by the compiler at every chunk.
 
+## Single source — kennedy-2019: Kennedy & Carpenter, higher-order additive Runge–Kutta schemes (2026-12-06)
+
+Source (1): kennedy-2019, version of record (Appl. Numer. Math. 136:183–205,
+doi:10.1016/j.apnum.2018.10.007, verified against page 1 and Crossref), born-digital, 23 pages,
+all read; equations and Tables 1–8 checked on page images. Ordinary single-source protocol
+(steps 1–8; staging skipped by instruction). 129 sources, 145 concept pages, 4028
+bibliography entries (29 new, 37 merged). The key existed in the bibliography as a cited work
+(cited by ten ingested sources); it became the Source slug.
+
+### Contradictions opened (6)
+
+- **$c_4$ of ARK4(3)6L[2]SA** (kennedy-carpenter-ark-methods): $\frac{31}{50}$ (2003, App. D)
+  vs "$c_4=61/100$" (2019, §3.2.2). Compiler check: the 2003 rows sum to $\frac{31}{50}$ and the
+  2019 Table 5 stability data are those of the 2003 rationals. Reads as a 2019 slip; needs a
+  fiat closure.
+- **Embedded damping of ARK4(3)6L[2]SA** (same page): $-0.150-0.040z_{\mathrm E}$ (2003, App. C;
+  compiler check from the 2003 rationals agrees) vs $0.15-0.040z_{\mathrm E}$ (2019, Table 5). Same.
+- **Explicit stability limits of ARK5(4)8L[2]SA** (same page): 2003 prints the viscous limit
+  as 0.96 (§6) and 0.67 (App. B, used by Table 14 and by the wiki's properties table). 2019's
+  Table 7 axis limits $(0.795,3.828)$, reproduced from the 2003 rationals, convert by 2019's own
+  rule to $(0.40,0.967)$: the §6 value. Decision for the human: whether App. B/Table 14 is the
+  2003 slip, and whether the wiki table should switch to 0.96.
+- **Nine stages for a better 5(4) pair** (same page): 2003 "probably require nine-stages" vs
+  2019's eight-stage ARK5(4)8L[2]SA$_2$, "vastly improved ... at least on paper". Same authors;
+  the later paper does not mention the remark.
+- **Bound on $D$** (embedded-runge-kutta-pair): "usually kept less than 20" (2003) vs "less than
+  5" (2019). Rules of thumb; a fiat closure is possible.
+- **$\varepsilon^3$ coefficient of the Van der Pol initial value** (van-der-pol-oscillator):
+  Buvoli & Southworth (2023) $-\frac{1814}{19683}$ vs Kennedy & Carpenter (2019)
+  $+\frac{15266}{59049}$. Compiler check (slow-manifold expansion at $y_1=2$) gives the 2019
+  series to $\varepsilon^5$. Decision for the human: Buvoli & Southworth's coefficient as a slip?
+
+Agreements recorded (no conflict): coupling counts; the L-stability intervals for $\gamma$ at
+six and seven stages (2019 gives 25 digits); the 2003 values of $\mathcal A^{(p+1)}$, $D$, the
+internal stability values, the ARK5 embedded damping, LIRK4's $\mathcal A^{(5)}$ and $D$; the PID
+controller; the 2003 Table 15 error forms for the IMEX ARK4 and ARK5 pairs, which match the 2019
+expectation from Boscarino's theory and account for the fourth-order behaviour of the 2003
+fifth-order pair that the 2003 paper left unexplained (compiler observation).
+
+### Printed inconsistencies in the source (on the Source page)
+
+- **ARK5(4)8L[2]SA$_2$ — needs attention.** The Table 8 explicit coefficients satisfy every
+  order condition and reproduce Table 7's error norms, $D$, $\hat R$, internal stability and
+  DAE condition, but not its explicit stability data: tall-tree values
+  $\approx\frac1{2320.7},-\frac1{22905},-\frac1{484764}$ vs Eq. (51)'s
+  $\frac1{611.03},\frac1{1798.65},\frac1{3184.68}$, real-axis limit 3.855 vs 2.877, and
+  $\lvert R(\mathrm iy)\rvert$ up to 1.0077 below $y=3.4$ vs the printed 2.997; Eq. (52) and
+  Fig. 1 follow the printed limits. Either Table 8's explicit part or the stability data belong
+  to another design iteration. The wiki prints Table 8 and the printed limits, flagged.
+- $c_4=61/100$ and the sign of $\hat R$ for ARK4(3)6L[2]SA$_1$ (above).
+- Van der Pol limit printed "$1=y_1^2y_2+y_1$" (should be $y_2=y_1^2y_2+y_1$); Van der Pol's
+  circuit called "linear".
+- §5.2 anticipates $h^3+\varepsilon h$ in the algebraic variable for "all 12 methods", while
+  Fig. 2 shows LIRK4 at rate 2.
+- Fig. 1 legend "ARK436L[2]SA" vs caption ARK4(3)6L[1]SA$_1$; "Min$\Re(z)$" columns print
+  magnitudes; the least-squares fit is said to be "to the appropriate error versus time curve".
+- Typos: "Yue at al.", "Boscarono"; refs. [15] "J.-M. Qui", [49] "diffential", [58] "E.J.
+  Huug", [62] a missing comma.
+
+### Identity and metadata
+
+- Archive file and page 1 agree (title, authors, volume, pages, DOI); the file is the version
+  of record.
+- Ref. [42] (the 2001 NASA TM of the 2003 paper) is a new entry `kennedy-2001`, distinct from
+  `kennedy-2003` under the bundle's pre-publication rule; the 2003 Source page reads that TM.
+- Ref. [45] (Kværnø 2000, Int. J. Differ. Equ. Appl. 1(1):97–105) folded into `kvaerno-2000`,
+  which abdulle-2022 prints as the 1999 proceedings with the same pages; worth a check if the
+  human wants the two printings split.
+- Ref. [36] (Higueras, Mantas & Roldán) printed as SIAM J. Sci. Comput. 33(3) (2009); kept as
+  printed (`higueras-2009-b`), not verified.
+- `cooper-1983` carries a degenerate page range "207-207" from an earlier citing source; this
+  paper prints 207–218. Noted in the entry, not corrected.
+
+### Bundle fit
+
+In scope (IMEX additive Runge–Kutta methods, order reduction on singular-perturbation
+problems).
+
+### Decisions left to the human
+
+- Fiat closures of the six contradictions above (four read as printed slips on one side).
+- Whether the 2003 properties table of ARK5(4)8L[2]SA should use 0.96 instead of 0.67.
+- Whether to keep printing the full Table 8 rationals on the method page (done here, following
+  the 2003 treatment, with the ARK5(4)8L[2]SA$_2$ stability caveat).
+- Review the new page `wiki/benchmarks/kaps-problem.md` (granularity: four sources touch it).
+
 ## Chunk 7 — founding papers: stiffness, A-stability, implicit RK, Dormand–Prince, TVD/SSP, IMEX, exponential integrators, relaxation (2026-10-29)
 
 Sources (10): curtiss-1952, dahlquist-1963, butcher-1964, dormand-1980,

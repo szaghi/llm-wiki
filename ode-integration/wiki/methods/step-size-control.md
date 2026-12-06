@@ -5,7 +5,7 @@ description: "Adaptive time stepping: a scaled norm of the embedded local-error 
 status: established
 aliases: [adaptive time stepping, balanced adaptive time stepping, space–time error balancing, error control, PID controller, PI controller, digital-filter step-size controller, Gustafsson controller, CFL-based step size control, step size control stability, stability-limit detection, H-M controller, multirate step-size control, cost-based step-size control, LASA, adaptive SDC, Delta t-adaptivity, Delta t-k-adaptivity, p-adaptive deferred correction, order adaptivity]
 tags: [step-size-control, explicit, runge-kutta, software]
-timestamp: 2026-10-29T18:13:00Z
+timestamp: 2026-12-06T12:00:00Z
 ---
 
 # Step-size control: error-based controllers, PID filters and CFL control
@@ -76,7 +76,7 @@ sources, translated to this sign convention:
 | PI | $(0.8,-0.31,0)$ | Fekete et al. (2022), Eq. (21) |
 | PID | $(0.58,-0.21,0.10)$ | Fekete et al. (2022), Eq. (22) |
 | PI42 / PI33 / PI34 | $(0.60,-0.20,0)$ / $(0.66,-0.33,0)$ / $(0.70,-0.40,0)$ | Ranocha et al. (2022), Table 1 |
-| PID of Kennedy–Carpenter | $(0.49,-0.34,0.10)$ | Ranocha et al. (2022), §2.2; Kennedy & Carpenter (2003), Eqs. (41)–(43), with $k=\hat p$ (see below) |
+| PID of Kennedy–Carpenter | $(0.49,-0.34,0.10)$ | Ranocha et al. (2022), §2.2; Kennedy & Carpenter (2003), Eqs. (41)–(43), with $k=\hat p$ (see below); [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md), Eq. (23) |
 | PID of Fekete et al., reused | $(0.58,-0.21,0.10)$ | Vermeire (2023), Eq. (33) |
 | PI42 of Ranocha et al., reused | $(0.6,-0.2,0)$ | [Babbar & Chandrashekar (2025)](/sources/babbar-2025.md), §5.2 |
 | per-pair controllers of Ranocha et al. (2022), reused | Table 11 below | Ranocha et al. (2025), Tables 1–6 |
@@ -98,7 +98,10 @@ $0.49/\hat p$, $-0.34/\hat p$, $0.10/\hat p$ on $\mathrm{err}_n$, $\mathrm{err}_
 $\mathrm{err}_{n-2}$, with $\hat p$ the embedded order; in the form above this is
 $(\beta_1,\beta_2,\beta_3)=(0.49,-0.34,0.10)$ with $k=\hat p$, while Ranocha et al. quote the
 same triple with $k=\min(p,\hat p)+1=\hat p+1$ for these pairs. Their I controller, by contrast,
-uses $1/(\hat p+1)$ (Eq. (39)). The characteristic roots of the chosen PID filter are
+uses $1/(\hat p+1)$ (Eq. (39)). Kennedy & Carpenter (2019, §2.5, Eq. (23)) control their later
+fourth- and fifth-order pairs with the same PID controller: safety factor $\kappa\approx0.9$, a
+user relative tolerance, the max norm of the error estimate and exponents $0.49/\hat p$,
+$0.34/\hat p$, $0.10/\hat p$. The characteristic roots of the chosen PID filter are
 $-0.518$, $0.247$, $0.781$, and Eq. (43) adjusts the exponents to the step ratio so that the
 gains stay fixed when the step changes. They chose PID because many stability-optimized
 explicit methods are "SC-unstable with a PI-controller for eigenvalues on the real axis"
@@ -831,3 +834,4 @@ for the modification:
 - [Sayyari & Yamaleev (2026)](/sources/sayyari-2026.md) — arXiv v3: §8, §8.2 (Table 2).
 - [Dormand & Prince (1980)](/sources/dormand-1980.md) — §1 (error-per-step and error-per-unit-step controllers), §4 (DETEST, problem D5).
 - [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md) — §3.2.3 (Eqs. (39)–(46)), §8.4; read as NASA/TM-2001-211038.
+- [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) — §2.5 (Eq. (23)).

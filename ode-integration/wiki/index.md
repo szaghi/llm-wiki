@@ -18,7 +18,7 @@ $q_{\mathrm w}$ weak stage order, $R(z)$ the stability function, $\mathcal C$
 the SSP coefficient, $\phi_k$ with the factorial normalization), and the
 [update log](/log.md).
 
-**Corpus:** complete — all 128 sources of the archive ingested in seven chunks. Chunk 1: two *Acta
+**Corpus:** complete — 129 sources: the 128 of the archive ingested in seven chunks, and [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md), the fourth- and fifth-order sequel to the 2003 IMEX pairs, ingested on its own (2026-12-06). Chunk 1: two *Acta
 Numerica* reviews ([Blanes et al. 2024](/sources/blanes-2024.md) on splitting,
 [Jin 2022](/sources/jin-2022.md) on asymptotic-preserving schemes), the
 B-series paper of [Ketcheson & Ranocha (2023)](/sources/ketcheson-2023.md), three
@@ -78,7 +78,7 @@ Irksome extensions, dual time stepping, and learned integrators. Chunk 7: ten fo
    [additive polynomial (FIMEX) integrators](/methods/polynomial-time-integrators.md), the [Newmark method](/methods/newmark-method.md),
    [differential-algebraic equations](/definitions/differential-algebraic-equation.md),
    and [solving the stage equations](/methods/implicit-stage-solvers.md); stiff test problems:
-   [Van der Pol](/benchmarks/van-der-pol-oscillator.md), [Robertson](/benchmarks/robertson-problem.md),
+   [Van der Pol](/benchmarks/van-der-pol-oscillator.md), [Kaps' problem](/benchmarks/kaps-problem.md), [Robertson](/benchmarks/robertson-problem.md),
    [FitzHugh–Nagumo](/benchmarks/fitzhugh-nagumo-model.md), [flow past a cylinder](/benchmarks/flow-past-cylinder.md),
    the [Cahn–Hilliard equation](/benchmarks/cahn-hilliard-equation.md).
 4. **Nonlinear stability and structure.**

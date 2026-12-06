@@ -96,6 +96,12 @@ independent of every other bundle and agnostic of every other repository
 
 ## Status
 
+**Single-source ingestion 2026-12-06 (not yet committed):** Kennedy & Carpenter (2019),
+`kennedy-2019`, the fourth- and fifth-order sequel to the 2003 IMEX pairs, added to the archive
+after chunk 7; 129 sources ingested, covering 130 of the 131 archive files (`tools/worklist.sh`:
+Buvoli et al. 2023 has a main-paper and a supplement file; the Li et al. 2022 front-matter file,
+the one pending, stays dropped), 145 concept pages, 4028 bibliography entries.
+
 **Chunk 7 committed 2026-10-29 (8e6c0e5):** ten founding papers added to the archive by
 the human (Curtiss & Hirschfelder 1952, Dahlquist 1963, Butcher 1964,
 Dormand & Prince 1980, Shu & Osher 1988, Ascher et al. 1997, Gottlieb et

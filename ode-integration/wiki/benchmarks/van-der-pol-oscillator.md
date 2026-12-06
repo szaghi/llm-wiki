@@ -1,11 +1,11 @@
 ---
 type: Benchmark
 title: "Van der Pol oscillator"
-description: "The relaxation oscillator y1' = y2, y2' = mu (1 - y1^2) y2 - y1, from non-stiff to very stiff as mu grows; the sources use it to test step-size controllers, including adaptive SDC, to compare additive polynomial and IMEX methods across stiffness, and to show that weak stage order and deferred correction lose their design orders on it."
+description: "The relaxation oscillator y1' = y2, y2' = mu (1 - y1^2) y2 - y1, from non-stiff to very stiff as mu grows; the sources use it to test step-size controllers, including adaptive SDC, to compare additive polynomial and IMEX methods across stiffness, to rank fourth- and fifth-order IMEX additive pairs by their order reduction, and to show that weak stage order and deferred correction lose their design orders on it."
 status: established
 aliases: [Van der Pol equation, van der Pol problem, VDPOL]
 tags: [stiff, verification, order-reduction, step-size-control]
-timestamp: 2026-10-29T18:00:00Z
+timestamp: 2026-12-06T12:00:00Z
 ---
 
 # Van der Pol oscillator
@@ -32,11 +32,15 @@ test that lies outside the linear theory behind most remedies for
 | [Saupe et al. (2025)](/sources/saupe-2025.md), §3.1, Eqs. (19)–(20) | 1000 | $(1.1,0)$ | $[0,20]$ (one fast transition) | adaptive and parallel SDC against fixed steps and ESDIRK5(3) |
 | [Buvoli & Southworth (2023)](/sources/buvoli-2023.md), §6.2, Eq. (6.1) | $\varepsilon\in[10^{-8},1]$ (singularly perturbed form, below) | $y_1(0)=2$, $y_2(0)$ on the slow manifold | $[0,0.5]$ | order and stability of additive polynomial (FIMEX) methods against IMEX Runge–Kutta |
 | [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md), §7.2, Eq. (61) | singularly perturbed form, $\varepsilon$ varied | $(2,-0.6666654321121172)$ | $[0,0.5]$ (order reduction), $[0,1.5]$ (step-size control) | order reduction and step-size controllers of IMEX additive Runge–Kutta pairs |
+| [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md), §5.1, Eqs. (53)–(55) | singularly perturbed form, $\varepsilon$ varied | $y_1(0)=2$, $y_2(0)$ the series below to $\varepsilon^5$ | not stated | convergence rate against $\varepsilon$ of fourth- and fifth-order IMEX additive pairs |
 
 Buvoli & Southworth (2023) take the singularly perturbed form
 $y_2'=\big((1-y_1^2)y_2-y_1\big)/\varepsilon$, citing Hairer and Wanner, with
 $y_2(0)=-\tfrac23+\tfrac{10}{81}\varepsilon-\tfrac{292}{2187}\varepsilon^2-\tfrac{1814}{19683}\varepsilon^3$,
-which starts the solution near the slow manifold. It is the form above with
+which starts the solution near the slow manifold. Kennedy & Carpenter (2019, Eq. (55)), citing
+Hairer–Wanner and González-Pinto & Hernández-Abreu, print
+$y_2(0)=-\tfrac23+\tfrac{10}{81}\varepsilon-\tfrac{292}{2187}\varepsilon^2+\tfrac{15266}{59049}\varepsilon^3-\tfrac{1121308}{1594323}\varepsilon^4+\tfrac{34896076}{14348907}\varepsilon^5+\mathcal O(\varepsilon^6)$,
+which differs from Buvoli & Southworth's at $\varepsilon^3$ (see Contradictions). It is the form above with
 $\varepsilon=1/\mu^2$ after the change of variables $t\mapsto t/\mu$, $y_2\mapsto\mu y_2$
 *(compiler check, not in the source)*.
 Fekete et al. write the second equation as $y_2'=\varepsilon^{-1}(1-y_1^2)y_2-y_1$
@@ -91,6 +95,18 @@ printed, and at least one parallel adaptive SDC
 variant beat the embedded pair ESDIRK5(3) in wall time (§4.1–4.2, Figs. 9–10). See
 [step-size control](/methods/step-size-control.md) and [diagonal SDC](/methods/parallel-sdc.md).
 
+**Fourth- and fifth-order IMEX additive pairs.** Kennedy & Carpenter (2019, §5.1, §6.2,
+Fig. 11) integrate the singularly perturbed form with the first equation explicit and the second
+implicit; as $\varepsilon\to0$ the second equation becomes an algebraic relation and $y_2$ the
+"emergent" algebraic variable of an index-1 DAE. Comparing ARK4(3)6L[1]SA$_1$,
+ARK4(3)6L[2]SA$_4$, ARK4(3)7L[2]SA$_1$ and ARK5(4)8L[2]SA$_2$
+([Kennedy–Carpenter ARK methods](/methods/kennedy-carpenter-ark-methods.md)) by convergence
+rate against $\varepsilon$, they find that Van der Pol "causes the most aggressive order
+reduction" of the algebraic variables of their two problems (the other is
+[Kaps' problem](/benchmarks/kaps-problem.md)), that iterative convergence problems make its
+curves most jagged, and that the fifth-order pair converges faster at large $\varepsilon$
+(§6.2). They call it the more demanding of the two tests (§6).
+
 **Additive polynomial methods across the stiffness range.** Buvoli & Southworth (2023, §6.2,
 Figs. 6, SM2–SM4) split the problem in two ways: semi-implicit (first component explicit,
 second implicit) and linearly implicit ($J_ny$ implicit, $f(y)-J_ny$ explicit, with the exact
@@ -140,8 +156,23 @@ and PID controllers guide the integration through the boundary layers, PID best 
   $y_1(0)=1.1$, and the Fig. 6 caption puts the next transition "at around $t=600$", where Fig. 2
   shows transitions near 800 and 1600 (recorded on the Source page).
 
+## Contradictions
+
+**Series for the slow-manifold initial value $y_2(0)$.** *Open.* For the singularly perturbed
+form $y_2'=\varepsilon^{-1}\bigl((1-y_1^2)y_2-y_1\bigr)$ with $y_1(0)=2$, Buvoli & Southworth
+(2023, §6.2) print the coefficient of $\varepsilon^3$ as $-\tfrac{1814}{19683}$ and Kennedy &
+Carpenter (2019, Eq. (55)) as $+\tfrac{15266}{59049}$; both cite Hairer and Wanner, and the
+terms through $\varepsilon^2$ agree. Expanding the slow manifold $y_2=g(y_1)$, which satisfies
+$\varepsilon g'(y_1)g(y_1)=(1-y_1^2)g(y_1)-y_1$, in powers of $\varepsilon$ and evaluating at
+$y_1=2$ gives $-\tfrac23,\tfrac{10}{81},-\tfrac{292}{2187},\tfrac{15266}{59049},-\tfrac{1121308}{1594323},\tfrac{34896076}{14348907}$,
+the series of Kennedy & Carpenter *(compiler check, not in the sources)*. The two choices differ
+by about $0.35\varepsilon^3$ in the initial value, below $4\times10^{-4}$ for
+$\varepsilon\le0.1$. Decision left to the human: whether Buvoli & Southworth's coefficient is a
+transcription slip.
+
 # Citations
 
+- [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) — §5.1 (Eqs. (53)–(55)), §6 (the two test problems compared), §6.2 (Fig. 11).
 - [Koyaguerebo-Imé & Bourgault (2022)](/sources/koyaguerebo-2022.md) — §6.6 (Eq. (6.6), Table 6.6); §6.7.
 - [Biswas et al. (2023)](/sources/biswas-2023.md) — §7.3 (Fig. 12); §8.
 - [Fekete et al. (2022)](/sources/fekete-2022.md) — §3.1.1 (Eq. (24), Fig. 9).

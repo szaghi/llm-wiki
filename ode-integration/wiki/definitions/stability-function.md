@@ -5,7 +5,7 @@ description: "The stability function R(z) is the factor by which a one-step meth
 status: established
 aliases: [linear stability function, amplification factor, stability polynomial, region of absolute stability, stability domain, linear stability region, real stability interval, real stability boundary, additive stability function, E-polynomial]
 tags: [stability, runge-kutta, explicit, implicit]
-timestamp: 2026-10-29T18:13:00Z
+timestamp: 2026-12-06T12:00:00Z
 ---
 
 # Stability function, stability polynomial and stability region
@@ -439,6 +439,17 @@ $m$-stage Gauss method *(compiler remark, not in the source)*. See
   page-local here), give the stability function of the dense output used as an extrapolant
   (Eq. (23); see [dense output](/methods/dense-output.md)), and the internal stability function
   of each implicit stage (Eq. (30); see [internal stability](/definitions/internal-stability.md)).
+  [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) (§2.4, Eqs. (13)–(19)) write the same
+  function through the vector of stage factors,
+  $R=1+\bigl(\sum_\nu z^{\{\nu\}}b^{\{\nu\}\top}\bigr)\bigl(I-\sum_\nu z^{\{\nu\}}A^{\{\nu\}}\bigr)^{-1}\mathbf 1$,
+  note that the derivation diagonalizes the $N$ Jacobians simultaneously, "a more severe
+  assumption" than in the one-part case, and measure each explicit tableau by the axis limits of
+  its region, found by moving out from the origin along the positive imaginary and negative real
+  axes until $\lvert R\rvert=1$; the imaginary-axis limit "was found to be very sensitive to
+  numerical precision" for some of their methods. For their high-order finite-difference
+  discretization of convection–diffusion the limits relate to the CFL numbers by
+  $\max\Im z\approx1.99\lambda_{\mathrm{inv}}$ and $\min\Re z\approx-1.99^2\lambda_{\mathrm{visc}}$
+  (page-local $\lambda_{\mathrm{inv}}$, $\lambda_{\mathrm{visc}}$).
   [Ascher et al. (1997)](/sources/ascher-1997.md) (§2.4) print, for the two-stage third-order
   DIRK alone of their (2,3,3) pair, $R(\infty)=1-\sqrt3\approx-0.7321$, and call the pair's
   stability function attenuated "at $\infty$"; their IMEX test equation is
@@ -563,5 +574,6 @@ Classes of $\mathcal S$ — A-, L-, A($\alpha$)-stability — are on
 - [Dormand & Prince (1980)](/sources/dormand-1980.md) — §3 (Eqs. (3.2)–(3.3), Fig. 1), pp. 22–24.
 - [Gottlieb et al. (2001)](/sources/gottlieb-2001.md) — §3.1 (Prop. 3.2, Eqs. (3.4)–(3.5)), §3.2 (proof of Prop. 3.3).
 - [Kennedy & Carpenter (2003)](/sources/kennedy-2003.md) — §2.1.5 (Eqs. (14)–(19)), §2.1.7 (Eq. (23)), §3.1.2 (Eqs. (26)–(31)), App. B; read as NASA/TM-2001-211038.
+- [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md) — §2.4 (Eqs. (13)–(19)).
 - [Ascher et al. (1997)](/sources/ascher-1997.md) — §2.4–2.7, §3 (Eqs. (3.1)–(3.2), Figs. 1–2).
 - [Ketcheson (2019)](/sources/ketcheson-2019.md) — §3.1 (Eq. (21), Theorem 7, E-polynomial, Fig. 2); read as arXiv:1905.09847v1.
