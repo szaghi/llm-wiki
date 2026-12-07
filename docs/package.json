@@ -9,6 +9,8 @@
     "docs:preview": "vitepress preview"
   },
   "devDependencies": {
+    "@fontsource-variable/ibm-plex-sans": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
     "@mdit/plugin-katex": "^0.23.1",
     "d3": "^7.9.0",
     "katex": "^0.16.22",

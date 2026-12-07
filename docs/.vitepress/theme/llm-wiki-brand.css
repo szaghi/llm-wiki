@@ -4,7 +4,7 @@
  * Import it in docs/.vitepress/theme/index.ts AFTER './custom.css'. The mark's SVGs and rasters in public/brand/ carry
  * the same ground, ink, mesh and seal values. The palettes considered and not chosen, the original Sumi Washi/Silver
  * ink among them, are archived in public/brand/palettes/ (palettes.css holds each one ready to paste over the two
- * blocks below). Fonts (Shippori Mincho 800, Inter, JetBrains Mono) are loaded by the head links in config.mts.
+ * blocks below). Fonts (IBM Plex Sans, 560 for the names; IBM Plex Mono) come from fonts.css, self-hosted.
  */
 
 /* ---- Mist (light): sumi ink in mist, pine-green links, faded cinnabar seal ---- */
@@ -23,7 +23,7 @@
   --llmw-on-action: #ffffff;
   --llmw-focus-ring: #191a1a;
 
-  --llmw-font-display: 'Shippori Mincho', 'Hiragino Mincho ProN', serif;
+  --llmw-font-display: var(--sumi-font-display);
 }
 
 /* ---- Fog night (dark) ---- */
@@ -88,24 +88,21 @@
   --vp-home-hero-image-background-image: none;
   --vp-home-hero-image-filter: none;
 
-  --vp-font-family-base: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --vp-font-family-mono: 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
-
   --vp-code-block-bg: var(--llmw-ground-alt);
 }
 
-/* ---- names in Shippori Mincho 800, tracked, in capitals (Sumi family rule) ---- */
+/* ---- names in IBM Plex Sans 560, in capitals (Sumi family rule) ---- */
 .VPNavBarTitle .title {
   font-family: var(--llmw-font-display);
-  font-weight: 800;
-  letter-spacing: 0.05em;
+  font-weight: var(--sumi-font-display-weight);
+  letter-spacing: var(--sumi-font-display-tracking);
   text-transform: uppercase;
 }
 .VPHero .name,
 .VPHero .name .clip {
   font-family: var(--llmw-font-display);
-  font-weight: 800;
-  letter-spacing: 0.04em;
+  font-weight: var(--sumi-font-display-weight);
+  letter-spacing: var(--sumi-font-display-tracking);
   text-transform: uppercase;
   -webkit-text-fill-color: var(--llmw-ink);
   color: var(--llmw-ink);
@@ -113,7 +110,7 @@
 .VPHero .text,
 .vp-doc h1 {
   font-family: var(--llmw-font-display);
-  font-weight: 800;
+  font-weight: var(--sumi-font-display-weight);
 }
 
 /* ---- feature cards: raised paper, hairline edge, links in link colour ---- */

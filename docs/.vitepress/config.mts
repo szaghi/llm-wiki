@@ -87,7 +87,7 @@ export default withMermaid({
   // not see; in a scoped build, the pages of the other parts are not in the build either
   ignoreDeadLinks: [/\.bib$/, ...(scope === undefined ? [] : [(url: string) => partOf(url, split) !== scope])],
   lastUpdated: true,
-  // brand (Sumi family): favicons, theme colour, fonts. Unlike themeConfig.logo, head hrefs are not
+  // brand (Sumi family): favicons and theme colour. Unlike themeConfig.logo, head hrefs are not
   // prefixed with the base, so they carry '/llm-wiki/' explicitly
   head: [
     // favicons: Washi tile in light browsers, Silver ink tile in dark ones
@@ -99,10 +99,6 @@ export default withMermaid({
     ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/llm-wiki/brand/favicons/apple-touch-icon.png' }],
     ['meta', { name: 'theme-color', content: '#ecebe6', media: '(prefers-color-scheme: light)' }],
     ['meta', { name: 'theme-color', content: '#111312', media: '(prefers-color-scheme: dark)' }],
-    // fonts of the Sumi family
-    ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
-    ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
-    ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@800&family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap' }],
   ],
   markdown: {
     // KaTeX at build time: the wiki's math law is KaTeX syntax ($...$, $$...$$), so the site doubles as its check.
