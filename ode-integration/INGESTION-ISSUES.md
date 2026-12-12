@@ -6,6 +6,31 @@ named page), printed inconsistencies, identity and metadata problems,
 bundle-fit suggestions, and questions left to the human. Not part of the
 OKF wiki; maintained by the compiler at every chunk.
 
+## Single source — ruuth-2002: Ruuth & Spiteri, two barriers on SSP time discretization methods (2026-12-12)
+
+Source (1): ruuth-2002, version of record (J. Sci. Comput. 17(1–4):211–220, doi:10.1023/A:1015156832269,
+verified against page 1 and Crossref; the DOI is not printed), born-digital, 10 pages, all read;
+equations checked on page images of pp. 214–218. Ordinary single-source protocol (steps 1–8;
+staging replaced by the night protocol's snapshot). 130 sources, 145 concept pages, 4031
+bibliography entries (3 new, 6 merged).
+
+### Contradictions opened
+
+None. The paper proves what the bundle already recalled from four later sources (order barrier
+4 for nonnegative coefficients) and adds the linear bound $s-p+1$.
+
+### Printed slips (recorded on the Source page)
+
+- "$C_{\mathrm{eff}}=3/2$ for SSPRK(4,3) versus $C_{\mathrm{eff}}=1$ for SSPRK(3,3)" (p. 217), an
+  undefined normalization; $\mathcal C/s$ gives $\frac12$ and $\frac13$ (same ratio).
+- "positive coefficients" (abstract, §1) for the theorems' $\alpha,\beta\ge0$.
+
+### Identity and version problems
+
+- Refs. [8], [9] are Spiteri & Ruuth manuscripts under review; [8]'s printed title ends in
+  "time-stepping schemes", the published SIAM J. Numer. Anal. paper (`spiteri-2002`) in "time
+  discretization methods". Kept as distinct entries with reciprocal notes.
+
 ## Single source — kennedy-2019: Kennedy & Carpenter, higher-order additive Runge–Kutta schemes (2026-12-06)
 
 Source (1): kennedy-2019, version of record (Appl. Numer. Math. 136:183–205,

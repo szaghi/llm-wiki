@@ -1,5 +1,13 @@
 # Update log
 
+## 2026-12-12
+
+* **Single-source ingestion: [Ruuth & Spiteri (2002)](/sources/ruuth-2002.md)** (version of record), the two barriers on explicit SSP Runge–Kutta methods with nonnegative Shu–Osher coefficients; 130 sources ingested. The key existed in the bibliography as a cited work (cited by two ingested sources); it became the Source slug. Merged into the existing pages; nothing overwritten.
+  * **Pages extended (2):** [SSP Runge–Kutta methods](/methods/strong-stability-preserving-runge-kutta.md) (the explicit order barrier now with its proof, Thm. 4.1 and Lemma 4.2; a new bullet on the linear barrier $\mathcal C\le s-p+1$, Thm. 3.1; the cost remark on Gottlieb–Shu's fourth-order method), [Runge–Kutta order conditions](/results/runge-kutta-order-conditions.md) (the weight-sign consequence of $b^\top(\tau^{(2)})^2=0$); indexes of sources and the root.
+  * **Bibliography:** 4028 → 4031 entries; the 9 references merged complete, 6 into existing entries, 3 new (Gottlieb & Gottlieb "to appear", `gottlieb-2001-c`; two Spiteri & Ruuth manuscripts under review, `spiteri-2001`, `spiteri-2001-b`, kept distinct from the published `spiteri-2002`). The source's own entry takes its page-1 metadata and the Crossref-verified DOI.
+  * **Compiler check:** Eq. (9), $b^\top\gamma_2^2=0$, is the combination $\frac14b^\top c^4-b^\top(c^2\cdot Ac)+b^\top(Ac)^2$ of three order-5 conditions.
+  * **Contradictions:** none opened. A normalization slip ("$C_{\mathrm{eff}}=3/2$" for SSPRK(4,3)) is recorded on the Source page.
+
 ## 2026-12-06
 
 * **Single-source ingestion: [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md)** (version of record), the fourth- and fifth-order sequel to the 2003 IMEX pairs; 129 sources ingested. The 2003 pairs reappear as ARK4(3)6L[2]SA$_1$ and ARK5(4)8L[2]SA$_1$; nine new pairs are built, compared with them and LIRK4, and ARK4(3)7L[2]SA$_1$ and ARK5(4)8L[2]SA$_2$ recommended. Merged into the existing pages; nothing overwritten.

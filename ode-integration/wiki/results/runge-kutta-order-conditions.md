@@ -5,7 +5,7 @@ description: "A Runge–Kutta method has order p iff its elementary weights equa
 status: established
 aliases: [order conditions, Butcher order conditions, rooted-tree order conditions, equations of condition, simplifying assumptions, B(ξ), C(η), D(ζ)]
 tags: [runge-kutta, order-conditions]
-timestamp: 2026-12-06T12:00:00Z
+timestamp: 2026-12-12T09:40:00Z
 ---
 
 # Runge–Kutta order conditions and simplifying assumptions
@@ -190,7 +190,16 @@ App. A.1). The implication is stated without proof.
   (Biswas et al. (2025), Table 3.1, row $q_{\mathrm w}=1$).
 * No explicit method of order $\ge5$ has a positive SSP coefficient
   (Fekete et al. (2022), §1.1); see
-  [SSP methods](/methods/strong-stability-preserving-runge-kutta.md).
+  [SSP methods](/methods/strong-stability-preserving-runge-kutta.md). The proof
+  ([Ruuth & Spiteri (2002)](/sources/ruuth-2002.md), §4, Thm. 4.1) rests on a sign
+  property of the weights: the order-5 condition $b^\top(\tau^{(2)})^2=0$ (Eq. (9),
+  componentwise square) cannot hold with all $b_j>0$, because $\tau^{(2)}\ne0$ for
+  every explicit method (stage order 2 is out of reach: the first stage after $y_n$ has
+  stage order 1), so every explicit method of order $p>4$ has some $b_j\le0$ (recalled
+  there as known); a Shu–Osher form with
+  nonnegative coefficients has all $b_j>0$ (Lemma 4.2). The condition is
+  $\frac14b^\top c^4-b^\top(c^2\cdot Ac)+b^\top(Ac)^2=\frac1{20}-\frac1{10}+\frac1{20}=0$,
+  a combination of three order-5 conditions *(compiler check, not in the sources)*.
 * A DIRK has $p\le s+1$ (Biswas et al. (2023), §4, citing Hairer–Wanner
   Thm. IV.4.18; Biswas et al. (2024), Thm. 3.2 at $q_{\mathrm w}=0$).
 * A fully implicit method has $p\le2s$, attained by Gauss–Legendre methods
@@ -421,6 +430,7 @@ BSeries.jl ([BSeries.jl](/software/bseries-jl.md); Ketcheson & Ranocha (2023),
 - [Fekete et al. (2022)](/sources/fekete-2022.md) — Eq. (8) (residual form to order 4); §1.1 (no explicit SSP method of order $\ge5$); §2 (error measurements).
 - [Gottlieb et al. (2022)](/sources/gottlieb-2022.md) — §2.1 (two-derivative conditions), §3.2 (IMEX two-derivative conditions to order 3).
 - [Hedayati Nasab et al. (2021)](/sources/hedayatinasab-2021.md) — §2 ($p=s$ possible only to order 4).
+- [Ruuth & Spiteri (2002)](/sources/ruuth-2002.md) — §4 (Eq. (9), Thm. 4.1, Lemma 4.2: order $>4$ forces some $b_j\le0$).
 - [Zhang (2024)](/sources/zhang-2024.md) — §1 (records for orders 9–10, minimum unknown for $p>8$), §2 (Proposition 1, Eqs. (2)–(6), condition count), §3–4 (search machinery, Figs. 4–5), §5 (Table 2, residual), §5.1, §6 (certification), Remarks 2 and 6.
 - [Bazavov (2026)](/sources/bazavov-2026.md) — App. B (conditions to order 3), §4, §7 (Eq. (102)), §8, §10.
 - [Belardo et al. (2026)](/sources/belardo-2026.md) — §2 (Table 1, Eq. (1)), §3.

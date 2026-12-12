@@ -18,7 +18,7 @@ $q_{\mathrm w}$ weak stage order, $R(z)$ the stability function, $\mathcal C$
 the SSP coefficient, $\phi_k$ with the factorial normalization), and the
 [update log](/log.md).
 
-**Corpus:** complete — 129 sources: the 128 of the archive ingested in seven chunks, and [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md), the fourth- and fifth-order sequel to the 2003 IMEX pairs, ingested on its own (2026-12-06). Chunk 1: two *Acta
+**Corpus:** complete — 130 sources: the 128 of the archive ingested in seven chunks, then, one at a time, [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md), the fourth- and fifth-order sequel to the 2003 IMEX pairs (2026-12-06), and [Ruuth & Spiteri (2002)](/sources/ruuth-2002.md), the order-4 barrier and the linear bound $s-p+1$ for SSP methods with nonnegative coefficients (2026-12-12). Chunk 1: two *Acta
 Numerica* reviews ([Blanes et al. 2024](/sources/blanes-2024.md) on splitting,
 [Jin 2022](/sources/jin-2022.md) on asymptotic-preserving schemes), the
 B-series paper of [Ketcheson & Ranocha (2023)](/sources/ketcheson-2023.md), three

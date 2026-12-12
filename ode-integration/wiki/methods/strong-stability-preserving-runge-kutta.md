@@ -5,7 +5,7 @@ description: "A Runge–Kutta method is SSP with coefficient $\\mathcal C$ when 
 status: established
 aliases: [SSP Runge–Kutta, SSPRK, SSPERK, TVD Runge–Kutta, Runge–Kutta type TVD time discretization, monotonicity-preserving Runge–Kutta, contractivity-preserving Runge–Kutta]
 tags: [ssp, runge-kutta, stability, explicit, structure-preserving]
-timestamp: 2026-10-29T18:13:00Z
+timestamp: 2026-12-12T09:40:00Z
 ---
 
 # Strong-stability-preserving (SSP) Runge–Kutta methods
@@ -128,7 +128,14 @@ SSP with coefficient 1 but "no longer $m$th-order accurate" (§3.1). They do not
 ## Barriers
 
 - **Explicit order barrier.** No explicit Runge–Kutta method of order $p\ge5$ has
-  $\mathcal C>0$, as recalled by Fekete et al. (2022, §1.1),
+  $\mathcal C>0$: [Ruuth & Spiteri (2002)](/sources/ruuth-2002.md) (§4, Thm. 4.1) prove
+  that no explicit Shu–Osher form with all $\alpha_{ij},\beta_{ij}\ge0$ has order $p>4$.
+  Such a form has every Butcher weight $b_j>0$ (Lemma 4.2, by induction on the stage
+  increments), while the order-5 condition $b^\top(\tau^{(2)})^2=0$ forces some
+  $b_j\le0$ in every explicit method of order $p>4$ (Eq. (9); see
+  [order conditions](/results/runge-kutta-order-conditions.md)); they conclude that SSP
+  methods of order 5 and higher need negative $\beta_{ij}$, i.e. the downwind operator.
+  The barrier is recalled by Fekete et al. (2022, §1.1),
   [Babbar et al. (2022)](/sources/babbar-2022.md) (§1, Ruuth–Spiteri),
   [Kuzmin et al. (2022)](/sources/kuzmin-2022.md) (§1, §3.1.1) and
   [Ciallella et al. (2022)](/sources/ciallella-2022.md) (Remark 3.1); the last two add the
@@ -144,13 +151,29 @@ SSP with coefficient 1 but "no longer $m$th-order accurate" (§3.1). They do not
   Prop. 3.1). The bound holds only when the stage count equals the order: Gottlieb et al.
   recall an $s$-stage first-order method of Shu (1988, SIAM J. Sci. Statist. Comput.) with
   $\mathcal C=s$, for steady-state computations.
+- **Linear barrier $\mathcal C\le s-p+1$.** For a linear constant-coefficient $L$, an
+  $s$-stage method of order $p$ in Shu–Osher form with all $\alpha_{ij},\beta_{ij}\ge0$ has
+  $\mathcal C\le s-p+1$ (Ruuth & Spiteri 2002, §3, Thm. 3.1). The proof writes
+  $y_{n+1}$ as a polynomial in $hL$ whose coefficients are polynomials in the
+  $\alpha_{ij},\beta_{ij}$, and shows that $\beta_{ij}<\alpha_{ij}/(s-p+1)$ for all $i,j$
+  would make the coefficient of $(hL)^p$ smaller than $1/p!$; only the tall-tree
+  conditions $b^\top\mathbf 1=1$, $b^\top c=\frac12$, $b^\top A^kc=\frac1{(k+2)!}$ enter
+  (Eqs. (6a)–(6b)). It contains the known values: $s$ at order 1 (Shu's method above), $s-1$
+  at order 2 (the SSPERK$(s,2)$ optimum, below), 1 at $s=p$. Since a nonlinear bound cannot exceed
+  the linear one, it bounds every method of the class; Ruuth & Spiteri recall a similar
+  result of Gottlieb & Gottlieb (to appear), and state that for orders 1, 2 and the
+  third-order methods of Spiteri & Ruuth the linear and nonlinear optima coincide (§3).
 - **Four stages, fourth order.** Every four-stage fourth-order method in Shu–Osher form
   with nonzero coefficient (2.13) has at least one $\beta_{ij}<0$, so it needs the downwind
   operator (Gottlieb et al. 2001, §4.1, Prop. 4.2, recalled from Gottlieb–Shu). Shu & Osher
   (1988, §II, pp. 12–13) had stated only that "Extensive searching seems to indicate that we
   cannot avoid negative constants $\beta_{ik}$ this time", for four stages, with seven
   order equations in sixteen unknowns. Gottlieb et al. (2001) do not state the order-5
-  barrier recalled above.
+  barrier recalled above. Ruuth & Spiteri (2002, §1) note that Gottlieb–Shu's fourth-order
+  method pays "two additional evaluations" of $\tilde L$, which "typically leads to
+  sub-optimal efficiency both in terms of the effective CFL coefficient and memory usage",
+  and that five stages give a fourth-order method with nonnegative coefficients
+  (Spiteri & Ruuth).
 - **Implicit methods have bounded $\mathcal C$.** Implicit Runge–Kutta, multistep and
   general linear methods have finite SSP coefficients, "usually bounded by twice the
   number of stages for a Runge–Kutta method"; implicit methods that preserve the
@@ -666,6 +689,7 @@ by the [energy method](/methods/runge-kutta-energy-method.md).
 - [Fekete et al. (2022)](/sources/fekete-2022.md) — §1.1 (Eq. 6, Thms. 1–2, Def. 4, order barrier), §2 (Eqs. 9–11), §2.1–2.3 (SSPERK$(s,2)$, $(n^2,3)$, $(10,4)$ and embeddings), §3.2.2, §4.
 - [Gottlieb et al. (2022)](/sources/gottlieb-2022.md) — §1 (Eqs. 2–5, SSP coefficient of implicit methods), §3 and Thm. 2 (IMEX), App. A (unconditional-SSP barrier).
 - [Biswas et al. (2025)](/sources/biswas-2025.md) — §2, Thm. 2.7, Cor. 2.8; §3.1.2–3.1.4 (linear SSP coefficient 1); Table 3.2.
+- [Ruuth & Spiteri (2002)](/sources/ruuth-2002.md) — §1, §2 (Thm. 2.2), §3 (Thm. 3.1, Eqs. (6a)–(6b)), §4 (Eq. (9), Thm. 4.1, Lemma 4.2).
 - [Ranocha et al. (2022)](/sources/ranocha-2022.md) — §5, §5.5.2, Table 4, §7.2–7.3, App. A (Eqs. A.1–A.2), Suppl. Table 1.
 - [Sun & Shu (2021)](/sources/sun-2021.md) — §1 (coercive operators, contractivity).
 - [Sun et al. (2022)](/sources/sun-2022.md) — §1 (SSP versus noncoercive problems; Taylor polynomials in SSP form).

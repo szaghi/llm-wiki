@@ -96,7 +96,12 @@ independent of every other bundle and agnostic of every other repository
 
 ## Status
 
-**Single-source ingestion 2026-12-06 (not yet committed):** Kennedy & Carpenter (2019),
+**Single-source ingestion 2026-12-12 (not yet committed):** Ruuth & Spiteri (2002),
+`ruuth-2002`, the two barriers on explicit SSP methods with nonnegative coefficients, added to the
+archive by the human with Ruuth & Spiteri (2004); 130 sources ingested, 145 concept pages, 4031
+bibliography entries.
+
+**Single-source ingestion 2026-12-06 (committed 4cc396e):** Kennedy & Carpenter (2019),
 `kennedy-2019`, the fourth- and fifth-order sequel to the 2003 IMEX pairs, added to the archive
 after chunk 7; 129 sources ingested, covering 130 of the 131 archive files (`tools/worklist.sh`:
 Buvoli et al. 2023 has a main-paper and a supplement file; the Li et al. 2022 front-matter file,
