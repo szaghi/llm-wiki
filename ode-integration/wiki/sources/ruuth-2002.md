@@ -27,8 +27,8 @@ $b^\top(\tau^{(2)})^2=0$ and the [stage-order](/definitions/stage-order.md) resi
 $\tau^{(2)}$, which no explicit method can make vanish) with a new lemma: nonnegative Shu–Osher
 coefficients force every Butcher weight $b_j>0$ (Lemma 4.2). The paper concludes that
 SSP methods of order 5 and higher must use negative coefficients, i.e. the
-[downwind operator](/methods/strong-stability-preserving-runge-kutta.md) $\tilde L$; the
-authors construct such methods in Ruuth & Spiteri (2004).
+[downwind operator](/methods/downwind-ssp-runge-kutta.md) $\tilde L$; the
+authors construct such methods in [Ruuth & Spiteri (2004)](/sources/ruuth-2004.md).
 
 # Version read
 
@@ -65,7 +65,7 @@ $b^\top\gamma_2^2=\frac14b^\top c^4-b^\top\bigl(c^2\cdot Ac\bigr)+b^\top(Ac)^2
 - **Effective coefficient.** §3 (p. 217) gives "$C_{\mathrm{eff}}=3/2$ for SSPRK(4,3) versus
   $C_{\mathrm{eff}}=1$ for SSPRK(3,3)" without defining the normalization; with
   $\mathcal C/s$ (the registry's, and the authors' own Def. 2.4 in
-  Ruuth & Spiteri 2004) the values are $\frac12$ and $\frac13$.
+  [Ruuth & Spiteri 2004](/sources/ruuth-2004.md)) the values are $\frac12$ and $\frac13$.
   The ratio, 1.5, is the same.
 - The abstract and §1 speak of "positive coefficients"; Thms. 3.1, 4.1 and Lemma 4.2 assume
   $\alpha_{ik},\beta_{ik}\ge0$.

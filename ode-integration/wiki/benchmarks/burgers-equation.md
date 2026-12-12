@@ -5,7 +5,7 @@ description: "Inviscid Burgers u_t + (u²/2)_x = 0 and viscous Burgers; the sour
 status: established
 aliases: [inviscid Burgers equation, viscous Burgers equation, Bateman–Burgers equation]
 tags: [structure-preserving, order-reduction, verification, stiff]
-timestamp: 2026-10-29T18:13:00Z
+timestamp: 2026-12-12T10:30:00Z
 ---
 
 # Burgers equation
@@ -65,6 +65,16 @@ Courant number).
   $[-2,2]^2$, is run dimension by dimension at half the 1D CFL numbers (0.4 and 0.3), with
   similar orders (Tables 3–4). A Riemann problem $u_{\rm left}=\tfrac12$, $u_{\rm right}=-1$
   served to reject a non-conservative ENO variant (p. 20; no data printed).
+* **Square wave, expansion fan and steady shock** ([Ruuth & Spiteri (2004)](/sources/ruuth-2004.md),
+  §5.5, Fig. 3, after Laney): $u_0=1$ for $\lvert x\rvert<\frac13$ and $-1$ otherwise, periodic on
+  $[-1,1]$, to $t=0.3$, $\Delta x=\frac1{320}$; the jump at $x=-\frac13$ opens a centred expansion
+  fan through the sonic point $u=0$, the one at $x=\frac13$ is a steady shock, and the exact
+  solution until they meet at $t=\frac23$ is $-1$, $-1+2\frac{x-b_1}{b_2-b_1}$, 1, $-1$ on the
+  intervals cut by $b_1=-\frac13-t$, $b_2=-\frac13+t$ and $\frac13$. Fifth-order ENO with local
+  Lax–Friedrichs splitting; the [downwind-biased](/methods/downwind-ssp-runge-kutta.md)
+  fifth-order SSP methods beat a six-step SSP multistep method by more than 350% (SSP(9,5)
+  575%) and Fehlberg's method (SSP(9,5) by more than 150%) in effective CFL number. The
+  downwind operator for first-order upwinding is printed for this equation (footnote 4).
 * **Riemann problem, SSP versus non-SSP** ([Gottlieb et al. (2001)](/sources/gottlieb-2001.md),
   §2.1, Eqs. (2.7)–(2.8), Fig. 2.1, reproduced from Gottlieb–Shu): $u_0=1$ for $x\le0$ and
   $-0.5$ for $x>0$, second-order TVD MUSCL in space, output after the shock has moved 50 mesh
@@ -351,3 +361,4 @@ and [entropy stability](/properties/entropy-stability.md).
 - [Ern & Guermond (2022)](/sources/ern-2022.md) — §4.2 (Eq. (42)), §4.4.2 (Eqs. (45)–(46), Fig. 3–4, Table 8); HAL v2.
 - [Goswami et al. (2023)](/sources/goswami-2023.md) — §5.1–5.2 (Figs. 7–10, Table 4).
 - [Wei & Shu (2026)](/sources/wei-2026.md) — §1, §3 (Thms. 3 and 5); author manuscript, analysis only.
+- [Ruuth & Spiteri (2004)](/sources/ruuth-2004.md) — §5.2 (footnote 4), §5.5 (Fig. 3).

@@ -6,6 +6,32 @@ named page), printed inconsistencies, identity and metadata problems,
 bundle-fit suggestions, and questions left to the human. Not part of the
 OKF wiki; maintained by the compiler at every chunk.
 
+## Single source — ruuth-2004: Ruuth & Spiteri, fifth-order SSP methods with downwinding (2026-12-12)
+
+Source (1): ruuth-2004, version of record (SIAM J. Numer. Anal. 42(3):974–996,
+doi:10.1137/S0036142902419284, printed on page 1 and verified with Crossref), born-digital, 23
+pages, all read; equations, the tableau (2.4), the proof of Thm. 3.9 and Tables 1–3 checked on
+page images. Ordinary single-source protocol (staging replaced by the night protocol's
+snapshot). 131 sources, 146 concept pages (new: downwind-ssp-runge-kutta), 4040 bibliography
+entries (9 new, 17 merged).
+
+### Contradictions opened
+
+None. The paper settles the open ruling of 2026-10-29 on Shu & Osher's (2.23): "only second
+order", as the compiler check found.
+
+### Printed slips (recorded on the Source page)
+
+- Thm. 3.6: $\mathcal C_{\mathrm{eff}}=\frac23$ for SSP(4,3); Def. 2.4 gives $\frac12$ (as §2 does).
+- Lemma 3.3 says "stages" for the levels (columns) it counts.
+
+### Identity and version problems
+
+- Ref. [2] Ferracina & Spijker "to appear" kept as `ferracina-2004-b` beside the published
+  `ferracina-2004`; ref. [19] Ruuth's 2003 manuscript kept as `ruuth-2003` beside `ruuth-2006`.
+- Gottlieb & Shu (1998), whose downwind four-stage fourth-order method the bundle cites through
+  others, is not in the archive.
+
 ## Single source — ruuth-2002: Ruuth & Spiteri, two barriers on SSP time discretization methods (2026-12-12)
 
 Source (1): ruuth-2002, version of record (J. Sci. Comput. 17(1–4):211–220, doi:10.1023/A:1015156832269,

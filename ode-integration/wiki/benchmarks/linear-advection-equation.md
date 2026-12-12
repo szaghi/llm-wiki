@@ -5,7 +5,7 @@ description: "The constant- or variable-coefficient advection equation with its 
 status: established
 aliases: [linear advection, advection equation, scalar advection equation, transport equation, linear transport equation, travelling bump]
 tags: [verification, stability, positivity, order-reduction, ssp]
-timestamp: 2026-10-29T18:13:00Z
+timestamp: 2026-12-12T10:30:00Z
 ---
 
 # Linear advection equation
@@ -80,6 +80,17 @@ second-order implicit Runge–Kutta method that is not SSP. The same upwind pair
 difference for the operator, backward difference for its downwind counterpart $\tilde L$, both
 TVD for $h/\Delta x\le1$) is the example by which [Shu & Osher (1988)](/sources/shu-1988.md)
 (§II, p. 8) introduce downwinding.
+
+**One-dimensional, sinusoid and square wave for fifth-order SSP methods.**
+[Ruuth & Spiteri (2004)](/sources/ruuth-2004.md) (§5.3–5.4, Figs. 1–2), after Laney: $u_t+u_x=0$
+periodic on $[-1,1]$, $u_0=-\sin\pi x$ to $t=30$ (15 periods) with $\Delta x=\frac1{80}$, and
+$u_0=1$ for $\lvert x\rvert<\frac13$, 0 otherwise, to $t=4$ (two periods) with
+$\Delta x=\frac1{320}$; fifth-order finite-difference ENO with local Lax–Friedrichs flux
+splitting, $\ell_1$ errors against the effective CFL number $\frac1s\frac h{\Delta x}$ from 0.02
+until the run returns NaN. The [downwind-biased](/methods/downwind-ssp-runge-kutta.md)
+SSP(7,5), SSP(8,5), SSP(9,5) beat a six-step fifth-order SSP multistep method by more than
+350% on the sinusoid and 200–340% on the square wave; Fehlberg's fifth-order method is as good
+on the sinusoid, while SSP(9,5) beats it by 40% on the square wave.
 
 **One-dimensional, variable coefficient or with boundaries.** Babbar et al. (2022, §8.2,
 from Öffner and Ranocha) take $f=a(x)u$ with $a=x$, $u_0=\sin(12(x-0.1))$ on $[0.1,2\pi]$, and
@@ -376,6 +387,7 @@ both the slope and the count "drastically" (Zeifang & Schütz 2022, §4.1.1, Fig
 - [Gaburro et al. (2023)](/sources/gaburro-2023.md) — Table 1 (travelling bump).
 - [Doehring et al. (2024b)](/sources/doehring-2024-b.md) — §3.2 (Figs. 2–3).
 - [Sun & Shu (2021)](/sources/sun-2021.md) — numerical tests on upwind and central DG for linear advection.
+- [Ruuth & Spiteri (2004)](/sources/ruuth-2004.md) — §5.2–5.4 (Figs. 1–2).
 - [Ern & Guermond (2022)](/sources/ern-2022.md) — §4.2 (Eq. (42)), §4.3.1–4.3.2 (Tables 1–6), §4.4.1 (Eq. (44), Fig. 2, Table 7); HAL v2.
 - [Quezada de Luna & Ketcheson (2022)](/sources/quezadadeluna-2022.md) — §8.1 (Eq. (35), Tables 1–3), §8.5–8.7 (Eqs. (40)–(43), Figs. 6–7, Table 5); arXiv v1.
 - [Vermeire & Hedayati Nasab (2021)](/sources/vermeire-2021.md) — §4.3 (Table 1), §5.1 (Eq. (61), Table 2).

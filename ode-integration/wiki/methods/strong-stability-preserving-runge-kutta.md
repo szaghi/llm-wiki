@@ -5,7 +5,7 @@ description: "A Runge–Kutta method is SSP with coefficient $\\mathcal C$ when 
 status: established
 aliases: [SSP Runge–Kutta, SSPRK, SSPERK, TVD Runge–Kutta, Runge–Kutta type TVD time discretization, monotonicity-preserving Runge–Kutta, contractivity-preserving Runge–Kutta]
 tags: [ssp, runge-kutta, stability, explicit, structure-preserving]
-timestamp: 2026-12-12T09:40:00Z
+timestamp: 2026-12-12T10:30:00Z
 ---
 
 # Strong-stability-preserving (SSP) Runge–Kutta methods
@@ -135,7 +135,10 @@ SSP with coefficient 1 but "no longer $m$th-order accurate" (§3.1). They do not
   $b_j\le0$ in every explicit method of order $p>4$ (Eq. (9); see
   [order conditions](/results/runge-kutta-order-conditions.md)); they conclude that SSP
   methods of order 5 and higher need negative $\beta_{ij}$, i.e. the downwind operator.
-  The barrier is recalled by Fekete et al. (2022, §1.1),
+  With it, explicit fifth-order SSP methods exist: SSP(7,5), SSP(8,5) and SSP(9,5) of
+  [Ruuth & Spiteri (2004)](/sources/ruuth-2004.md), on
+  [downwind-biased SSP methods](/methods/downwind-ssp-runge-kutta.md); the barrier is a
+  statement about methods that use $f$ only. It is recalled by Fekete et al. (2022, §1.1),
   [Babbar et al. (2022)](/sources/babbar-2022.md) (§1, Ruuth–Spiteri),
   [Kuzmin et al. (2022)](/sources/kuzmin-2022.md) (§1, §3.1.1) and
   [Ciallella et al. (2022)](/sources/ciallella-2022.md) (Remark 3.1); the last two add the
@@ -169,7 +172,9 @@ SSP with coefficient 1 but "no longer $m$th-order accurate" (§3.1). They do not
   (1988, §II, pp. 12–13) had stated only that "Extensive searching seems to indicate that we
   cannot avoid negative constants $\beta_{ik}$ this time", for four stages, with seven
   order equations in sixteen unknowns. Gottlieb et al. (2001) do not state the order-5
-  barrier recalled above. Ruuth & Spiteri (2002, §1) note that Gottlieb–Shu's fourth-order
+  barrier recalled above. Ruuth & Spiteri (2004, §3.3, Thm. 3.9) strengthen it: with one evaluation of $f$
+  or $\tilde L$ per stage, no four-stage fourth-order method has $\mathcal C>0$ at all.
+  Ruuth & Spiteri (2002, §1) note that Gottlieb–Shu's fourth-order
   method pays "two additional evaluations" of $\tilde L$, which "typically leads to
   sub-optimal efficiency both in terms of the effective CFL coefficient and memory usage",
   and that five stages give a fourth-order method with nonnegative coefficients
@@ -266,7 +271,20 @@ coefficient $0.624$ in their normalization) and "do not claim" it optimal. Shu &
 (1988, Eq. (2.23)) also print a six-stage scheme with CFL coefficient $\frac7{30}$ that they
 present as a fifth-order method from Lambert's book (p. 143); as printed in the version read,
 its Butcher form gives $b^\top Ac=\frac8{45}$ instead of $\frac16$ *(compiler check, not in
-the sources)*, see the [Source page](/sources/shu-1988.md).
+the sources)*, see the [Source page](/sources/shu-1988.md). Ruuth & Spiteri (2004, §2) state
+the same of the journal version: the scheme was meant as the member $\sigma=\frac1{64}$,
+$\gamma=\frac12$ of Lawson's fifth-order family (their Eq. (2.4)), differs from it in
+$a_{31}$ and $a_{32}$, and "is only second order"; see
+[downwind-biased SSP methods](/methods/downwind-ssp-runge-kutta.md) (Qualifications).
+
+**Optimality of the third-order methods.** SSP(4,3) is optimal among four-stage
+third-order methods with nonnegative coefficients by the linear bound of Ruuth & Spiteri
+(2002); the numerically optimized five-stage third-order method, $\mathcal C\approx2.65$, is
+optimal because its $\mathcal C$ equals Kraaijevanger's threshold for linear constant-coefficient
+problems, which no nonlinear coefficient exceeds; the same argument covers SSP(3,3), SSP(4,3),
+the first- and second-order optima and SSP$(s,3)$ for $s\le9$, but "does not seem to be useful"
+above order 3 (Ruuth & Spiteri 2004, §2). Spiteri & Ruuth's five-stage fourth-order method
+coincides with Kraaijevanger's optimal five-stage fourth-order contractive method (§2).
 
 **Other explicit classes.** Gottlieb et al. (2001, §4.2) print a third-order SSP method in
 the two-register Williamson form with CFL coefficient 0.32 and report that a low-storage
@@ -315,6 +333,10 @@ SIAM J. Sci. Statist. Comput.)). Gottlieb et al. prove (§5):
   (Table 5.1, schemes 2 and 6, both attributed to Shu 1988, SIAM);
 - more steps raise the coefficient: Table 5.1 lists 15 methods of orders 2–5, e.g.
   $\frac23$ for four-step second order and $0.567$ for six-step third order;
+- with downwinding, explicit fifth-order SSP multistep methods exist; the most efficient
+  in print, a six-step scheme of Shu (1988, SIAM J. Sci. Statist. Comput.) with two $\tilde L$
+  terms, has $\mathcal C_{\mathrm{eff}}=0.065$ ([Ruuth & Spiteri 2004](/sources/ruuth-2004.md),
+  §1, Eq. (1.3); the scheme is on [downwind-biased SSP methods](/methods/downwind-ssp-runge-kutta.md));
 - five-step fourth-order methods with all coefficients nonnegative exist, with coefficient
   at most $\frac3{88}\approx0.034$ and $0.021$ found by search, which the authors say
   "disproves the belief that SSP schemes of order four or higher must have negative
@@ -392,7 +414,13 @@ tolerances than the others (Ranocha et al. 2025, §3, §4.2, §6, §8, Tables 1,
   $u_t=f(u)_x$, "the only difference is the change of upwind direction", $\tilde L$ costs as
   much as $f$, and when both are needed at the same stage cost and storage for that stage
   double, so "we would like to avoid negative $\beta_{i,k}$ as much as possible". Shu &
-  Osher's design goal is the fewest negative $\beta$ (p. 10). With $\tilde L$
+  Osher's design goal is the fewest negative $\beta$ (p. 10). Ruuth & Spiteri (2004, §2,
+  Thm. 2.3) state the hypothesis as strong stability of forward Euler with $f$ and backward
+  Euler with $\tilde L$ under the same bound, which restricts the gain to nondissipative
+  equations; they require each stage to evaluate either $f$ or $\tilde L$, count
+  evaluations as stages, and find no gain in $\mathcal C_{\mathrm{eff}}$ from downwinding at
+  orders 1–3 and the only explicit SSP methods of order 5; see
+  [downwind-biased SSP methods](/methods/downwind-ssp-runge-kutta.md). With $\tilde L$
   satisfying $\lVert y-h\tilde L(y)\rVert\le\lVert y\rVert$ for $h\le h_{\mathrm{FE}}$, Ketcheson
   built unconditionally SSP implicit methods of order 2, as recalled by Gottlieb et al.
   (2022, §1, Eq. (3)). Gottlieb et al. (2001, Prop. 6.2) state that in their implicit form
@@ -690,6 +718,7 @@ by the [energy method](/methods/runge-kutta-energy-method.md).
 - [Gottlieb et al. (2022)](/sources/gottlieb-2022.md) — §1 (Eqs. 2–5, SSP coefficient of implicit methods), §3 and Thm. 2 (IMEX), App. A (unconditional-SSP barrier).
 - [Biswas et al. (2025)](/sources/biswas-2025.md) — §2, Thm. 2.7, Cor. 2.8; §3.1.2–3.1.4 (linear SSP coefficient 1); Table 3.2.
 - [Ruuth & Spiteri (2002)](/sources/ruuth-2002.md) — §1, §2 (Thm. 2.2), §3 (Thm. 3.1, Eqs. (6a)–(6b)), §4 (Eq. (9), Thm. 4.1, Lemma 4.2).
+- [Ruuth & Spiteri (2004)](/sources/ruuth-2004.md) — §1 (Eq. (1.3)), §2 (Thm. 2.3, Eq. (2.4), optimality of the third-order methods), §3.3 (Thm. 3.9).
 - [Ranocha et al. (2022)](/sources/ranocha-2022.md) — §5, §5.5.2, Table 4, §7.2–7.3, App. A (Eqs. A.1–A.2), Suppl. Table 1.
 - [Sun & Shu (2021)](/sources/sun-2021.md) — §1 (coercive operators, contractivity).
 - [Sun et al. (2022)](/sources/sun-2022.md) — §1 (SSP versus noncoercive problems; Taylor polynomials in SSP form).

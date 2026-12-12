@@ -96,10 +96,11 @@ independent of every other bundle and agnostic of every other repository
 
 ## Status
 
-**Single-source ingestion 2026-12-12 (not yet committed):** Ruuth & Spiteri (2002),
-`ruuth-2002`, the two barriers on explicit SSP methods with nonnegative coefficients, added to the
-archive by the human with Ruuth & Spiteri (2004); 130 sources ingested, 145 concept pages, 4031
-bibliography entries.
+**Single-source ingestions 2026-12-12 (not yet committed):** Ruuth & Spiteri (2002),
+`ruuth-2002`, the two barriers on explicit SSP methods with nonnegative coefficients, and Ruuth &
+Spiteri (2004), `ruuth-2004`, the first explicit fifth-order SSP methods with downwind operators,
+both added to the archive by the human; one commit each. 131 sources ingested, 146 concept pages,
+4040 bibliography entries.
 
 **Single-source ingestion 2026-12-06 (committed 4cc396e):** Kennedy & Carpenter (2019),
 `kennedy-2019`, the fourth- and fifth-order sequel to the 2003 IMEX pairs, added to the archive

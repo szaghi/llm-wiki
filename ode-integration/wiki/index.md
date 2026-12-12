@@ -18,7 +18,7 @@ $q_{\mathrm w}$ weak stage order, $R(z)$ the stability function, $\mathcal C$
 the SSP coefficient, $\phi_k$ with the factorial normalization), and the
 [update log](/log.md).
 
-**Corpus:** complete — 130 sources: the 128 of the archive ingested in seven chunks, then, one at a time, [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md), the fourth- and fifth-order sequel to the 2003 IMEX pairs (2026-12-06), and [Ruuth & Spiteri (2002)](/sources/ruuth-2002.md), the order-4 barrier and the linear bound $s-p+1$ for SSP methods with nonnegative coefficients (2026-12-12). Chunk 1: two *Acta
+**Corpus:** complete — 131 sources: the 128 of the archive ingested in seven chunks, then, one at a time, [Kennedy & Carpenter (2019)](/sources/kennedy-2019.md), the fourth- and fifth-order sequel to the 2003 IMEX pairs (2026-12-06), [Ruuth & Spiteri (2002)](/sources/ruuth-2002.md), the order-4 barrier and the linear bound $s-p+1$ for SSP methods with nonnegative coefficients, and [Ruuth & Spiteri (2004)](/sources/ruuth-2004.md), the first explicit fifth-order SSP methods, with downwind operators (2026-12-12). Chunk 1: two *Acta
 Numerica* reviews ([Blanes et al. 2024](/sources/blanes-2024.md) on splitting,
 [Jin 2022](/sources/jin-2022.md) on asymptotic-preserving schemes), the
 B-series paper of [Ketcheson & Ranocha (2023)](/sources/ketcheson-2023.md), three
@@ -83,7 +83,8 @@ Irksome extensions, dual time stepping, and learned integrators. Chunk 7: ten fo
    the [Cahn–Hilliard equation](/benchmarks/cahn-hilliard-equation.md).
 4. **Nonlinear stability and structure.**
    [SSP Runge–Kutta methods](/methods/strong-stability-preserving-runge-kutta.md), which began as
-   [total variation diminishing](/definitions/total-variation-diminishing.md) time discretizations,
+   [total variation diminishing](/definitions/total-variation-diminishing.md) time discretizations
+   and pass order 4 only with [downwind operators](/methods/downwind-ssp-runge-kutta.md),
    versus [strong stability](/properties/strong-stability.md) for linear seminegative
    problems, proved with the [energy method](/methods/runge-kutta-energy-method.md)
    ([diagonal Padé schemes](/results/diagonal-pade-strong-stability.md),
