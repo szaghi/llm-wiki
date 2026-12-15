@@ -5,7 +5,7 @@ description: "A scheme on a curvilinear grid preserves a uniform flow exactly on
 status: established
 aliases: [freestream preservation, discrete metric identities, surface conservation law, uniform-flow preservation]
 tags: [free-stream-preservation, metric-identities, conservation]
-timestamp: 2026-11-08T21:01:00Z
+timestamp: 2026-12-15T10:48:02Z
 ---
 
 # Free-stream preservation
@@ -38,6 +38,17 @@ grid is generated at the half points too.
 
 On moving grids the same requirement extends to the time metric terms
 through the [geometric conservation law](/properties/geometric-conservation-law.md).
+[Abe et al. (2014)](/sources/abe-2014.md) put it as an equivalence: the strong
+conservation forms in Cartesian and in body-fitted coordinates transform into
+each other only if both the Leibniz rule and the metric identities hold, and
+for a uniform flux the identities alone suffice; so the identities secure the
+free stream in both frames.
+
+Free stream and global conservation are distinct on a deforming grid. Taking
+$\partial_t J$ from the discrete law in a split equation keeps a uniform flow
+but loses the sum of the conserved quantities over the domain; conservative
+time metrics and Jacobian keep both
+([Abe et al. 2013](/sources/abe-2013.md)).
 
 ## High order: three dimensions, errors, schemes
 
@@ -59,6 +70,10 @@ on stationary grids and whose violation causes instabilities with high-order
 schemes. How the identities are met — conservative forms, matching
 operators, and the special difficulty of upwind and WENO fluxes — is on
 [conservative metric evaluation](/methods/conservative-metric-evaluation.md).
+Finite-difference WENO in the solution-interpolating (alternative)
+formulation keeps the free stream to round-off on wavy, randomized and moving
+grids where standard flux-reconstructing WENO leaves errors near $10^{-3}$
+([Jiang, Shu & Zhang 2014](/sources/jiang-2014.md)).
 
 ## Beyond the metric identities: stability on curved elements
 
@@ -87,6 +102,9 @@ grids ([Bach et al. 2025](/sources/bach-2025.md)).
 - [Visbal & Gaitonde (2002)](/sources/visbal-2002.md) — §4.2.
 - [Kopriva (2006)](/sources/kopriva-2006.md) — §1.
 - [Deng et al. (2011)](/sources/deng-2011.md) — §1–§2.
+- [Abe et al. (2013)](/sources/abe-2013.md) — §1, §4.2.
+- [Abe et al. (2014)](/sources/abe-2014.md) — §2.1.
+- [Jiang, Shu & Zhang (2014)](/sources/jiang-2014.md) — §1, §4.1.
 - [Cicchino et al. (2022)](/sources/cicchino-2022.md) — Theorem 1, conclusions.
 - [Chen, Liu & Artola-Zúñiga (2025)](/sources/chen-2025.md) — abstract, §I.
 - [Bach et al. (2025)](/sources/bach-2025.md) — abstract.

@@ -1,5 +1,36 @@
 # Update log
 
+## 2026-12-15
+
+**Chunk 7 ingested (night protocol).** Sources: abe-2013, abe-2014,
+sjogreen-2014, jiang-2014, nonomura-2015 — the five metric papers already
+cited in the bibliography and named for ingestion, added to the archive by the
+owner (61 PDFs; 59 ingested, files 025 and 036 still misnamed).
+
+- Concept pages updated (3): methods/conservative-metric-evaluation
+  (commutativity reading of the conditions, asymmetric vs symmetric forms and
+  their geometric meaning, WENO split into a central part and a frozen
+  dissipation, the alternative-formulation WENO), properties/geometric-conservation-law
+  (conservative time metrics and Jacobian, time integration; contradiction
+  opened: Runge–Kutta steps with conservative time metrics),
+  properties/free-stream-preservation (frame equivalence, free stream vs
+  global conservation, WENO).
+- Registry extended: $\delta_t$, the discrete time-derivative operator.
+- Source pages created (5); root reading guide extended.
+- Bibliography: 106 references merged, 33 new entries (Crossref deposits;
+  jiang-2014 has none and is transcribed from the printed list), FLAGS 0
+  after resolutions:
+  pre-publication citations kept as their own entries (sjogreen-2013,
+  jiang-2013-b, abe-2012-b the ICCFD7 paper), distinct works rekeyed
+  (shu-1988-b, okada-2012-b, nonomura-2013-b), vinokur-2002 → vinokur-2001,
+  gaitonde-1999 (AIAA 99-0557) → gaitonde-1999-b; repair: jfthompson-1985
+  folded into thompson-1985; the Brown report form of jiang-2014 cited by
+  nonomura-2015 joins jiang-2013-b. 2164 entries; `--dupes` leaves the 6
+  shared-proceedings-title groups.
+- Deep lint of the touched pages: registry notation (order $r$, degree $k$;
+  no source-native $\tau$, $p$), no forbidden math delimiters, every new
+  Source page linked from the concept pages it supports.
+
 ## 2026-11-08
 
 **Chunk 6 ingested (night protocol, D33); archive complete.** Sources:

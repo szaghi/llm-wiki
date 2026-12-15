@@ -6,6 +6,54 @@ named page), printed inconsistencies, identity and metadata problems,
 bundle-fit suggestions, and questions left to the human. Not part of the
 OKF wiki; maintained by the compiler at every chunk.
 
+## Chunk 7 — 2013–2015: conservative time metrics and free-stream preserving WENO (2026-12-15)
+
+Sources (5): abe-2013, abe-2014, sjogreen-2014, jiang-2014, nonomura-2015,
+added to the archive by the owner (cited works of the bibliography). 59 of 61
+ingested (files 025 and 036 still misnamed), 20 concept pages plus the
+registry, 2164 bibliography entries.
+
+### Decisions for the human
+
+1. **Reading depth.** abe-2014 (41 pages): §§1–4 and §6 read, §5 by
+   structure and tables; jiang-2014 and nonomura-2015: method sections and
+   conclusions read, tests by results; abe-2013 and sjogreen-2014 in full.
+2. **Version read.** sjogreen-2014 is read with its corrigendum (J. Comput.
+   Phys. 338 (2017) 650, typographic errors in the Runge–Kutta formulas).
+3. **No Crossref deposit for jiang-2014** (Methods Appl. Anal.): its 14
+   references are transcribed from the printed list, the bundle's first
+   transcribed list.
+
+### Contradictions
+
+1. **Runge–Kutta steps with conservative time metrics**
+   ([geometric conservation law](wiki/properties/geometric-conservation-law.md)):
+   abe-2013 states that any linear operator, time included, satisfies the
+   discrete volume law and tests with a two-stage Runge–Kutta method;
+   sjogreen-2014 objects that Runge–Kutta methods are not linear and that
+   neither the identity nor the order was proved, and constructs methods that
+   satisfy both. Open: no ingested source measures the order of abe-2013's
+   scheme.
+
+### Identity and metadata
+
+- jiang-2014 prints Jiang and Shu (1996) as J. Comput. Phys. **181**; the
+  volume is 126 (181 is Visbal and Gaitonde 2002). It also prints Visbal's
+  initials as R. M. and Trépanier's as T. Y.
+- abe-2014 cites sjogreen-2014 and jiang-2014 in their 2013 pre-publication
+  forms: kept as sjogreen-2013 and jiang-2013-b (bundle law).
+- The deposits key two different 2012 papers of Abe et al. (the ICCFD7
+  symmetric-conservative paper and its geometric companion): abe-2012 and
+  abe-2012-b; sjogreen-2014's ICCFD7 citation is the latter.
+- Repair: jfthompson-1985 folded into thompson-1985 (Thompson, Warsi and
+  Mastin, *Numerical Grid Generation*), found by `--dupes`.
+
+### Bundle fit
+
+- All five also touch `curvilinear-metric-discretization` (GCL, metric
+  identities); jiang-2014 and nonomura-2015 touch `weno-teno`. Read here in
+  this bundle's notation (D12).
+
 ## Chunk 6 — 2026: shock fitting, AI survey, curved adaptation, hybrid DG, X-point coordinates, ALE MHD; closing sweeps (2026-11-08)
 
 Sources (6): muktieh-2026, owen-2026, coppeans-2026, keim-2026, shukla-2026,

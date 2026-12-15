@@ -1,11 +1,11 @@
 ---
 type: Method
 title: "Conservative metric evaluation"
-description: "Computing the metric terms of a curvilinear discretization in a conservative (curl) form with the same discrete operators as the flux divergence, so that the discrete metric identities hold: the Thomas–Lombard form, the conditions of the conservative metric method (outer operator equal to the flux operator, inner equal to outer), the symmetrical (coordinate-invariant) form, the curl forms for spectral elements, and why upwind and WENO fluxes break it."
+description: "Computing the metric terms of a curvilinear discretization in a conservative (curl) form with the same discrete operators as the flux divergence, so that the discrete metric identities hold: the Thomas–Lombard form, the conditions of the conservative metric method (outer operator equal to the flux operator, inner equal to outer), the symmetrical (coordinate-invariant) form and its geometric meaning, conservative time metrics on deforming grids, the curl forms for spectral elements, and why upwind and WENO fluxes break it and how they are repaired."
 status: established
-aliases: [conservative metric method, CMM, symmetrical conservative metric method, SCMM, conservative curl form, invariant curl form, Thomas–Lombard metrics]
+aliases: [conservative metric method, CMM, symmetrical conservative metric method, SCMM, conservative curl form, invariant curl form, Thomas–Lombard metrics, asymmetric conservative metrics, symmetric conservative metrics]
 tags: [free-stream-preservation, metric-identities, high-order, finite-difference]
-timestamp: 2026-11-08T21:07:00Z
+timestamp: 2026-12-15T10:47:02Z
 ---
 
 # Conservative metric evaluation
@@ -46,6 +46,17 @@ solution): the method applies to central schemes, including the weighted
 compact nonlinear scheme whose final difference is a linear central
 midpoint-to-node formula, but not to upwind or dissipative schemes.
 
+[Abe et al. (2013)](/sources/abe-2013.md) and [Abe et al. (2014)](/sources/abe-2014.md)
+state the condition as commutativity of the mixed operators, which holds when
+one linear operator is used for every difference in a given direction, the
+same on every grid line of that direction; its coefficients may change along
+the line, so one-sided boundary closures are allowed. The same reading
+extends to the time direction on moving grids
+([geometric conservation law](/properties/geometric-conservation-law.md)).
+[Sjögreen, Yee & Vinokur (2014)](/sources/sjogreen-2014.md) note that only the
+outer operators take part in the cancellation and that the operators may
+differ between directions.
+
 ## The symmetrical (coordinate-invariant) form
 
 [Deng et al. (2013)](/sources/deng-2013.md) average the two conservative
@@ -56,6 +67,17 @@ cell volume, so the face vectors enclose the cell; the geometric argument
 also proves $\delta^{\mathrm{in}}_i=\delta^{\mathrm o}_i=\delta_i$ necessary. On
 randomized grids the symmetrical method gives the most accurate and robust
 results with high-order weighted compact schemes.
+
+[Abe et al. (2014)](/sources/abe-2014.md) call the Thomas–Lombard form the
+*asymmetric* and the Vinokur–Yee form the *symmetric* conservative form, build
+both recursively in any dimension, and show for any linear high-order scheme
+that only the symmetric forms of the spatial metrics, the Jacobian and the
+time metrics have an exact-node-based geometric structure (at second order the
+Jacobian is the average of the eight cell volumes around the node). In their
+tests on randomized stationary grids (sixth-order compact) and randomly
+deforming grids (fourth-order central) the symmetric forms give lower vortex
+errors and more robust runs; they conclude that the symmetry matters whenever
+the grid has randomized, non-smooth components.
 
 ## Element-wise curl forms
 
@@ -86,14 +108,38 @@ points; making each pair share one half-point Jacobian and metric set makes
 the dissipation vanish in a uniform flow, for linear-upwind, WENO and hybrid
 schemes.
 
+## Splitting WENO: central part and frozen dissipation
+
+[Nonomura, Terakado, Abe & Fujii (2015)](/sources/nonomura-2015.md) rewrite the
+standard fifth-order finite-difference WENO flux as a sixth-order central flux,
+differenced with the conservative metrics, minus a numerical dissipation built
+from the split upwinding fluxes; in the dissipation the metrics of both points
+of every difference are frozen at the half point (the average of the two node
+values). The dissipation then vanishes for a uniform flow: the free stream is
+preserved on stationary grids, the formal order and the shock capturing are
+kept, the technique carries over to high-resolution variants (WENOCU), and a
+delta-wing computation that blows up with standard WENO runs through. Freezing
+the metrics over each stencil during flux splitting
+([Han, Xu & Liu 2022](/sources/han-2022.md), below) and sharing one half-point
+metric set in the dissipative differences
+([Zhu & Hu 2019](/sources/zhu-2019.md), above) act on the same part of the flux.
+
 ## WENO on the solution, and MHD
 
 The obstacle for finite-difference WENO is that it reconstructs fluxes.
 In the alternative formulation of Shu and Osher the WENO interpolation acts
 on the solution, and the flux difference is a linear central operation to
 which the conservative metric technique applies, so the free stream is
-preserved on stationary and moving curvilinear grids
-([Yu, Jiang & Zhang 2020](/sources/yu-2020.md)). For ideal MHD with
+preserved on stationary and moving curvilinear grids.
+[Jiang, Shu & Zhang (2014)](/sources/jiang-2014.md) build the flux at the half
+point from the WENO-interpolated states, a monotone two-point flux with the
+metrics interpolated by a fixed linear stencil, and linear corrections in the
+second and fourth derivatives of the transformed flux; for a uniform state the
+scheme is linear and the free stream is kept to round-off on wavy, randomized,
+spherical and moving grids, where standard WENO leaves errors near $10^{-3}$.
+Nonomura et al. (2015) state that this alternative-formulation WENO is
+analytically a variant of the weighted compact nonlinear scheme.
+[Yu, Jiang & Zhang (2020)](/sources/yu-2020.md) carry it to ideal MHD with
 unstaggered constrained transport, where the magnetic field is the discrete
 curl of a vector potential advanced by a Hamilton–Jacobi equation, Yu et al.
 note that a free stream needs a potential that is linear in physical space,
@@ -171,6 +217,11 @@ needed for free-stream preservation and entropy stability — hold.
 - [Nonomura, Iizuka & Fujii (2010)](/sources/nonomura-2010.md) — formulations, conclusion.
 - [Deng et al. (2011)](/sources/deng-2011.md) — §2–§3, §5.
 - [Deng et al. (2013)](/sources/deng-2013.md) — symmetrical conservative form, concluding remarks.
+- [Abe et al. (2013)](/sources/abe-2013.md) — §3.
+- [Abe et al. (2014)](/sources/abe-2014.md) — §3.3–§3.5, §4, §6.
+- [Sjögreen, Yee & Vinokur (2014)](/sources/sjogreen-2014.md) — §2.
+- [Jiang, Shu & Zhang (2014)](/sources/jiang-2014.md) — §1, §3, §5.
+- [Nonomura, Terakado, Abe & Fujii (2015)](/sources/nonomura-2015.md) — §1, §2.3, §4.
 - [Zhu & Hu (2019)](/sources/zhu-2019.md) — §3, §5.
 - [Yu, Jiang & Zhang (2020)](/sources/yu-2020.md) — introduction, method, conclusions.
 - [Cicchino et al. (2022)](/sources/cicchino-2022.md) — metric-term appendix.

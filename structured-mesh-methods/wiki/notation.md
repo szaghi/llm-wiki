@@ -4,7 +4,7 @@ title: "Notation registry"
 description: "Normative symbol registry of the bundle: physical and curvilinear coordinates, the mapping and its Jacobian matrix, covariant and contravariant base vectors, the metric tensor, metric terms and metric identities, moving grids and the geometric conservation law, grid-generation operators and control functions, variational functionals, equidistribution and monitor functions, element Jacobians, targets and quality metrics, and the flow symbols; every concept page writes mathematics in this notation, never in paper-native symbols."
 status: established
 tags: [notation, meta]
-timestamp: 2026-11-08T21:07:00Z
+timestamp: 2026-12-15T10:47:33Z
 ---
 
 # Notation registry
@@ -112,6 +112,7 @@ polynomial degree $k$.
 | $\mathbf q$ | conserved variables; $\hat{\mathbf q}=J\mathbf q$ in curvilinear coordinates |
 | $\boldsymbol{\mathcal F}=(\mathbf f_1,\dots,\mathbf f_d)$ | physical flux; contravariant flux $\hat{\mathbf f}^i=J\mathbf a^i\cdot\boldsymbol{\mathcal F}$ (moving grids: plus $J\xi^i_t\,\mathbf q$) |
 | $\delta_i$ | the discrete derivative operator applied to the fluxes in direction $\xi^i$ |
+| $\delta_t$ | the discrete time-derivative operator of a time step (a linear one- or multistep difference); on a moving grid it differences $J$ and enters the commutativity $\delta_t\delta_i=\delta_i\delta_t$ of the discrete geometric conservation law |
 | $\delta^{\mathrm o}_i$, $\delta^{\mathrm{in}}_i$ | outer and inner discrete operators of the conservative metric forms (e.g. $J\xi_x=\delta^{\mathrm o}_\zeta(z\,\delta^{\mathrm{in}}_\eta y)-\delta^{\mathrm o}_\eta(z\,\delta^{\mathrm{in}}_\zeta y)$) |
 | $\mathcal I_k$ | interpolation onto polynomials of degree $k$ (element-wise) |
 | $r$; $k$ | order of accuracy; polynomial degree of a discretization |

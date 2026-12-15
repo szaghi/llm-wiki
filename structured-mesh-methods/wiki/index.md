@@ -80,6 +80,12 @@ of curved meshes ([Coppeans et al. 2026](/sources/coppeans-2026.md)),
 entropy-stable DG on curvilinear hybrid meshes ([Keim et al. 2026](/sources/keim-2026.md)),
 field-aligned coordinates through X-points ([Shukla et al. 2026](/sources/shukla-2026.md))
 and high-order ALE MHD with mesh smoothing ([Mao & Xi 2026](/sources/mao-2026.md)).
+Chunk 7 (2013–2015) adds five papers on metrics for moving and WENO
+discretizations: conservative time metrics and Jacobian on deforming grids
+([Abe et al. 2013](/sources/abe-2013.md), [2014](/sources/abe-2014.md),
+[Sjögreen et al. 2014](/sources/sjogreen-2014.md)) and free-stream preserving
+finite-difference WENO ([Jiang et al. 2014](/sources/jiang-2014.md),
+[Nonomura et al. 2015](/sources/nonomura-2015.md)).
 
 ## Reading guide
 

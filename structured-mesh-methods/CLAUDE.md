@@ -31,7 +31,7 @@ again here, in this bundle's notation.
 ## Corpus
 
 - Primary archive: `~/papers/mosaic/structured-mesh/*.pdf` (read-only;
-  Layer 1), 56 PDFs at founding (2026-11-08), named
+  Layer 1), 56 PDFs at founding (2026-11-08), 61 since chunk 7 (2026-12-15), named
   `year_Crossref_Venue_Surname_Title-prefix.pdf`. Papers added later are
   ingested in further chunks, found with
   `tools/worklist.sh structured-mesh-methods`.
@@ -89,6 +89,11 @@ again here, in this bundle's notation.
 - Commits: `docs(structured-mesh-methods): ingest chunk N: <slugs>`.
 
 ## Status
+
+**Chunk 7 staged 2026-12-15 (night protocol):** 5 papers of 2013–2015 added to the archive by the owner (abe-2013,
+abe-2014, sjogreen-2014, jiang-2014, nonomura-2015); 59 of 61 ingested (files 025 and 036 still misnamed), 20 concept
+pages plus the registry, 2164 bibliography entries, one contradiction open (Runge–Kutta steps with conservative time
+metrics).
 
 **Chunk 6 committed 2026-11-09 (7859531): archive complete,** 54 of 56 ingested (files 025 and 036 are not
 the papers they are named after), 20 concept pages plus the registry, 2132
