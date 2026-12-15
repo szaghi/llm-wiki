@@ -6,7 +6,7 @@ status: established
 symbol: "$\\delta_h$"
 aliases: [discrete delta function, smoothed delta function, semidiscrete delta function, Peskin delta function, kernel function]
 tags: [immersed-boundary, delta-function, coupling-operator, diffuse-interface]
-timestamp: 2026-11-08T18:10:00Z
+timestamp: 2026-12-15T10:54:23Z
 ---
 
 # Regularized delta function $\delta_h$
@@ -89,6 +89,14 @@ significant differences with other kernels and note that the moment
 conditions require a uniform grid near the body.
 [Mittal & Iaccarino (2005)](/sources/mittal-2005.md) compare four
 distribution functions used in the literature (their Fig. 2b).
+For the surface stresses of a constraint-based method the kernel's
+**smoothness** matters more than its moment conditions:
+[Goza et al. (2016)](/sources/goza-2016.md) find that with smoother kernels (a
+$C^1$ 3-point kernel smoothed to $C^2$ and $C^3$, and a Gaussian) the
+spurious high-frequency stress components can be filtered and the stresses
+converge, while for the less smooth ones filtering also removes physical
+content; they warn that a support too narrow makes a kernel less compact in
+frequency ([immersed boundary projection method](/methods/immersed-boundary-projection-method.md)).
 
 ## B-spline kernels
 
@@ -108,3 +116,4 @@ and non-uniform grids need other constructions.
 - [Uhlmann (2005)](/sources/uhlmann-2005.md) — §3, §5.
 - [Taira & Colonius (2007)](/sources/taira-2007.md) — §3.2.
 - [Griffith & Patankar (2020)](/sources/griffith-2020.md) — discretization.
+- [Goza et al. (2016)](/sources/goza-2016.md) — §2, §3.

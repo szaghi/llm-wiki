@@ -29,7 +29,7 @@ immersed boundaries on overlapping grids also live in
 ## Corpus
 
 - Primary archive: `~/papers/mosaic/immersed-boundary/*.pdf` (read-only;
-  Layer 1), 57 PDFs at founding (2026-11-08), 65 since chunk 7 (2026-11-13), named
+  Layer 1), 57 PDFs at founding (2026-11-08), 65 since chunk 7 (2026-11-13), 68 since chunk 8 (2026-12-15), named
   `year_Crossref_Venue_Surname_Title-prefix.pdf`. Papers added later are
   ingested in further chunks, found with
   `tools/worklist.sh immersed-boundary-methods`.
@@ -88,6 +88,10 @@ immersed boundaries on overlapping grids also live in
 - Commits: `docs(immersed-boundary-methods): ingest chunk N: <slugs>`.
 
 ## Status
+
+**Chunk 8 staged 2026-12-15 (night protocol):** 3 papers added to the archive by the owner (saye-2015, goza-2016,
+saye-2022); 68 of 68 ingested, 33 concept pages plus the registry, 2843 bibliography entries, one contradiction open
+(spurious-force-oscillations).
 
 **Chunk 7 committed 2026-11-13 (85b392f):** the 8 papers of the owner's
 moving-cut-cell list (1993–2023); 65 of 65 ingested, 32 concept pages plus

@@ -5,7 +5,7 @@ description: "Stabilization of cut-cell discretizations that combines a small cu
 status: established
 aliases: [cell merging, cell linking, cell combination, virtual cell merging]
 tags: [cut-cell, small-cell, moving-boundary, conservation, stability]
-timestamp: 2026-11-13T05:47:00Z
+timestamp: 2026-12-15T10:54:23Z
 ---
 
 # Cell merging for cut cells
@@ -95,6 +95,12 @@ those of a well-posed root element through a discrete extension operator,
 which keeps the condition number bounded independently of the cut
 ([Badia, Dilip & Verdugo 2023](/sources/badia-2023.md), §1–§2; see
 [CutFEM](/methods/cutfem.md) for the ghost-penalty alternative).
+In an embedded-boundary discontinuous Galerkin method a cut cell is small
+when less than 20 % of its volume lies in the domain, and is merged with the
+face neighbour of largest domain volume, giving standard, curved and merged
+curved elements; the integrals over curved elements come from
+[quadrature on implicitly defined domains](/methods/implicit-domain-quadrature.md)
+([Saye 2015](/sources/saye-2015.md), §5).
 
 # Citations
 
@@ -105,3 +111,4 @@ which keeps the condition number bounded independently of the cut
 - [Schneiders et al. (2013)](/sources/schneiders-2013.md) — §4–§6.
 - [Schneiders et al. (2016)](/sources/schneiders-2016.md) — §3.8.
 - [Badia, Dilip & Verdugo (2023)](/sources/badia-2023.md) — §1–§2.
+- [Saye (2015)](/sources/saye-2015.md) — §5.

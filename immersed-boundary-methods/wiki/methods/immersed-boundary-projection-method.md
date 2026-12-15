@@ -5,7 +5,7 @@ description: "Taira and Colonius's formulation that treats the immersed-boundary
 status: established
 aliases: [IBPM, IB projection method, Lagrange-multiplier immersed boundary method]
 tags: [immersed-boundary, projection, lagrange-multiplier, incompressible, delta-function]
-timestamp: 2026-11-08T18:08:00Z
+timestamp: 2026-12-15T10:54:44Z
 ---
 
 # Immersed boundary projection method
@@ -58,6 +58,32 @@ gradients apply.
   at $Re=20$, $40$, $200$ and an impulsively started cylinder; not limited to
   rigid bodies (§5).
 
+## Surface stresses
+
+The velocity converges, but the boundary force obtained from the constraint
+does not represent the physical surface stress: it oscillates along the body,
+and in some methods the force coefficients oscillate in time.
+[Goza, Liska, Morley & Colonius (2016)](/sources/goza-2016.md) trace this to
+the equation the force satisfies. Multiplying the momentum equation by the
+regularized delta $\delta_h$ and integrating gives, for the Lagrangian force
+density $\mathbf F$,
+
+$$\int_\Omega\int_\Gamma \mathbf F(\mathbf s')\,\delta_h(\mathbf x-\mathbf X(\mathbf s'))\,\delta_h(\mathbf x-\mathbf X(\mathbf s))\,ds'\,d\mathbf x=\int_\Omega\big[(\partial_t-\nu\nabla^2)\mathbf u+\mathbf u\cdot\nabla\mathbf u+\nabla p\big]\,\delta_h(\mathbf x-\mathbf X(\mathbf s))\,d\mathbf x,$$
+
+an integral equation of the first kind: its kernel is continuous for any
+finite $h$, so its inverse is unbounded and the high-frequency components of
+the computed force are amplified. Had the Dirac delta been kept, the equation
+would give the force directly. The smoother the kernel, the faster the exact
+stress's high-frequency content decays, so those components can be filtered:
+the post-processing $\tilde{\mathbf F}=EWH\mathbf F$, with $W$ diagonal,
+$W_{ii}=1/(H\mathbf 1)_i$ where the spread field is nonzero, convolves the force
+with a kernel of regularized deltas and keeps its integral. Filtered stresses
+are better for every kernel, but they converge to the physical stress only
+for sufficiently smooth ones (shown with kernels of increasing smoothness up
+to a Gaussian); the velocity field is untouched. Tests: a model Poisson
+problem, flow in and around a rotating cylinder, and a cylinder in cross-flow.
+
 # Citations
 
 - [Taira & Colonius (2007)](/sources/taira-2007.md) — §1–§5.
+- [Goza, Liska, Morley & Colonius (2016)](/sources/goza-2016.md) — §1–§3, §6.

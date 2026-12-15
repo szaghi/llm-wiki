@@ -4,7 +4,7 @@ title: "Notation registry"
 description: "Normative symbol registry of the bundle: Eulerian and Lagrangian descriptions, the immersed boundary and its configuration, regularized delta functions and the spreading and interpolation operators, forcing, penalization, cut-cell geometry and redistribution, interface jumps, level sets and ghost states, and the compressible-flow symbols; every concept page writes mathematics in this notation, never in paper-native symbols."
 status: established
 tags: [notation, meta]
-timestamp: 2026-11-08T18:48:00Z
+timestamp: 2026-12-15T10:54:23Z
 ---
 
 # Notation registry
@@ -144,6 +144,7 @@ $[w]=w^+-w^-$.
 | $\sigma(\mathbf s)$ | strength of a singular (single-layer) source on $\Gamma$ |
 | $(\xi,\zeta)$ | local normal and tangential coordinates at a point of $\Gamma$ |
 | $\phi(\mathbf x,t)$ | level-set function; $\Gamma=\{\phi=0\}$; signed distance near $\Gamma$ |
+| $U$, $n_q$ | hyperrectangular cell (constraint cell) of an implicit-domain quadrature, which integrates over $U\cap\{\phi<0\}$ and $U\cap\Gamma$; number of nodes of its one-dimensional rule |
 | superscript $G$ | ghost value (ghost cell, ghost node, ghost fluid) |
 
 ## Clashes kept on purpose

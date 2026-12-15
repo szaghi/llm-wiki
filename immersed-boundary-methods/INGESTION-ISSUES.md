@@ -6,6 +6,43 @@ named page), printed inconsistencies, identity and metadata problems,
 bundle-fit suggestions, and questions left to the human. Not part of the
 OKF wiki; maintained by the compiler at every chunk.
 
+## Chunk 8 — 2015–2022: surface stresses and implicit-domain quadrature (2026-12-15)
+
+Sources (3): saye-2015, goza-2016, saye-2022, cited works added to the
+archive by the owner. 68 of 68 ingested, 33 concept pages plus the registry,
+2843 bibliography entries.
+
+### Decisions for the human
+
+1. **Versions read.** goza-2016: arXiv:1603.02306v1 (submitted manuscript);
+   saye-2022: arXiv:2105.08857v2 (accepted manuscript); metadata from the
+   versions of record. saye-2015: version of record.
+2. **New page** methods/implicit-domain-quadrature: two sources present the
+   method as their contribution (granularity rule 1).
+3. **osher-2004** (cited by jones-2026) is deposited with the DOI of a book
+   review in Appl. Mech. Rev. 57:B15, while saye-2015 and saye-2022 cite the
+   Springer book itself (osher-2003). Kept distinct; folding jones-2026's
+   citation onto the book is a judgement left to you.
+
+### Contradictions
+
+None opened.
+
+### Identity and metadata
+
+- saye-2022's deposit gives only the author for five references (Bailey
+  twice, Gunderman, Saye's Algoim, Vanherck); completed from the printed
+  list with their printed years (2006, 2014, 2021, 2019, 2020).
+- saye-2015's deposit gives only the series title of Hesthaven and
+  Warburton's book; completed from the printed list.
+- goza-2016's deposit dates Roshko's NACA note 1953 (printed 1954) and gives
+  no year for Belov et al. (AIAA 95-0049); both mapped to existing keys.
+
+### Bundle fit
+
+- saye-2015 and saye-2022 also fit `orthogonal-polynomials-and-quadrature`;
+  read here in this bundle's notation (D12).
+
 ## Chunk 7 — moving bodies across fixed grids: cell merging, GCL, smooth moving cut cells, space-time aggregation (2026-11-13)
 
 Sources (8), the papers of the owner's `fossil-wp3-moving-cut-cells.bib`

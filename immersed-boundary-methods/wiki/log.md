@@ -1,5 +1,36 @@
 # Update log
 
+## 2026-12-15
+
+**Chunk 8 ingested (night protocol).** Sources: saye-2015, goza-2016,
+saye-2022, three cited works added to the archive by the owner (68 of 68
+ingested). saye-2015 is the version of record; goza-2016 and saye-2022 are
+read in their arXiv versions (1603.02306v1, 2105.08857v2).
+
+- New concept page: methods/implicit-domain-quadrature (height-function
+  dimension reduction, multi-component polynomial cells, use in an
+  embedded-boundary DG method).
+- Updated: methods/immersed-boundary-projection-method (surface stresses: a
+  first-kind integral equation, the filter), operators/regularized-delta-function
+  (kernel smoothness for surface stresses), methods/cutfem (high-order
+  cut-element quadrature), methods/cell-merging (embedded-boundary DG
+  merging rule); root index and reading guide.
+- Registry extended: $U$ and $n_q$, the cell and the one-dimensional node
+  count of an implicit-domain quadrature.
+- Source pages created (3).
+- Bibliography: 138 references merged, 76 new entries, from the Crossref
+  deposits (bib_merge FLAGS 0 after resolutions): deposited entries without a
+  year or title completed from the printed lists (bailey-2006, bailey-2014,
+  gunderman-2021, saye-2019 Algoim, vanherck-2020, hesthaven-2008) and
+  aliased to existing keys (douglas-1976, belov-1995); distinct works
+  rekeyed (liu-1998-b, sommariva-2009-b); roshko-1953 → roshko-1954;
+  mos-1999 (garbled author) → moes-1999; kept distinct: the Osher–Fedkiw
+  book (osher-2003) and its review (osher-2004), Wen's 1-D, 2-D, 3-D papers.
+  2843 entries; `--dupes` 0 groups.
+- Deep lint of the touched pages: registry notation (polynomial degree $k$,
+  $n_q$ for the node count; the projection page keeps the matrices $E$, $H$
+  it already defines), no forbidden math delimiters.
+
 ## 2026-11-13
 
 **Chunk 7 ingested (night protocol).** Sources: bayyuk-1993, murman-2003,

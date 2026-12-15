@@ -89,6 +89,10 @@ the geometric-conservation origin of spurious pressure oscillations
 [Schneiders et al. 2016](/sources/schneiders-2016.md)), moving-boundary flux
 stabilization ([Bennett et al. 2018](/sources/bennett-2018.md)) and space-time
 aggregated finite elements ([Badia et al. 2023](/sources/badia-2023.md)).
+Chunk 8 (2026-12-15) adds three papers: accurate surface stresses and forces
+of constraint-based immersed boundary methods ([Goza et al. 2016](/sources/goza-2016.md))
+and high-order quadrature on implicitly defined cut cells ([Saye 2015](/sources/saye-2015.md),
+[Saye 2022](/sources/saye-2022.md)).
 
 ## Reading guide
 
@@ -123,7 +127,9 @@ aggregated finite elements ([Badia et al. 2023](/sources/badia-2023.md)).
    [CutFEM](/methods/cutfem.md), the finite-element counterpart, and the
    [shifted boundary method](/methods/shifted-boundary-method.md), which avoids
    cut cells; [state redistribution](/methods/state-redistribution.md), the
-   second-order successor of flux redistribution.
+   second-order successor of flux redistribution; and
+   [quadrature on implicitly defined domains](/methods/implicit-domain-quadrature.md),
+   the high-order integrals over cut cells and elements these methods need.
 5. **High order and compressible flow.**
    [High-order immersed boundary treatments for compressible flow](/methods/high-order-immersed-boundary.md):
    inverse Lax–Wendroff, polynomial weighted-least-squares ghost values with

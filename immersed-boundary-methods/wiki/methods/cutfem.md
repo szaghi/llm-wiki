@@ -5,7 +5,7 @@ description: "Unfitted finite element framework in which the geometry is represe
 status: established
 aliases: [cut finite element method, unfitted Nitsche method, Nitsche fictitious domain method]
 tags: [cutfem, finite-element, nitsche, ghost-penalty, unfitted, level-set, small-cell]
-timestamp: 2026-11-13T05:47:00Z
+timestamp: 2026-12-15T10:54:23Z
 ---
 
 # CutFEM (cut finite element method)
@@ -43,7 +43,9 @@ parameters (§1).
   constants independent of the cut (§2.2, §3).
 - **Geometry and quadrature**: the level set is reconstructed piecewise
   linearly and integrals over cut elements use a sub-triangulation (§4); the
-  open-source libCutFEM builds on FEniCS/DOLFIN (§5).
+  open-source libCutFEM builds on FEniCS/DOLFIN (§5). High-order cut-element
+  integrals can instead be computed on the implicit geometry itself
+  ([quadrature on implicitly defined domains](/methods/implicit-domain-quadrature.md)).
 
 ## Problems covered
 
