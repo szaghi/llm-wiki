@@ -1,5 +1,29 @@
 # Directory Update Log
 
+## 2026-12-16
+
+* **Ingested [Sinclair & Cui (2017)](/sources/sinclair-2017.md)** (Phys.
+  Fluids 29:026102), added to this bundle's archive at the owner's request as a
+  quantitative reference for the stand-off of the
+  [supersonic cylinder](/benchmarks/supersonic-cylinder-flow.md): a closed-form
+  stand-off from the modified Newtonian sonic point and a fitted
+  reduction-rate closure, checked against second-order Euler runs and
+  experiments in a figure only.
+  * Updated [supersonic cylinder flow](/benchmarks/supersonic-cylinder-flow.md):
+    the stand-off paragraph, with the closure's status (fitted, no stated
+    accuracy, no tabulated numerical value) and the compiler's evaluation
+    $\delta_{\mathrm{so}}/R_{\mathrm b} = 0.734$ at $\mathrm{Ma}_\infty = 3$.
+  * **Notation extension:** section "Blunt-body stand-off" in the
+    [registry](/notation.md): $\mathrm{Ma}_\infty$, $\mathrm{Ma}_2$,
+    $\delta_{\mathrm{so}}$, $R_{\mathrm b}$, $C_p$, $C_{p,\max}$, $C_{p,\mathrm s}$,
+    $\theta_{\mathrm s}$, $\beta_{\mathrm s}$.
+  * Bibliography: 55 references merged (48 new); `ren-2003` of the printed
+    list resolved to `ren-2003-b` (Comput. Fluids 32:1379, the rotated-Riemann
+    paper); `yang-1986` and `yang-1987` confirmed distinct; Moretti (1987)
+    printed with the title "Computation of flows with shocks".
+  * Root [index](/index.md) corpus count 145; [sources](/sources/index.md)
+    index.
+
 ## 2026-10-16
 
 * **Ingested [Bhole et al. (2023)](/sources/bhole-2023.md)** (HAL preprint

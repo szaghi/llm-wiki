@@ -5,7 +5,7 @@ description: "Mach 3 flow past a unit cylinder computed on a Cartesian grid that
 status: established
 aliases: [Mach 3 cylinder, bow shock around a cylinder, supersonic cylinder]
 tags: [benchmark, euler, 2d, boundary-treatment, cartesian-grid, steady]
-timestamp: 2026-10-12T00:00:00Z
+timestamp: 2026-12-16T00:00:00Z
 ---
 
 # Supersonic flow past a circular cylinder
@@ -38,8 +38,22 @@ shock. Details differ between papers:
 * Third-order convection–diffusion ILW with an isothermal no-slip wall
   captures it on a Cartesian grid ([Lu et al. (2016)](/sources/lu-2016.md), §3).
 
-All results are qualitative contour plots; no paper reports a
+All results are qualitative contour plots; none of these papers reports a
 quantitative measure such as the shock stand-off distance.
+
+**Stand-off distance.** [Sinclair & Cui (2017)](/sources/sinclair-2017.md)
+give a closed form for the inviscid stand-off of a circular cylinder
+($\gamma = 1.4$, eq. 32): the modified Newtonian surface sonic point and a
+linear Mach-number profile on the stagnation line, with one factor set by
+matching two reduction-rate parameters. At $\mathrm{Ma}_\infty = 3$ it gives
+$\delta_{\mathrm{so}}/R_{\mathrm b} = 0.734$ (compiler's evaluation; the paper
+plots it only). The authors find it in "excellent agreement" with their
+second-order Roe finite-volume Euler runs and with experiments (Alperin
+1950, Kim 1956) for $\mathrm{Ma}_\infty$ = 1.35 to 6, in a figure only: no
+computed or measured value is tabulated and no accuracy is stated. The
+closure is fitted, so it is not a converged numerical reference; a
+grid-converged stand-off for this benchmark is not reported in this
+bundle's sources.
 
 **Not to be confused with** the Mach 20 cylinder on a body-fitted grid
 used to provoke the carbuncle ([hypersonic blunt-body test](/benchmarks/hypersonic-blunt-body.md);
@@ -51,3 +65,4 @@ used to provoke the carbuncle ([hypersonic blunt-body test](/benchmarks/hyperson
 2. [Lu et al. (2021)](/sources/lu-2021.md), Example 3.11.
 3. [Lu et al. (2016)](/sources/lu-2016.md), §3.
 4. [Simon & Mandal (2019)](/sources/simon-2019.md), §9.4.
+5. [Sinclair & Cui (2017)](/sources/sinclair-2017.md), eq. 32, Fig. 7.

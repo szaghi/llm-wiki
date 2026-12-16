@@ -404,3 +404,12 @@ Added 2026-10-08 (batch 2, with the modified-wavenumber definition; dated from t
 | $\chi_{\mathrm p}$ | dimensionless pressure-gradient shock sensor $h_{\mathrm e}\vert\nabla p\vert/p$ (subscripted, so distinct from the dense-output fraction $\chi$ and the TENO measure $\chi_k$) |
 | $\dot p_{\mathrm{op}}$, $\dot p_{\mathrm{src}}$ | magnitudes of the rate of change of the pressure produced by the differential operator and by the source terms, through the chain rule on the evolved variables |
 | $\zeta_{\mathrm{BDF}}$, $\theta_{\mathrm{BDF}}$ | parameters of the implicit three-level family $\zeta_{\mathrm{BDF}} = 0$, $\theta_{\mathrm{BDF}} = \tfrac12$ (Crank–Nicolson), $\zeta_{\mathrm{BDF}} = \tfrac12$, $\theta_{\mathrm{BDF}} = 1$ (BDF2), $\zeta_{\mathrm{BDF}} = 0$, $\theta_{\mathrm{BDF}} = 1$ (backward Euler) (subscripted, so distinct from the cell coordinate $\zeta$ and the limiter $\theta$) |
+
+## Blunt-body stand-off (sinclair-2017, 2026-12-16)
+
+| Symbol | Meaning |
+|---|---|
+| $\mathrm{Ma}_\infty$, $\mathrm{Ma}_2$ | free-stream Mach number, and the Mach number just behind a normal shock on the stagnation streamline |
+| $\delta_{\mathrm{so}}$ | bow-shock stand-off distance: from the body's stagnation point to the shock on the stagnation streamline (subscripted, so distinct from the TENO cutoff $\delta_k$, the DMP relaxation $\delta_{\mathrm{DMP}}$ and the preconditioning $\delta_{\mathrm{pc}}$); given over the radius $R_{\mathrm b} = D/2$ or the diameter $D$, as each page states |
+| $C_p$, $C_{p,\max}$, $C_{p,\mathrm s}$ | pressure coefficient $2(p - p_\infty)/(\gamma\,\mathrm{Ma}_\infty^2 p_\infty)$ on the body surface, its stagnation-point value, and its value at the surface sonic point |
+| $\theta_{\mathrm s}$, $\beta_{\mathrm s}$ | inclination of the body surface to the free stream at the surface sonic point, and its complement $\beta_{\mathrm s} = \pi/2 - \theta_{\mathrm s}$ (on a unit cylinder, the arc angle from the stagnation point to the sonic point) |
