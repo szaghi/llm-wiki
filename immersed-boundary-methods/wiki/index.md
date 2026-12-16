@@ -21,7 +21,7 @@ spreading and interpolation, $\eta$ and $\chi_s$ the penalization parameter and
 body mask, $\kappa$ the cut-cell volume fraction, $\phi$ the level set), and the
 [update log](/log.md).
 
-**Corpus:** all 65 archived papers ingested in 7 chunks. Chunk 1 holds
+**Corpus:** all 70 archived papers ingested in 9 chunks. Chunk 1 holds
 the founding papers of 1972–2002:
 [Peskin (1972)](/sources/peskin-1972.md) invents the immersed boundary method
 for heart valves, and [Peskin (2002)](/sources/peskin-2002.md) gives its
@@ -93,6 +93,10 @@ Chunk 8 (2026-12-15) adds three papers: accurate surface stresses and forces
 of constraint-based immersed boundary methods ([Goza et al. 2016](/sources/goza-2016.md))
 and high-order quadrature on implicitly defined cut cells ([Saye 2015](/sources/saye-2015.md),
 [Saye 2022](/sources/saye-2022.md)).
+Chunk 9 (2026-12-16) adds two validation references for the cylinder: the
+pseudo-spectral reference solution at $Re=40$ ([Gautier et al. 2013](/sources/gautier-2013.md))
+and compressible DNS of the laminar cylinder for $M\le0.5$
+([Canuto & Taira 2015](/sources/canuto-2015.md)).
 
 ## Reading guide
 

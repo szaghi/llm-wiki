@@ -71,6 +71,9 @@ $[w]=w^+-w^-$.
 | $\mathbf U_\ell$ | velocity interpolated at Lagrangian point $\ell$ |
 | $Re$, $M$, $St$ | Reynolds, Mach and Strouhal numbers |
 | $C_D$, $C_L$ | drag and lift coefficients |
+| $C_p$ | pressure coefficient $(p - p_\infty)/(\tfrac12\rho_\infty U_\infty^2)$ on a body surface (added 2026-12-16, chunk 9) |
+| $L_w$, $\theta_{\mathrm{sep}}$ | length of the closed recirculation region behind a body, measured from its rear stagnation point, and the separation angle, measured from the front stagnation point unless the page says otherwise (added 2026-12-16, chunk 9) |
+| $r_\infty$ | radius of the outer boundary of a circular computational domain around a body, in diameters (added 2026-12-16, chunk 9) |
 | $\mathbf q$ | conserved variables of a compressible system ($\rho$, $\rho\mathbf u$, $E$) |
 | $E$, $e$ | total energy per unit volume, internal energy per unit mass |
 | $\gamma$ | ratio of specific heats |

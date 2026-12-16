@@ -1,5 +1,28 @@
 # Update log
 
+## 2026-12-16
+
+**Chunk 9 ingested (night protocol).** Sources: gautier-2013, canuto-2015,
+two validation references for the cylinder added to the archive by the owner
+(70 of 70 ingested), both read in the version of record.
+
+- Updated: benchmarks/flow-past-circular-cylinder (new section "Reference
+  values at $Re=40$": the spectral reference, the domain effect, the 10 %
+  scatter of the literature; the compressible section gains Canuto & Taira's
+  tabulated shift with $M$); root index (corpus 70 in 9 chunks; the chunk 9
+  sentence; the stale "65 in 7 chunks" corrected).
+- Registry extended: $C_p$, $L_w$, $\theta_{\mathrm{sep}}$, $r_\infty$.
+- Source pages created (2).
+- Bibliography: 84 references merged, 52 new entries, transcribed from the
+  printed lists (no Crossref deposit read); bib_merge FLAGS 0 after one
+  resolution: canuto-2015's Williamson (1988) Phys. Fluids 31:3165 rekeyed
+  williamson-1988-c (williamson-1988-b is the J. Fluids Struct. paper).
+  Gautier's year misprints for ye-1999 (2006) and tseng-2003 (2007) recorded
+  as notes. 2896 entries.
+- Deep lint of the touched pages: registry notation ($\theta_{\mathrm{sep}}$
+  from the front, Canuto & Taira's rear-measured angle mapped in their
+  notation map), links, index lines.
+
 ## 2026-12-15
 
 **Chunk 8 ingested (night protocol).** Sources: saye-2015, goza-2016,

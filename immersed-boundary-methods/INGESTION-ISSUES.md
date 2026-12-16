@@ -6,6 +6,44 @@ named page), printed inconsistencies, identity and metadata problems,
 bundle-fit suggestions, and questions left to the human. Not part of the
 OKF wiki; maintained by the compiler at every chunk.
 
+## Chunk 9 — validation references for the cylinder (2026-12-16)
+
+Sources (2): gautier-2013, canuto-2015, added to the archive by the owner as
+validation references (ADAM #178, decision D12). 70 of 70 ingested.
+
+### Decisions for the human
+
+1. **Reference lists transcribed** from the printed lists, not from Crossref
+   deposits (no network lookup in this session); the keys follow the bundle
+   convention, metadata as printed, corrected years recorded as notes.
+2. **Bundle fit:** canuto-2015 is not an immersed-boundary paper. It is
+   filed here as the compressible reference of the cylinder benchmark, where
+   its earlier citations (huang-2024, turner-2024) already sit.
+
+### Contradictions
+
+None opened. Recorded on the Source pages and the benchmark: canuto-2015's
+$C_D = 1.54$ at $Re = 40$, $M = 0$ against gautier-2013's 1.49 (a domain and
+order effect, not a contradiction of the physics; the wake lengths agree, 2.24).
+
+### Identity and metadata
+
+- gautier-2013 prints Ye et al. (J. Comput. Phys. 156:209) with 2006 and
+  Tseng & Ferziger (192:593) with 2007; mapped to ye-1999 and tseng-2003.
+- gautier-2013 prints "Russel" for Russell, "TVC" for TVD in Patil &
+  Lakshmisha's title, and Schlichting without initials.
+- canuto-2015 prints the separation angle at $Re = 40$, $M = 0$ as 53.7° in
+  Table 3 and 53.8° in Table 4.
+- canuto-2015's Williamson 1988b (Phys. Fluids 31:3165) is williamson-1988-c.
+- `bib_merge.py --dupes` after this chunk reports one identical-title+year
+  group, badia-2022-c / badia-2022-e, both present before this chunk (not
+  touched here): left to you.
+
+### Bundle fit
+
+gautier-2013 fits (its point is immersed-boundary validation). canuto-2015:
+see decision 2.
+
 ## Chunk 8 — 2015–2022: surface stresses and implicit-domain quadrature (2026-12-15)
 
 Sources (3): saye-2015, goza-2016, saye-2022, cited works added to the
